@@ -170,3 +170,10 @@
   .ft-priv{justify-self:start!important}
 }
 @media (max-width:340px){.site-footer .ft-blurb{-webkit-line-clamp:unset!important;display:block!important}}
+/* audit 16 Dec: phone/tablet leftovers */
+@media (max-width:760px){.ft-legal{font-size:.72rem!important}}                      /* legal lines were 10.9px */
+.rg-name{-webkit-line-clamp:3;line-clamp:3}                                           /* short names like "Super Panda Immune Jelly" were cut at 2 lines */
+@media (max-width:760px){.plabel h3{-webkit-line-clamp:3!important;line-clamp:3}}     /* Zoo-Vite names were cut at 344px */
+.line .name{padding-block:.75rem;margin-block:-.75rem}                                 /* 44px tap box on bag/checkout names, same look */
+.label.summary #bag-lines .line .name{padding-block:.6rem;margin-block:-.6rem}
+.rs-form .check input{width:22px;height:22px}                                          /* trade form tick boxes were 18px */

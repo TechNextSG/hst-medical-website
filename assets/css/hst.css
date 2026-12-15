@@ -2153,3 +2153,9 @@ details.hc-faq p{margin:.4rem 0 0}
   .ft-priv{justify-self:start!important}
 }
 @media (max-width:340px){.site-footer .ft-blurb{-webkit-line-clamp:unset!important;display:block!important}}
+@media (max-width:760px){.ft-legal{font-size:.72rem!important}}
+.rg-name{-webkit-line-clamp:3;line-clamp:3}
+@media (max-width:760px){.plabel h3{-webkit-line-clamp:3!important;line-clamp:3}}
+.line .name{padding-block:.75rem;margin-block:-.75rem}
+.label.summary #bag-lines .line .name{padding-block:.6rem;margin-block:-.6rem}
+.rs-form .check input{width:22px;height:22px}
