@@ -129,7 +129,7 @@
   /* store filter + search */
   var grid = d.getElementById('shop-grid');
   if (grid) {
-    var tabs = d.querySelectorAll('.filters [data-cat]'), q = d.getElementById('q'), out = d.getElementById('result'), emptyEl = d.getElementById('shop-empty'), cat = 'all';
+    var tabs = d.querySelectorAll('.filters [data-cat]'), q = d.getElementById('hq'), out = d.getElementById('result'), emptyEl = d.getElementById('shop-empty'), cat = 'all';
     function fold(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
     function apply() {
       var term = fold(q && q.value || '').trim(), n = 0;
@@ -145,7 +145,7 @@
       e.preventDefault(); tabs.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); t.setAttribute('aria-pressed', 'true'); cat = t.getAttribute('data-cat'); apply();
       if (history.replaceState) history.replaceState(null, '', cat === 'all' ? location.pathname : '?cat=' + cat);
     }); });
-    if (q) q.addEventListener('input', apply);
+    if (q) { q.addEventListener('input', apply); var qform = q.form; if (qform) qform.addEventListener('submit', function (e) { e.preventDefault(); apply(); }); }
     var m = location.search.match(/cat=([\w-]+)/); if (m) tabs.forEach(function (t) { if (t.getAttribute('data-cat') === m[1]) t.click(); });
     var qs = location.search.match(/q=([^&]+)/); if (qs && q) { q.value = decodeURIComponent(qs[1].replace(/\+/g, ' ')); }
     apply();
@@ -274,7 +274,17 @@
     if (k === 'home' && here === p) on = true;
     if (on) a.setAttribute('aria-current', 'page');
   });
-  if (/[?&]focus=search\b/.test(location.search)) { var qf = d.getElementById('q'); if (qf) setTimeout(function () { qf.focus(); }, 300); }
+  /* one search, in the header: on phones it lives in the menu, so the tab bar's Search opens the menu and focuses it */
+  function openSearch() {
+    var hq = d.getElementById('hq'), tog = d.querySelector('.nav-toggle');
+    if (!hq) return false;
+    if (tog && getComputedStyle(tog).display !== 'none' && tog.getAttribute('aria-expanded') !== 'true') tog.click();
+    setTimeout(function () { hq.focus(); }, 120);
+    return true;
+  }
+  var mbs = d.querySelector('.mbar [data-mb="search"]');
+  if (mbs) mbs.addEventListener('click', function (e) { if (openSearch()) e.preventDefault(); });
+  if (/[?&]focus=search\b/.test(location.search)) setTimeout(openSearch, 300);
   var bb = d.querySelector('[data-buybar]'), mainBuy = d.querySelector('.pdp2 .buy');
   if (bb && mainBuy && 'IntersectionObserver' in window) {
     bb.hidden = false;

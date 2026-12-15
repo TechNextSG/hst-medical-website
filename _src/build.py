@@ -15,7 +15,7 @@ import chat_kb
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
 BASE = "https://technextsg.github.io/hst-medical-website/"
-V = "20261215d"
+V = "20261215e"
 PROTOTYPE = True
 TODAY = datetime.date.today().isoformat()
 
@@ -694,7 +694,6 @@ def build_shop():
     body = f"""
 <main id="main"><div class="counter">{crumb}
 <header class="page-head"><h1>All products</h1><p class="lead">{len(PRODUCTS)} products across {len(CAT_ORDER)} shelves. Prices in Singapore dollars including GST. Free Singapore delivery on orders above S$30; S$1.99 for orders of S$30 and below.</p></header>
-<form class="search" role="search" action="" onsubmit="return false"><label class="sr-only" for="q">Search products</label><input id="q" type="search" name="q" placeholder="Search products: balm, ginseng…" autocomplete="off"><button class="btn" type="submit" aria-label="Search">{IC['search']}</button></form>
 {filters_html(root)}
 <h2 class="result" id="result">Showing {len(PRODUCTS)} of {len(PRODUCTS)} products</h2>
 <div class="empty" id="shop-empty" hidden><b>No match.</b>Try a shorter word, or start from a shelf: <a href="pain-relief/">pain relief</a>, <a href="cough-cold-flu/">cough and cold</a>, <a href="kids/">kids</a>, <a href="stress-sleep/">sleep</a>.</div>
