@@ -373,3 +373,12 @@ html:not(.js) .wtb-panel+.wtb-panel{margin-top:32px}
 @media (max-width:900px){.wtb-end{grid-template-columns:1fr}.wtb-end .map{min-height:240px}}
 @media (pointer:coarse){.wtb-end-tel{min-height:44px}}
 .wtb-end-tel .wtb-ext-n{margin-left:.3em}
+
+/* retailer tabs (owner, 15 Dec): logo and count grouped and centred in each tab, not pushed to opposite ends */
+.wtb-tab,.wtb-tab:hover{flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:0;padding:10px 6px 12px;text-align:center;transform:none}
+.wtb-tab-logo{place-items:center;width:100%;height:34px}
+.wtb-tab-logo img{max-height:28px}
+.wtb-tab .wtb-l-nhgp img{max-height:32px}
+.wtb-tab-n{font-size:.8rem;color:var(--muted)}
+.wtb-tab-n b{font-size:.92rem}
+.wtb-tab::after{left:15%;right:15%}
