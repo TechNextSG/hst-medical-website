@@ -58,12 +58,14 @@
 @media (max-width:760px){
   .site-footer{margin-top:1.5rem;padding-top:.6rem;padding-bottom:0;line-height:1.4}
   .site-footer .counter{display:block}
-  .ft-top-row{display:grid;gap:0}
+  .ft-top-row{display:grid;gap:.35rem}
+  .ft-top-row>.ft-brand,.ft-top-row>.ft-nav{grid-area:auto}
   .ft-brand{gap:.7rem}
   .ft-logo img{height:34px}
   .site-footer .ft-blurb{font-size:.78rem;line-height:1.35;max-width:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}   /* 2 lines from 375px up; 3 on 360px so "Singapore since 1994" is never cut */
 
-  .ft-nav{margin-top:.1rem}
+  .ft-nav{margin-top:.1rem;justify-self:stretch}
+  .ft-nav ul{padding:0;margin:0}
   .ft-nav ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 .5rem;justify-content:stretch}
   .ft-nav a{min-height:30px;font-size:.88rem}
 

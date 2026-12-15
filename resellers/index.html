@@ -19,16 +19,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=20261215a">
-<link rel="stylesheet" href="../assets/css/header.css?v=20261215a">
-<link rel="stylesheet" href="../assets/css/intro.css?v=20261215a">
-<link rel="stylesheet" href="../assets/css/footer.css?v=20261215a">
-<link rel="stylesheet" href="../assets/css/sections.css?v=20261215a">
-<link rel="stylesheet" href="../assets/css/components.css?v=20261215a">
-<link rel="stylesheet" href="../assets/css/chat.css?v=20261215a">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261215b">
+<link rel="stylesheet" href="../assets/css/header.css?v=20261215b">
+<link rel="stylesheet" href="../assets/css/intro.css?v=20261215b">
+<link rel="stylesheet" href="../assets/css/footer.css?v=20261215b">
+<link rel="stylesheet" href="../assets/css/sections.css?v=20261215b">
+<link rel="stylesheet" href="../assets/css/components.css?v=20261215b">
+<link rel="stylesheet" href="../assets/css/chat.css?v=20261215b">
 <script>document.documentElement.classList.add('js');</script>
-<script src="../assets/js/chat.js?v=20261215a" defer></script>
-<script src="../assets/js/glint.js?v=20261215a" defer></script>
+<script src="../assets/js/chat.js?v=20261215b" defer></script>
+<script src="../assets/js/glint.js?v=20261215b" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://technextsg.github.io/hst-medical-website/"}, {"@type": "ListItem", "position": 2, "name": "Trade and resellers"}]}</script>
 </head>
 <body>
@@ -86,14 +86,14 @@ s.addEventListener('click',finish);addEventListener('keydown',finish);addEventLi
 <main id="main"><div class="counter"><ol class="crumbs" aria-label="Breadcrumb"><li><a href="../">Home</a></li><li aria-current="page">Trade and resellers</li></ol>
 <header class="page-head"><h1>Trade and resellers</h1><p class="lead">HST Medical supplies pharmacies, clinics, TCM halls, e-commerce sellers and overseas distributors directly. Tell us about your business and a territory manager will be in touch within two working days.</p></header>
 
-<div class="grid12" style="align-items:start">
-  <div style="grid-column:1 / span 5" class="stack">
-    <div class="label"><div class="label-body"><h2 style="font-size:1.3rem">What a trade account includes</h2>
-      <ol class="steps" style="margin-top:.75rem"><li><b>A territory manager.</b> One contact for orders, re-orders and promotions.</li><li><b>Product sheets.</b> Benefits, usage, active ingredients, item codes and pack configurations for all 51 products.</li><li><b>Trade pricing.</b> Single, twin, triple, value and travel packs with tiered pricing.</li><li><b>Shelf support.</b> Point-of-sale material, product training and seasonal campaigns.</li></ol></div></div>
-    <div class="label"><div class="label-body"><h2 style="font-size:1.3rem">Already a reseller?</h2><p style="margin-top:.5rem">Email <a href="mailto:resellercontact@hstmedical.com">resellercontact@hstmedical.com</a> or contact your territory manager. A self-service portal with order history and one-click re-orders is proposed for Phase 2.</p></div></div>
+<div class="rs">
+  <div class="rs-info">
+    <div><h2>What a trade account includes</h2>
+      <ol class="steps rs-steps"><li><b>A territory manager.</b> One contact for orders, re-orders and promotions.</li><li><b>Product sheets.</b> Benefits, usage, active ingredients, item codes and pack configurations for all 51 products.</li><li><b>Trade pricing.</b> Single, twin, triple, value and travel packs with tiered pricing.</li><li><b>Shelf support.</b> Point-of-sale material, product training and seasonal campaigns.</li></ol></div>
+    <div class="rs-note"><h2>Already a reseller?</h2><p>Email <a href="mailto:resellercontact@hstmedical.com">resellercontact@hstmedical.com</a> or contact your territory manager. A self-service portal with order history and one-click re-orders is proposed for Phase 2.</p></div>
   </div>
-  <form class="label form" style="grid-column:6 / span 7;padding:1.5rem" data-demo novalidate>
-    <h2 style="font-size:1.3rem">Trade enquiry</h2>
+  <form class="form rs-form" data-demo novalidate>
+    <h2>Trade enquiry</h2>
     <div class="row"><label><span class="req">Business name</span><input type="text" name="company" required autocomplete="organization"><span class="err">Business name is needed.</span></label><label><span class="req">Business type</span><select name="type" required><option value="">Choose…</option><option>Pharmacy</option><option>Clinic / GP</option><option>TCM hall</option><option>E-commerce seller</option><option>Distributor (overseas)</option><option>Other</option></select><span class="err">Business type is needed.</span></label></div>
     <div class="row"><label><span class="req">Contact person</span><input type="text" name="name" required autocomplete="name"><span class="err">Contact person is needed.</span></label><label><span class="">Role</span><input type="text" name="role" ><span class="err">Role is needed.</span></label></div>
     <div class="row"><label><span class="req">Email</span><input type="email" name="email" required autocomplete="email" inputmode="email"><span class="err">Email is needed.</span></label><label><span class="">Phone or WhatsApp</span><input type="tel" name="phone" autocomplete="tel"><span class="err">Phone or WhatsApp is needed.</span></label></div>
@@ -144,6 +144,6 @@ s.addEventListener('click',finish);addEventListener('keydown',finish);addEventLi
   <a class="mbar-bag" href="../cart/" data-mb="bag" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Bag</span><span class="count" hidden>0</span></a>
 </nav>
 <div class="toast" id="toast" hidden role="status"><span></span><button type="button">Undo</button></div>
-<script src="../assets/js/site.js?v=20261215a" defer></script>
+<script src="../assets/js/site.js?v=20261215b" defer></script>
 </body>
 </html>

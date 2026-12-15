@@ -1440,16 +1440,16 @@
       return '<button type="button" class="hc-pack" role="radio" aria-checked="' + (i === vi ? 'true' : 'false') + '" data-hc-pack="' + i + '">' + esc(x.l) + ' <small>' + (x.p ? money(x.p) : 'on request') + '</small></button>';
     }).join('') + '</div>' : '';
     var buy = p.buy
-      ? '<div class="hc-buy"><div class="hc-qty" role="group" aria-label="Quantity"><button type="button" data-hc-step="-1" aria-label="Fewer">' + icon('minus') + '</button><output aria-live="off">1</output><button type="button" data-hc-step="1" aria-label="More">' + icon('plus') + '</button></div>'
-        + '<button type="button" class="hc-add" data-hc-add>' + icon('bag') + '<span>Add to bag</span></button></div>'
-      : '<div class="hc-buy">' + aBtn('where-to-buy/', 'Ask in store', false) + aBtn('contact/', 'Enquire', false) + '</div>';
-    return '<div class="hc-card" data-hc-card data-slug="' + esc(p.id) + '" data-vi="' + vi + '">'
-      + '<a class="hc-card-img" href="' + esc(href(p.url)) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(href(p.img)) + '" alt="" width="64" height="64" loading="lazy" decoding="async"></a>'
+      ? '<div class="hc-buy"><button type="button" class="hc-add" data-hc-add aria-label="Add ' + esc(p.sn || p.n) + ' to bag">' + icon('bag') + '<span class="hc-add-t">Add</span></button></div>'
+      : '<div class="hc-buy hc-buy-link">' + aBtn('where-to-buy/', 'Ask in store', false) + '</div>';
+    return '<div class="hc-card' + (multi ? ' has-packs' : '') + '" data-hc-card data-slug="' + esc(p.id) + '" data-vi="' + vi + '">'
+      + '<a class="hc-card-img" href="' + esc(href(p.url)) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(href(p.img)) + '" alt="" width="48" height="48" loading="lazy" decoding="async"></a>'
       + '<div class="hc-card-body"><a class="hc-card-name" href="' + esc(href(p.url)) + '">' + esc(p.n) + '</a>'
       + '<span class="hc-card-meta">' + esc(p.b) + (p.sz ? ' \u00b7 ' + esc(p.sz) : '') + '</span>'
       + (o.why ? '<span class="hc-card-why">' + esc(o.why) + '</span>' : '')
       + '<span class="hc-card-price" data-hc-price>' + (v.p ? money(v.p) + ' <small>incl. GST</small>' : 'Price on request') + '</span></div>'
-      + '<div class="hc-card-ctl">' + packs + buy + '</div></div>';
+      + buy
+      + (packs ? '<div class="hc-card-ctl">' + packs + '</div>' : '') + '</div>';
   }
   function cards(slugs, o) {
     o = o || {};
@@ -1684,7 +1684,7 @@
         else if (R.kind === 'type') T = P('Here are the options:');
         else T = P(nl.length ? 'For <b>' + esc(joinAnd(nl)) + '</b>, these are described for it in our catalogue:' : 'These may help:');
         X = cards(ids.slice(0, 3), { why: R.why });
-        if (ids.length > 3) X += '<p class="hc-acts">' + say('Show ' + (ids.length - 3) + ' more', 'show the other ' + (ids.length - 3) + ' options') + '</p>';
+        if (ids.length > 3) X += '<p class="hc-acts hc-acts-more"><button type="button" class="hc-more" data-hc-say="' + esc('show the other ' + (ids.length - 3) + ' options') + '">Show ' + (ids.length - 3) + ' more</button></p>';
         var tail = healthTail(R, (R.notes && R.notes[0]) || '');
         if (R.aud === 'child') tail = '<p class="hc-note">For children, check the age range on each pack.</p>' + tail;
         X += tail;
@@ -2159,19 +2159,19 @@
       '<a class="hc-book" href="' + esc(KB_FLIP) + '" target="_blank" rel="noopener" aria-label="Product catalogue (opens in a new tab)">'
       + '<span class="hc-bk" aria-hidden="true"><span class="hc-bk-b"></span><span class="hc-bk-s"></span><span class="hc-bk-r"></span><span class="hc-bk-f"><img src="' + esc(cover) + '" alt="" width="339" height="480" decoding="async"></span></span>'
       + '<span class="hc-tip" aria-hidden="true">Product catalogue</span></a>'
-      + '<button type="button" class="hc-launch" aria-expanded="false" aria-controls="hc-panel">' + icon('chat', 'hc-i hc-i-chat') + icon('close', 'hc-i hc-i-x') + '<span class="hc-l-open">Ask HST</span><span class="hc-l-close">Close</span></button>'
+      + '<button type="button" class="hc-launch" aria-expanded="false" aria-controls="hc-panel">' + icon('chat', 'hc-i hc-i-chat') + icon('close', 'hc-i hc-i-x') + '<span class="hc-l-open">Ask HST</span><span class="hc-l-close hc-sr">Close chat</span></button>'
       + '<div class="hc-scrim" hidden></div>'
       + '<section class="hc-panel" id="hc-panel" role="dialog" aria-modal="true" aria-labelledby="hc-title" tabindex="-1" hidden>'
       + '<div class="hc-grab" aria-hidden="true"><i></i></div>'
       + '<header class="hc-head"><span class="hc-av" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="32"/><path d="M22 18h6v11h8V18h6v28h-6V34h-8v12h-6z"/></svg></span>'
-      + '<div class="hc-ht"><h2 id="hc-title">Ask HST</h2><p>Automated shop assistant \u00b7 answers from our catalogue</p></div>'
+      + '<div class="hc-ht"><h2 id="hc-title">Ask HST</h2><p>Answers from our catalogue</p></div>'
       + '<div class="hc-menuwrap"><button type="button" class="hc-ib hc-menubtn" aria-haspopup="menu" aria-expanded="false" aria-label="Chat menu">' + icon('dots') + '</button>'
       + '<div class="hc-menu" role="menu" hidden><button type="button" role="menuitem" data-hc-act="restart">Start over</button><button type="button" role="menuitem" data-hc-act="forget">Forget what you learned</button><a role="menuitem" class="hc-mi" href="' + esc(KB_FLIP) + '" target="_blank" rel="noopener">Product catalogue<span class="hc-sr"> (opens in a new tab)</span></a></div></div>'
       + '<button type="button" class="hc-ib hc-close" aria-label="Close chat">' + icon('close') + '</button></header>'
       + '<div class="hc-log" role="log" aria-live="polite" aria-relevant="additions" tabindex="0" aria-label="Conversation"></div>'
       + '<div class="hc-chips" role="group" aria-label="Suggested replies" hidden></div>'
       + '<form class="hc-form" autocomplete="off"><label class="hc-sr" for="hc-input">Type your message</label>'
-      + '<input id="hc-input" name="hc-q" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" maxlength="240" placeholder="Try: add 2 balms, or knee pain">'
+      + '<input id="hc-input" name="hc-q" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" maxlength="240" placeholder="Ask or say what you need" aria-label="Type your message">'
       + '<button type="submit" class="hc-send" aria-label="Send">' + icon('send') + '</button></form></section>';
     d.body.appendChild(root);
     UI = { root: root, book: root.querySelector('.hc-book'), launch: root.querySelector('.hc-launch'), scrim: root.querySelector('.hc-scrim'), panel: root.querySelector('.hc-panel'),
@@ -2198,7 +2198,7 @@
       if ((b = e.target.closest('[data-hc-say]'))) { e.preventDefault(); send(b.getAttribute('data-hc-say'), b.textContent.trim()); return; }
       if ((b = e.target.closest('[data-hc-pack]'))) { packPick(b); return; }
       if ((b = e.target.closest('[data-hc-step]'))) { qtyStep(b); return; }
-      if ((b = e.target.closest('[data-hc-add]'))) { var c = b.closest('[data-hc-card]'); if (!c) return; var q = c.querySelector('.hc-qty output'); b.classList.add('is-added'); setTimeout(function () { b.classList.remove('is-added'); }, 1400); cardAdd(c.getAttribute('data-slug'), +c.getAttribute('data-vi') || 0, q ? +q.textContent : 1); }
+      if ((b = e.target.closest('[data-hc-add]'))) { var c = b.closest('[data-hc-card]'); if (!c) return; var q = c.querySelector('.hc-qty output'), bt = b.querySelector('.hc-add-t'); b.classList.add('is-added'); if (bt) bt.textContent = 'Added'; setTimeout(function () { b.classList.remove('is-added'); if (bt) bt.textContent = 'Add'; }, 1400); cardAdd(c.getAttribute('data-slug'), +c.getAttribute('data-vi') || 0, q ? +q.textContent : 1); }
     });
     d.addEventListener('keydown', function (e) {
       if (!isOpen) return;

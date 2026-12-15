@@ -15,7 +15,7 @@ import chat_kb
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
 BASE = "https://technextsg.github.io/hst-medical-website/"
-V = "20261215a"
+V = "20261215b"
 PROTOTYPE = True
 TODAY = datetime.date.today().isoformat()
 
@@ -869,14 +869,14 @@ def build_static():
            "Open a trade account with HST Medical Singapore. Pharmacies, clinics, TCM halls and distributors order through a territory manager with product sheets and pack configurations.",
            "Trade and resellers", "HST Medical supplies pharmacies, clinics, TCM halls, e-commerce sellers and overseas distributors directly. Tell us about your business and a territory manager will be in touch within two working days.",
            f"""
-<div class="grid12" style="align-items:start">
-  <div style="grid-column:1 / span 5" class="stack">
-    <div class="label"><div class="label-body"><h2 style="font-size:1.3rem">What a trade account includes</h2>
-      <ol class="steps" style="margin-top:.75rem"><li><b>A territory manager.</b> One contact for orders, re-orders and promotions.</li><li><b>Product sheets.</b> Benefits, usage, active ingredients, item codes and pack configurations for all 51 products.</li><li><b>Trade pricing.</b> Single, twin, triple, value and travel packs with tiered pricing.</li><li><b>Shelf support.</b> Point-of-sale material, product training and seasonal campaigns.</li></ol></div></div>
-    <div class="label"><div class="label-body"><h2 style="font-size:1.3rem">Already a reseller?</h2><p style="margin-top:.5rem">Email <a href="mailto:resellercontact@hstmedical.com">resellercontact@hstmedical.com</a> or contact your territory manager. A self-service portal with order history and one-click re-orders is proposed for Phase 2.</p></div></div>
+<div class="rs">
+  <div class="rs-info">
+    <div><h2>What a trade account includes</h2>
+      <ol class="steps rs-steps"><li><b>A territory manager.</b> One contact for orders, re-orders and promotions.</li><li><b>Product sheets.</b> Benefits, usage, active ingredients, item codes and pack configurations for all 51 products.</li><li><b>Trade pricing.</b> Single, twin, triple, value and travel packs with tiered pricing.</li><li><b>Shelf support.</b> Point-of-sale material, product training and seasonal campaigns.</li></ol></div>
+    <div class="rs-note"><h2>Already a reseller?</h2><p>Email <a href="mailto:resellercontact@hstmedical.com">resellercontact@hstmedical.com</a> or contact your territory manager. A self-service portal with order history and one-click re-orders is proposed for Phase 2.</p></div>
   </div>
-  <form class="label form" style="grid-column:6 / span 7;padding:1.5rem" data-demo novalidate>
-    <h2 style="font-size:1.3rem">Trade enquiry</h2>
+  <form class="form rs-form" data-demo novalidate>
+    <h2>Trade enquiry</h2>
     <div class="row">{field('company', 'Business name', req=True, autocomplete='organization')}<label><span class="req">Business type</span><select name="type" required><option value="">Choose…</option><option>Pharmacy</option><option>Clinic / GP</option><option>TCM hall</option><option>E-commerce seller</option><option>Distributor (overseas)</option><option>Other</option></select><span class="err">Business type is needed.</span></label></div>
     <div class="row">{field('name', 'Contact person', req=True, autocomplete='name')}{field('role', 'Role')}</div>
     <div class="row">{field('email', 'Email', 'email', True, autocomplete='email', inputmode='email')}{field('phone', 'Phone or WhatsApp', 'tel', autocomplete='tel')}</div>
@@ -992,26 +992,65 @@ POSTS = [
 <h2>Why both matter</h2><p>GMP tells you the product is consistent and safe. Halal tells you what is inside is permissible. Together they are part of the reason pharmacies such as Guardian, Watsons and NHGP stock the range, and why we print both on the product page, not only on the pack.</p>"""),
 ]
 
+# Health-notes meta (15 Dec): topic tag, products the note talks about (first one = cover image)
+POST_META = {
+    "balm-creme-liniment-or-patch": ("Pain relief", ["rheuma-salve-balm", "rheuma-salve-creme", "rheuma-salve-liniment", "rheuma-salve-pain-relief-patch-cool", "rheuma-salve-medi-stick"]),
+    "cough-cold-or-flu-which-remedy": ("Cough and cold", ["cough-alievaid-herbal-lintus", "alievaid-herbal-drops", "ivy-leaf-drops", "ivy-leaf-cough-syrup", "flu-gard", "sinus-clear-2-in-1"]),
+    "what-gmp-and-halal-mean": ("Quality marks", ["alievaid-herbal-drops"]),
+}
+
+def post_date(d):
+    dt = datetime.date.fromisoformat(d)
+    return "%d %s" % (dt.day, dt.strftime("%b %Y"))
+
+def read_mins(html):
+    return max(1, round(len(re.sub(r"<[^>]+>", " ", html).split()) / 200))
+
+def post_card(post, root, tag_h="h2"):
+    s, t, d, x, bodyhtml = post
+    topic, slugs = POST_META.get(s, ("Health note", []))
+    cover = next((q for q in PRODUCTS if slugs and q["slug"] == slugs[0]), None)
+    img = f'<img src="{root}assets/img/products/{cover["image"]}-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async">' if cover else ""
+    return f"""<article class="nc">
+  <a class="nc-img" href="{root}blog/{s}/" tabindex="-1" aria-hidden="true">{img}</a>
+  <div class="nc-body"><span class="nc-tag">{esc(topic)}</span>
+    <{tag_h} class="nc-title"><a href="{root}blog/{s}/">{esc(t)}</a></{tag_h}>
+    <p class="nc-dek">{esc(x)}</p>
+    <p class="nc-meta"><time datetime="{d}">{post_date(d)}</time> · {read_mins(bodyhtml)} min read</p></div>
+</article>"""
+
 def build_blog():
     root = "../"
     crumb, crumb_ld = crumbs(root, [("Health notes", None)])
-    notes = "".join(f"""<a href="{s}/"><time datetime="{d}">{d}</time><span><b>{esc(t)}</b>{esc(x)}</span></a>""" for s, t, d, x, _ in POSTS)
+    cards = "".join(post_card(po, root) for po in POSTS)
     body = f"""
 <main id="main"><div class="counter">{crumb}
 <header class="page-head"><h1>Health notes</h1><p class="lead">Short, practical reading written with HST Medical's pharmacists: how to choose, how to use, and what the marks on the pack mean.</p></header>
-<div class="label"><nav class="notes" aria-label="Health notes">{notes}</nav></div></div></main>"""
+<div class="ncards">{cards}</div></div></main>"""
     page("blog/index.html", "Health Notes — Guides from HST Medical's Pharmacists", "Practical guides on pain relief, cough and cold remedies, supplements and product certification from HST Medical Singapore.", body, active="blog", extra_head=crumb_ld)
     add_sitemap(BASE + "blog/", "0.6")
-    for s, t, d, x, bodyhtml in POSTS:
+    for po in POSTS:
+        s, t, d, x, bodyhtml = po
         root = "../../"
         crumb, crumb_ld = crumbs(root, [("Health notes", root + "blog/"), (t, None)])
         ld = jsonld({"@context": "https://schema.org", "@type": "Article", "headline": t, "description": x, "datePublished": d, "dateModified": d,
                      "author": {"@type": "Organization", "name": "HST Medical"}, "publisher": {"@id": BASE + "#org"}, "mainEntityOfPage": BASE + "blog/%s/" % s})
+        topic, slugs = POST_META.get(s, ("Health note", []))
+        prods = [q for sl in slugs for q in PRODUCTS if q["slug"] == sl]
+        rows = "".join(f"""<li><a href="{root}products/{q['slug']}/"><img src="{root}assets/img/products/{q['image']}-thumb.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span><b>{esc(q['name'])}</b><small>{esc(money(q['price']))} · {esc(q['size'])}</small></span></a></li>""" for q in prods)
+        aside = f"""<aside class="ar-side" aria-labelledby="h-inn"><h2 id="h-inn">In this note</h2><ul class="ar-prods">{rows}</ul><a class="ar-all" href="{root}shop/">All 51 products {IC['arrow']}</a></aside>""" if prods else ""
+        more = "".join(post_card(o, root, "h3") for o in POSTS if o[0] != s)
         body = f"""
 <main id="main"><div class="counter">{crumb}
-<article class="label" style="margin-top:1rem"><div class="label-body" style="padding:clamp(1.25rem,3vw,2.5rem)"><div class="article"><h1 style="font-size:clamp(1.9rem,1.2rem+2.2vw,3rem)">{esc(t)}</h1><p class="meta">Published <time datetime="{d}">{d}</time> · HST Medical</p>
+<article class="ar">
+  <header class="ar-head"><span class="nc-tag">{esc(topic)}</span><h1>{esc(t)}</h1><p class="ar-dek">{esc(x)}</p>
+    <p class="ar-meta">By HST Medical's pharmacists · <time datetime="{d}">{post_date(d)}</time> · {read_mins(bodyhtml)} min read</p></header>
+  <div class="ar-grid"><div class="article ar-body">
 {bodyhtml}
-<hr class="rule"><p><a href="{root}blog/">All health notes</a> · <a href="{root}shop/">All products</a></p></div></div></article></div></main>"""
+</div>{aside}</div>
+</article>
+<section class="ar-more" aria-labelledby="h-more"><h2 id="h-more">More health notes</h2><div class="ncards ncards-2">{more}</div></section>
+</div></main>"""
         page("blog/%s/index.html" % s, "%s — HST Medical" % t, x, body, active="blog", extra_head=crumb_ld + ld)
         add_sitemap(BASE + "blog/%s/" % s, "0.5")
 
