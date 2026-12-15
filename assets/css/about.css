@@ -446,3 +446,9 @@
 
 /* 5 formats in one row do not fit under 400px: 3 + 2, labels wrap inside their own cell (audit 15 Dec) */
 @media (max-width:400px){.ab-formats{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:.6rem}.ab-formats a{font-size:.75rem;overflow-wrap:anywhere;hyphens:auto}}
+
+/* range tags on brand cards: small and compact, clearly below the description (owner, 15 Dec) */
+.ab-ranges{gap:.3rem;margin:.45rem 0 .7rem}
+.ab-ranges a{min-height:24px;padding:.1rem .55rem;font-size:.72rem;font-weight:600;line-height:1.2}
+@media (max-width:760px){.ab-ranges a{min-height:24px;font-size:.7rem}}
+@media (pointer:coarse){.ab-ranges a::after{inset:-10px 0}}

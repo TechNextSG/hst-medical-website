@@ -231,3 +231,54 @@ html.hc-lock{overflow:hidden}
   .hc-panel{height:auto;max-height:min(560px,78vh)}
   .hc-log{flex:1 1 auto;min-height:150px}
 }
+
+/* ================================================================ chat audit fixes (owner, 15 Dec 2026) */
+/* 1 shelves: a compact two-column list, count muted, no pill wall */
+.hc-shelves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;margin:0;padding:0;list-style:none}
+.hc-shelf{display:flex;align-items:baseline;justify-content:space-between;gap:6px;width:100%;min-height:32px;padding:6px 0;border:0;border-bottom:1px solid var(--hc-line);background:none;color:var(--hc-ink);font:500 13px/1.25 var(--hc-font);text-align:left;cursor:pointer}
+.hc-shelf span{flex:none;font-size:12px;font-weight:500;color:var(--hc-muted)}
+.hc-shelf:hover{color:var(--hc-ink-b)}
+.hc-shelf:focus-visible{outline:2px solid var(--hc-brand);outline-offset:2px;border-radius:4px}
+@media (max-width:340px){.hc-shelves{grid-template-columns:minmax(0,1fr)}}
+/* 2 in-message actions (Undo, See all stores, Open the shop...): text links with their icon, like the site's quiet buttons */
+.hc-acts{gap:4px 16px}
+.hc-x .hc-btn:not(.hc-btn-p),.hc-x .hc-sayb{min-height:30px;padding:0;background:none!important;color:var(--hc-ink-b)!important;border-radius:0;font-size:13px}
+.hc-x .hc-btn:not(.hc-btn-p):hover,.hc-x .hc-sayb:hover{background:none!important;color:var(--hc-brand)!important;text-decoration:underline;text-underline-offset:3px}
+/* 3 Add in product cards: quiet, same as the site's card button (icon + text, no pink block) */
+.hc-add{height:34px;padding:0 8px;background:none;color:var(--hc-ink-b);box-shadow:inset 0 0 0 1px var(--hc-line2)}
+.hc-add:hover{background:var(--hc-surface);color:var(--hc-ink-b)}
+.hc-add.is-added{background:none;color:#1f7a4a;box-shadow:inset 0 0 0 1px rgba(31,122,74,.45)}
+/* 4 compare: FAQ and article folded under Read more */
+details.hc-faq{padding:8px 12px}
+details.hc-faq summary{cursor:pointer;font-weight:600;color:var(--hc-ink-b);list-style:none;min-height:28px;display:flex;align-items:center}
+details.hc-faq summary::-webkit-details-marker{display:none}
+details.hc-faq summary::after{content:"+";margin-left:auto;color:var(--hc-muted)}
+details.hc-faq[open] summary::after{content:"\2212"}
+details.hc-faq p{margin:.4rem 0 0}
+/* 5 bag total: one quiet line inside the bubble */
+.hc-b .hc-bagline{margin-top:6px;font-weight:500;font-size:12.5px;color:var(--hc-muted)}
+/* 8 selected pack: quiet, dark hairline instead of a pink outline */
+.hc-pack[aria-checked="true"]{background:#fff;color:var(--hc-ink);box-shadow:inset 0 0 0 1px var(--hc-ink2)}
+.hc-pack[aria-checked="true"] small{color:var(--hc-ink2)}
+/* 9 suggestion chips: white with a hairline, smaller */
+.hc-chip{min-height:26px;padding:0 9px;background:none!important;color:var(--hc-ink2);box-shadow:inset 0 0 0 1px var(--hc-line2);font-size:12px;font-weight:500}
+.hc-chip:hover,.hc-chip:focus-visible{background:none!important;color:var(--hc-ink-b);box-shadow:inset 0 0 0 1px var(--hc-ink-b)}
+/* 7 one close button: the panel's own X; the launcher hides while the panel is open */
+.hc.is-open .hc-launch{display:none!important}
+/* 6 tap targets on touch screens: 44px hit areas without making anything look bigger */
+@media (pointer:coarse){
+  .hc-ib{width:40px;height:40px}
+  .hc-chip,.hc-shelf,.hc-x .hc-btn,.hc-x .hc-sayb,.hc-a,.hc-more,.hc-pack,.hc-add{position:relative}
+  .hc-chip::after,.hc-shelf::after,.hc-x .hc-btn::after,.hc-x .hc-sayb::after,.hc-a::after,.hc-pack::after,.hc-add::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}
+  details.hc-faq summary{min-height:44px}
+  .hc-card-name{padding-bottom:0}
+  .hc-shelf{min-height:40px}
+}
+
+/* bigger panel on desktop and tablet, same font sizes (owner, 15 Dec) */
+@media (min-width:761px){
+  .hc-panel{width:min(460px,calc(100vw - 32px));max-height:min(720px,calc(100vh - 100px))}
+  .hc-log{min-height:200px}
+}
+/* phones: the sheet opens taller */
+@media (max-width:760px){.hc-panel{height:min(90dvh,var(--hc-vh,100vh));max-height:90dvh}}

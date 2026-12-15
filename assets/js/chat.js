@@ -1541,7 +1541,12 @@
   function compose(R, rep, S) {
     var T = '', X = '', C = null, i, p, info = bagInfo(bagLoad());
     var items = R.items || [], f = KB.facts, ct = KB.contact;
-    function out() { return { text: T, extra: X, chips: C || [] }; }
+    function out() {
+      /* the bag total reads as one quiet line inside the reply bubble, not bold text under it (audit 15 Dec) */
+      var bl = X && X.match(/<p class="hc-bagline">[\s\S]*?<\/p>/);
+      if (bl) { X = X.replace(bl[0], ''); T = (T || '') + bl[0]; }
+      return { text: T, extra: X, chips: C || [] };
+    }
 
     switch (R.intent) {
       case 'greet':
@@ -1722,17 +1727,18 @@
         var faq = null;
         if (cs.indexOf('rheuma-salve-balm') > -1 && cs.indexOf('rheuma-salve-creme') > -1 && cs.length === 2) KB.faqs.forEach(function (q) { if (/difference between the balm/i.test(q.q)) faq = q; });
         T = P('Side by side, from the catalogue:');
-        X = '<ul class="hc-cmp">' + cs.map(function (s) { var pp = prod(s); return '<li><b>' + esc(pp.sn) + '</b><span>For: ' + esc(pp.f) + '</span><span>' + esc(pp.sz) + ' \u00b7 ' + (pp.min != null ? 'from ' + money(pp.min) : 'price on request') + '</span></li>'; }).join('') + '</ul>';
-        if (faq) X += '<p class="hc-faq"><b>' + esc(faq.q) + '</b><br>' + esc(faq.a) + '</p>';
-        if (cs.every(function (s) { return /^rheuma-salve/.test(s); })) X += '<p>' + aLink('blog/balm-creme-liniment-or-patch/', 'Read: Balm, cr\u00e8me, liniment or patch?') + '</p>';
-        X += cards(cs.slice(0, 4)) + '<p class="hc-note">' + LABEL + '</p>';
+        var why = {}; cs.forEach(function (s) { var pp = prod(s); why[s] = 'For: ' + pp.f; });
+        X = cards(cs.slice(0, 4), { why: why });
+        var more = (faq ? '<p><b>' + esc(faq.q) + '</b><br>' + esc(faq.a) + '</p>' : '') + (cs.every(function (s) { return /^rheuma-salve/.test(s); }) ? '<p>' + aLink('blog/balm-creme-liniment-or-patch/', 'Read: Balm, cr\u00e8me, liniment or patch?') + '</p>' : '');
+        if (more) X += '<details class="hc-faq"><summary>Read more</summary>' + more + '</details>';
+        X += '<p class="hc-note">' + LABEL + '</p>';
         C = [{ l: 'Add the first one', say: 'add the first one' }, { l: 'Add both', say: 'add both' }]; return out();
       }
       case 'browse': {
         if (R.brand) { T = P(esc(R.brand) + '\u00ae is a family of traditional remedies and tonics. Here are a few; the full list is on the shop page.'); X = cards((R.slugs || []).slice(0, 3)) + '<p class="hc-acts">' + aBtn('shop/?q=' + encodeURIComponent(R.brand.toLowerCase()), 'See all ' + R.brand + ' products', false) + '</p>'; C = startChips(); return out(); }
         if (R.all) {
           T = P('We have ' + KB.products.length + ' products across ' + KB.cats.length + ' shelves. Pick one to see what is on it:');
-          X = '<ul class="hc-shelves">' + KB.cats.map(function (c) { return '<li>' + say(c.n + ' (' + c.slugs.length + ')', 'show me ' + c.n) + '</li>'; }).join('') + '</ul><p class="hc-acts">' + aBtn('shop/', 'Open the shop', false, false, 'arrow') + aBtn(flipUrl(1), 'Product catalogue', false, true, 'book') + '</p>';
+          X = '<ul class="hc-shelves">' + KB.cats.map(function (c) { return '<li><button type="button" class="hc-shelf" data-hc-say="' + esc('show me ' + c.n) + '" data-hc-label="' + esc(c.n) + '">' + esc(c.n) + ' <span>' + c.slugs.length + '</span></button></li>'; }).join('') + '</ul><p class="hc-acts">' + aBtn('shop/', 'Open the shop', false, false, 'arrow') + aBtn(flipUrl(1), 'Product catalogue', false, true, 'book') + '</p>';
           C = startChips(); return out();
         }
         var c = catOf(R.cat);
@@ -2071,7 +2077,7 @@
   /* ---- greeting and context ---- */
   function greet() {
     var pc = pageCtx(), p = pc.product && prod(pc.product), t = '', chips = startChips();
-    t = '<p>Hello, I am <b>Ask HST</b>, an automated shop assistant. I answer from our catalogue only and I am not a pharmacist. Tell me what you need, for example <i>add 2 balms</i>, <i>knee pain</i> or <i>where to buy</i>.</p>';
+    t = '<p>Hi, I am <b>Ask HST</b>, an automated assistant (not a pharmacist). Try <i>add 2 balms</i>, <i>knee pain</i> or <i>where to buy</i>.</p>';
     if (p) {
       t += '<p>You are looking at <b>' + esc(p.n) + '</b>. Ask me about it, or say <i>add 2</i> to put it in your bag.</p>';
       chips = [{ l: 'Price and pack sizes', say: 'how much is it' }, { l: 'How to use it', say: 'how do i use it' }, { l: 'Is it safe for kids?', say: 'is it safe for kids' }, { l: 'Add 1 to my bag', say: 'add 1 of this' }, { l: 'Show my bag', say: 'show my bag' }];
@@ -2195,7 +2201,7 @@
     UI.chips.addEventListener('click', function (e) { var b = e.target.closest('[data-hc-say]'); if (b) send(b.getAttribute('data-hc-say'), b.getAttribute('data-hc-label')); });
     UI.log.addEventListener('click', function (e) {
       var b;
-      if ((b = e.target.closest('[data-hc-say]'))) { e.preventDefault(); send(b.getAttribute('data-hc-say'), b.textContent.trim()); return; }
+      if ((b = e.target.closest('[data-hc-say]'))) { e.preventDefault(); send(b.getAttribute('data-hc-say'), b.getAttribute('data-hc-label') || b.textContent.trim()); return; }
       if ((b = e.target.closest('[data-hc-pack]'))) { packPick(b); return; }
       if ((b = e.target.closest('[data-hc-step]'))) { qtyStep(b); return; }
       if ((b = e.target.closest('[data-hc-add]'))) { var c = b.closest('[data-hc-card]'); if (!c) return; var q = c.querySelector('.hc-qty output'), bt = b.querySelector('.hc-add-t'); b.classList.add('is-added'); if (bt) bt.textContent = 'Added'; setTimeout(function () { b.classList.remove('is-added'); if (bt) bt.textContent = 'Add'; }, 1400); cardAdd(c.getAttribute('data-slug'), +c.getAttribute('data-vi') || 0, q ? +q.textContent : 1); }

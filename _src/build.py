@@ -15,7 +15,7 @@ import chat_kb
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
 BASE = "https://technextsg.github.io/hst-medical-website/"
-V = "20261215r"
+V = "20261215t"
 PROTOTYPE = True
 TODAY = datetime.date.today().isoformat()
 
@@ -944,7 +944,7 @@ def build_static():
     <p class="note">Prototype: nothing is charged. Production checkout is WP EasyCart with the configured gateway; this layout is applied via CSS overrides on EasyCart's checkout wrapper.</p>
     <p class="ok">Order placed (demo). A confirmation email would follow with your order number.</p>
   </form>
-  <aside class="label summary" aria-labelledby="h-sum"><div class="label-body"><h2 id="h-sum" style="font-size:1.3rem;margin-bottom:.75rem">Your bag</h2>
+  <aside class="label summary" aria-labelledby="h-sum"><div class="label-body"><h2 id="h-sum">Your bag</h2>
     <div id="bag-lines" data-root="../"></div>
     <dl class="fields" style="margin-top:.5rem"><div class="field"><dt>Subtotal</dt><dd data-sub>S$0.00</dd></div><div class="field"><dt>Delivery</dt><dd data-ship>—</dd></div><div class="field total"><dt>Total</dt><dd data-total>S$0.00</dd></div></dl>
     <p class="small" data-free>Free Singapore delivery above S$30; S$1.99 for orders of S$30 and below.</p>
