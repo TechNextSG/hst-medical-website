@@ -2263,6 +2263,16 @@
         var smr = sum.getBoundingClientRect(), lr = UI.launch.getBoundingClientRect();
         sumCover = smr.bottom > 0 && smr.top < w.innerHeight && hits(lr, smr, 6);
       }
+      /* phones: the resting stack also fades while it would sit on a page control (card Add buttons, links), audit 15 Dec */
+      if (phone() && !sumCover) {
+        var sb = UI.launch.getBoundingClientRect(), stk = { left: sb.left, right: sb.right, top: sb.top, bottom: sb.bottom };
+        if (UI.book && UI.book.offsetParent) { var bk = UI.book.getBoundingClientRect(); if (bk.width) { stk.left = Math.min(stk.left, bk.left); stk.top = Math.min(stk.top, bk.top); } }
+        var ctl = d.querySelectorAll('main button, main a[href], main input, main select');
+        for (var ci = 0; ci < ctl.length && !sumCover; ci++) {
+          var cr = ctl[ci].getBoundingClientRect();
+          if (cr.width && cr.height && cr.bottom > stk.top - 4 && cr.top < stk.bottom + 4 && hits(cr, stk, 4)) sumCover = true;
+        }
+      }
       if (!foot) { root.classList.remove('hc--foot'); root.classList.toggle('hc--cover', sumCover); return; }
       var fr = foot.getBoundingClientRect(), inView = fr.top < w.innerHeight && fr.bottom > 0, cover = false;
       root.classList.toggle('hc--foot', inView);

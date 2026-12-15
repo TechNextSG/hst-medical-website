@@ -434,3 +434,15 @@
 @media (max-width:900px){.ab-cta-card{grid-template-columns:minmax(0,1fr)}.ab-cta-packs{order:-1;height:160px;max-width:none;justify-self:stretch}}
 @media (max-width:640px){.ab-cta-packs{height:132px}}
 @media (prefers-reduced-motion:reduce){.ab-cta-packs img{animation:none}}
+
+/* ---- owner fixes 15 Dec (moved from calm.css so they load with this page file) ---- */
+@media (max-width:760px){.ab-page>section:first-of-type{padding-top:1.25rem}}
+/* 8. tags (owner, 15 Dec): the award name with its ribbon is a small tag, clearly below title and description size */
+.ab-aw h3{align-items:center;gap:.35rem;font-size:.75rem;font-weight:600;line-height:1.35;letter-spacing:0;color:var(--brand-ink)}
+.ab-aw h3 .ic{width:14px;height:14px;margin-top:0}
+.ab-aw-body{gap:.35rem}
+.ab-aw-body>p{font-size:.9rem;font-weight:500;color:var(--ink);line-height:1.45;margin-bottom:.25rem}
+@media (max-width:640px){.ab-aw h3{font-size:.72rem}.ab-aw-body>p{font-size:.875rem}}
+
+/* 5 formats in one row do not fit under 400px: 3 + 2, labels wrap inside their own cell (audit 15 Dec) */
+@media (max-width:400px){.ab-formats{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:.6rem}.ab-formats a{font-size:.75rem;overflow-wrap:anywhere;hyphens:auto}}

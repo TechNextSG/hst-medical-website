@@ -346,3 +346,12 @@
   .hx-scene.is-out{visibility:hidden}
   .hx-par{translate:none}
 }
+
+/* ---- owner fixes 15 Dec (moved from calm.css so they load with this page file) ---- */
+/* 10. home hero on phones/tablets (audit 15 Dec): chapter row and pause button stay clear of the floating
+       catalogue + chat stack; on very narrow folds the 01/02/03 numbers drop so the labels fit */
+@media (max-width:900px){.hx-bar{padding-right:58px}}
+@media (max-width:400px){.hx-n{display:none}.hx-ch{font-size:.78rem}.hx-chapters{gap:.5rem}}
+@media (max-width:300px){.hx-ch{font-size:.68rem;letter-spacing:-.01em;min-width:0}.hx-bar{padding-right:44px;gap:.4rem}.hx-chapters{gap:.35rem}}
+
+@media (max-width:300px){.hx-ch{font-size:.66rem}}
