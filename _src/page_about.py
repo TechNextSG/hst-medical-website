@@ -363,7 +363,7 @@ def render(ctx, crumb):
         <span class="ab-ci">{icon('phone')}<a href="tel:+6565365108">+65 6536 5108 ext 816</a></span>
         <span class="ab-ci">{icon('mail')}<a href="mailto:contact@hstmedical.com">contact@hstmedical.com</a></span>
       </address>
-      <div class="ab-ctas"><a class="btn btn-stamp" href="{MAP_DIR}" target="_blank" rel="noopener">Get directions {arrow}</a><a class="btn btn-quiet" href="tel:+6565365108">Call us</a></div>
+      <div class="ab-ctas"><a class="btn btn-stamp" href="{MAP_DIR}" target="_blank" rel="noopener">Get directions {arrow}</a></div>
     </div>
     {map_embed('HST Medical Pte Ltd, 152 Paya Lebar Road, Singapore')}
   </div>

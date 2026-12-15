@@ -288,8 +288,9 @@ MAP_Q = "HST+Medical+Pte+Ltd,+152+Paya+Lebar+Road,+Citipoint+Industrial+Complex,
 
 
 def map_embed(title):
+    # no overlay link: Google's embed already shows its own "Open in Maps" (owner, 15 Dec: duplicate button)
     return ('<figure class="map"><iframe title="%s" src="https://maps.google.com/maps?q=%s&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'
-            '<figcaption><a href="https://www.google.com/maps/search/?api=1&amp;query=%s" target="_blank" rel="noopener">Open in Google Maps</a></figcaption></figure>') % (esc(title), MAP_Q, MAP_Q)
+            '</figure>') % (esc(title), MAP_Q)
 
 
 def live_manifest():
