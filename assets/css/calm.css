@@ -38,3 +38,19 @@
 .bp-rs .bp-fan{margin-top:1rem;height:clamp(200px,17vw,250px);min-height:0}
 .bp-rs .bp-fan img{width:auto;height:92%;bottom:4%}
 @media (max-width:640px){.bp-rs .bp-fan img{height:78%}}
+
+/* 7. quiet buttons (owner, 15 Dec): the pink-tint pill becomes a plain text link with an arrow,
+      like "Shop Rheuma-Salve ->". Product-card buttons and full-width form buttons keep their box. */
+.btn-quiet:not(.btn-block):not(.plabel .btn-quiet){background:transparent!important;border-color:transparent!important;color:var(--brand-ink);
+  padding-inline:0;min-height:36px;gap:.4rem;font-size:.9rem;font-weight:600;border-radius:0}
+.btn-quiet:not(.btn-block):not(.plabel .btn-quiet):hover{background:transparent!important;color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.btn-quiet:not(.btn-block):not(.plabel .btn-quiet) .ic{transition:transform .3s var(--ease-out)}
+.btn-quiet:not(.btn-block):not(.plabel .btn-quiet):hover .ic{transform:translateX(3px)}
+@media (pointer:coarse){.btn-quiet:not(.btn-block):not(.plabel .btn-quiet){min-height:44px}}
+
+/* 8. tags (owner, 15 Dec): the award name with its ribbon is a small tag, clearly below title and description size */
+.ab-aw h3{align-items:center;gap:.35rem;font-size:.75rem;font-weight:600;line-height:1.35;letter-spacing:0;color:var(--brand-ink)}
+.ab-aw h3 .ic{width:14px;height:14px;margin-top:0}
+.ab-aw-body{gap:.35rem}
+.ab-aw-body>p{font-size:.9rem;font-weight:500;color:var(--ink);line-height:1.45;margin-bottom:.25rem}
+@media (max-width:640px){.ab-aw h3{font-size:.72rem}.ab-aw-body>p{font-size:.875rem}}

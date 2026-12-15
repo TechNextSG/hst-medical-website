@@ -357,7 +357,7 @@ html:not(.js) .wtb-panel+.wtb-panel{margin-top:32px}
 @media (pointer:coarse){.wtb-dir{position:relative}.wtb-dir::after{content:"";position:absolute;inset:-7px -4px}}
 
 /* ================================================================ end section, simplified (owner, 15 Dec): flat text + flat map */
-.wtb-end-sec{padding:clamp(1.75rem,3.5vw,2.75rem) 0;border-top:1px solid var(--line)}
+.wtb-end-sec{padding:clamp(1.75rem,3.5vw,2.75rem) 0}
 .wtb-end{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.25rem,3.5vw,3rem);align-items:stretch}
 .wtb-end-info{display:grid;align-content:start;gap:1.25rem}
 .wtb-end-b+.wtb-end-b{padding-top:1.25rem;border-top:1px solid var(--line)}
