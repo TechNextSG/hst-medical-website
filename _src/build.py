@@ -15,7 +15,7 @@ import chat_kb
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
 BASE = "https://technextsg.github.io/hst-medical-website/"
-V = "20261215b"
+V = "20261215d"
 PROTOTYPE = True
 TODAY = datetime.date.today().isoformat()
 
@@ -582,11 +582,10 @@ def matcher(cid, root, title):
         need = NEEDS.get(p["slug"], CATS[cid]["name"])
         usage = (p["usage"][0] if p["usage"] else "Use as directed on the label").split(". ")[0].rstrip(".")
         usage = re.sub(r"^(How To Use|Caution|Storage):\s*", "", usage)
-        chips += '<button type="button" class="need" aria-pressed="false" data-need="%s">%s<span>%s</span></button>' % (p["slug"], need_ic(p["slug"]), esc(need))
+        chips += '<button type="button" class="need" aria-pressed="false" data-need="%s"><span>%s</span></button>' % (p["slug"], esc(need))
         cards += f"""<article class="mcard" data-card="{p['slug']}">
   <a class="mimg" href="{root}products/{p['slug']}/" tabindex="-1" aria-hidden="true"><img src="{root}assets/img/products/{p['image']}-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></a>
-  <div class="mbody"><span class="mneed">{need_ic(p['slug'], 'nic nic-sm')}{esc(need)}</span>
-  <h3><a href="{root}products/{p['slug']}/">{esc(p['name'])}</a></h3><p class="msize">{esc(p['size'])}</p>
+  <div class="mbody"><h3><a href="{root}products/{p['slug']}/">{esc(p['name'])}</a></h3><p class="msize">{esc(p['size'])}</p>
   <p class="mfor">{esc(p['for'])}</p>
   <p class="muse"><b>How to use</b> {esc(usage)}</p></div>
   <div class="mfoot"><span class="price">{esc(money(p['price']))}<small>incl. GST</small></span>{add_btn(p, root, cls="btn btn-sm btn-card")}</div>
@@ -620,20 +619,6 @@ def build_home():
   <div class="counter">
     <div class="band-head"><div><h2 id="h-best">Best sellers</h2><p>What Singapore buys most, with the real price for the real pack.</p></div><a class="btn btn-quiet" href="shop/">All 51 products {IC['arrow']}</a></div>
     <div class="labels">{best_cards}</div>
-  </div>
-</section>
-
-<section class="band match-band" aria-labelledby="h-pain">
-  <div class="counter">
-    <div class="band-head"><div><h2 id="h-pain">Which pain relief do I need?</h2><p>{esc(GUIDES['pain-relief']['intro'])}</p></div><a class="btn btn-quiet" href="shop/pain-relief/">All pain relief {IC['arrow']}</a></div>
-    {matcher('pain-relief', root, 'Match the pain')}
-  </div>
-</section>
-
-<section class="band match-band" aria-labelledby="h-cough">
-  <div class="counter">
-    <div class="band-head"><div><h2 id="h-cough">Cough, cold or flu: match the symptom</h2><p>{esc(GUIDES['cough-cold-flu']['intro'])}</p></div><a class="btn btn-quiet" href="shop/cough-cold-flu/">All cough and cold {IC['arrow']}</a></div>
-    {matcher('cough-cold-flu', root, 'Match the symptom')}
   </div>
 </section>
 
@@ -694,7 +679,7 @@ def filters_html(root, active=None):
     def tile(cid, name, count, img_html):
         on = (cid == active) or (cid == "all" and active is None)
         href = "%sshop/%s" % (root, "" if cid == "all" else cid + "/")
-        return f'<a class="cat" role="button" aria-pressed="{"true" if on else "false"}" href="{href}" data-cat="{cid}"><span class="ct">{img_html}</span><span class="cn">{esc(name)}</span><span class="cc">{count}</span></a>'
+        return f'<a class="cat" role="button" aria-pressed="{"true" if on else "false"}" href="{href}" data-cat="{cid}"><span class="cn">{esc(name)}</span><span class="cc">{count}</span></a>'
     stack = "".join('<img src="%sassets/img/products/%s-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async">' % (root, i) for i in ("p27", "p03", "p23"))
     tiles = tile("all", "All products", len(PRODUCTS), '<span class="stack">%s</span>' % stack)
     for cid in CAT_ORDER:
@@ -727,7 +712,7 @@ def build_shop():
         guide = faq = ""
         if cid in GUIDES:
             g = GUIDES[cid]
-            guide = f"""<section aria-labelledby="h-guide" style="margin-bottom:2.5rem"><h2 id="h-guide" style="margin-bottom:.5rem">Which one do I need?</h2><p style="margin-bottom:1rem">{esc(g['intro'])}</p>{matcher(cid, root, 'Match the need')}</section>"""
+            # "Which one do I need?" picker removed from shelf pages (owner, 15 Dec); the home page keeps its two matcher bands
             faqs = "".join(f"<details class='acc'><summary>{esc(q)}{IC['plus']}</summary><div class='body'><p>{esc(a)}</p></div></details>" for q, a in g["faq"])
             faq = f"""<section class="band faq" aria-labelledby="h-faq"><div class="counter faq-grid">
   <div class="faq-intro">

@@ -1296,3 +1296,19 @@ ol.crumbs a:hover{color:var(--brand-ink)}
 .ncards-2 .nc-img img{height:auto;max-width:78%;max-height:96px}
 .ncards-2 .nc-title{font-size:1rem}
 @media (max-width:640px){.nc-img{aspect-ratio:auto}.ncards-2 .nc-img{width:104px}}
+
+/* ================================================================ simple filter chips (owner, 15 Dec): one flat pill for every filter
+   (shop range filters, home symptom chips, range link chips). No thumbnails, icons, shadows or lift. */
+.filters{gap:.35rem}
+.filters .cat,.need,.tab{display:inline-flex;flex-direction:row;align-items:center;gap:.35rem;min-height:32px;padding:.25rem .75rem;border:1px solid var(--line-2);border-radius:var(--r-pill);background:#fff;color:var(--ink);font:500 .82rem/1.2 var(--font);letter-spacing:0;box-shadow:none;transform:none;transition:border-color .2s var(--ease-out),color .2s var(--ease-out),background .2s var(--ease-out)}
+.filters .cn{font:inherit;letter-spacing:0}
+.filters .cc{min-width:0;padding:0;background:none;font-size:.75rem;font-weight:500;color:var(--muted)}
+.filters .cat:hover,.need:hover,.tab:hover{transform:none;box-shadow:none;background:#fff;border-color:var(--brand);color:var(--brand-ink)}
+.filters .cat[aria-pressed="true"],.need[aria-pressed="true"],.tab.stamped{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:none}
+.filters .cat[aria-pressed="true"] .cc{background:none;color:rgba(255,255,255,.85)}
+.tab small{font-size:.72rem;color:var(--muted)}
+.tab.stamped small{color:rgba(255,255,255,.7)}
+.filters .cat::before,.filters .cat::after,.need::before{content:none}
+.needs-l{font-size:.82rem}
+.need .nic{display:none}
+@media (pointer:coarse){.filters .cat,.need,.tab{min-height:36px}}
