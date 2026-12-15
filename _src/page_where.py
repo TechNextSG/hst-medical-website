@@ -107,7 +107,8 @@ def render(ctx, crumb):
         w, h = LOGO_WH.get(f, (240, 80))
         return '<img src="%s%s" alt="%s" width="%d" height="%d" decoding="async">' % (P, f, esc(c.get("logo_alt", c["name"]) if alt is None else alt), w, h)
 
-    # ---------------------------------------------------------------- hero + partner logo tiles
+    # ---------------------------------------------------------------- hero (logo tiles removed 15 Dec: the Find a store tabs
+    # right below already show each chain's logo and count, so the hero row was a duplicate)
     tiles = ""
     for i, c in enumerate(chains):
         n = len(c.get("stores", []))
@@ -127,7 +128,6 @@ def render(ctx, crumb):
       <p class="lead">On the shelf at Singapore's pharmacy chains, and online with island-wide delivery.</p>
       <div class="wtb-hero-acts"><a class="btn btn-stamp" href="#stores">Find a store {I['down']}</a><a class="btn btn-quiet" href="{root}shop/">Shop online {IC['arrow']}</a></div>
     </div>
-    <ul class="wtb-logos" aria-label="Pharmacy partners">{tiles}</ul>
   </div>
 </section>"""
 
