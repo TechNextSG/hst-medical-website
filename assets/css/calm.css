@@ -1,0 +1,30 @@
+/* calm.css (owner, 15 Dec) — loaded last on every page.
+   1. Buttons and selected controls: no coloured glow on hover, press or selection. Focus stays visible as an outline ring.
+   2. Clickable cards: a light neutral hover shadow only, no pink halo, no lift beyond 1px. */
+
+/* 1. buttons + selected states */
+.btn,.btn:hover,.btn:active,.btn-stamp,.btn-stamp:hover,.btn-light,.btn-light:hover,.btn-quiet:hover,.btn-card,.btn-card:hover,.btn-card:active,
+.plabel .btn:hover,.plabel .btn:active,.mfoot .btn:hover,.mfoot .btn:active,
+.bag,.bag:hover,.filters .cat,.filters .cat:hover,.filters .cat[aria-pressed="true"],.need,.need:hover,.need[aria-pressed="true"],.tab,.tab:hover,
+.pdp2 .pack label,.pdp2 .pack label:hover,.pdp2 .pack input:checked+label,.wtb-dir,.wtb-dir:hover,.wtb-tab[aria-selected="true"],
+.hc-launch,.hc-launch:hover,.hc-add,.hc-add:hover,.hc-send,.hc-send:hover{box-shadow:none!important}
+.btn:focus-visible,.bag:focus-visible,.plabel .btn:focus-visible,.btn-card:focus-visible,.mfoot .btn:focus-visible,
+.hc-launch:focus-visible,.hc-add:focus-visible,.hc-send:focus-visible,.hc-btn-p:focus-visible{box-shadow:none!important;outline:2px solid var(--ink);outline-offset:2px}
+.hc.is-open .hc-launch{box-shadow:0 0 0 1px var(--line-2)!important}
+
+/* 2. clickable cards: soft neutral hover */
+.label:hover,.plabel:hover,.bento a:hover,.awards .award:hover,.ab-award:hover,.trade-card:hover,.kowa-card:hover,.bp:hover,.nc:hover,
+.ab-lift:hover,.ab-visit .map:hover,.ab-cta-card:hover,.hn-card:hover .hn-art,.cbk:hover .cbk-vol,.cbk:focus-within .cbk-vol{box-shadow:0 8px 20px -16px rgba(31,41,51,.35)!important}
+.label:hover,.plabel:hover,.bento a:hover,.awards .award:hover,.ab-award:hover,.trade-card:hover,.kowa-card:hover,.bp:hover,.hn-card:hover,.ab-lift:hover,.ab-visit .map:hover{transform:none!important}
+
+/* 3. header: no hairline under the bar at the top of the page; the soft shadow appears only once scrolled */
+.site-header{border-bottom-color:transparent}
+
+/* 4. product cards: no hover box at all (owner, 15 Dec) — every product card, any page */
+.plabel,.plabel:hover,.plabel:focus-within,.plabel.label:hover,.labels>.plabel:hover,.mcard,.mcard:hover,.shelf>a:hover{box-shadow:none!important;background-color:transparent!important;transform:none!important}
+
+/* 5. breadcrumbs removed (owner, 15 Dec): give the first block on each page its own breathing room under the header */
+.page-head{margin-top:clamp(1rem,2vw,1.5rem)}
+.ar{margin-top:clamp(1.25rem,2.4vw,2rem)}
+.pdp2{margin-top:clamp(.75rem,1.6vw,1.25rem)}
+@media (max-width:760px){.ab-page>section:first-of-type{padding-top:1.25rem}}

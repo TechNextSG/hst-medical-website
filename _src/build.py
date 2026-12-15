@@ -15,7 +15,7 @@ import chat_kb
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
 BASE = "https://technextsg.github.io/hst-medical-website/"
-V = "20261215e"
+V = "20261215g"
 PROTOTYPE = True
 TODAY = datetime.date.today().isoformat()
 
@@ -227,7 +227,8 @@ def crumbs(root, items):
     for i, (label, href) in enumerate(items, start=2):
         lis.append('<li><a href="%s">%s</a></li>' % (href, esc(label)) if href else '<li aria-current="page">%s</li>' % esc(label))
         ld.append({"@type": "ListItem", "position": i, "name": label, **({"item": href.replace(root, BASE, 1)} if href else {})})
-    return '<ol class="crumbs" aria-label="Breadcrumb">%s</ol>' % "".join(lis), jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": ld})
+    # visible breadcrumb removed on every page (owner, 15 Dec); the BreadcrumbList JSON-LD stays for search engines
+    return "", jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": ld})
 
 NAV_IDS = ["pain", "cough", "shop", "where", "resellers", "about", "blog"]
 def page(out_rel, title, desc, body, active="", extra_head="", og_image=None, root=None, body_class=""):
