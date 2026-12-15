@@ -239,22 +239,25 @@ def render(ctx, crumb):
 
     # ---------------------------------------------------------------- visit HST Medical | stock HST Medical
     ext = (' <span class="wtb-ext-n">ext %s</span>' % esc(hq["ext"])) if hq.get("ext") else ""
-    tbc = "".join('<li>%s</li>' % esc(r.replace(' (to confirm)', '')) for r in RETAILERS_TBC)
-    tbc_html = f"""<div class="wtb-tbc"><h3>To be confirmed</h3><p>Stockists reported but not yet verified with HST Medical.</p><ul>{tbc}</ul></div>""" if tbc else ""
-    more = f"""<section class="wtb-more" aria-label="Visit or stock HST Medical">
-  <div class="counter wtb-more-grid">
-    <div class="wtb-visit wtb-rv">{I['pin']}
-      <h2>Visit HST Medical</h2>
-      <address><b>{esc(hq['name'])}</b>{esc(hq['address'])}</address>
-      <a class="wtb-tel wtb-hq-tel" href="tel:{dial(hq['tel'])}">{I['phone']}<span>{esc(hq['tel'])}{ext}</span></a>
-      {map_embed('HST Medical Pte Ltd, 152 Paya Lebar Road, Singapore')}
+    tbc_names = [r.replace(' (to confirm)', '') for r in RETAILERS_TBC]
+    tbc_html = ('<p class="wtb-end-note">Also reported, not yet verified with HST Medical: %s.</p>' % esc(", ".join(tbc_names))) if tbc_names else ""
+    # simplified 15 Dec (owner): no cards, no icons; two text blocks beside a flat map
+    more = f"""<section class="wtb-more wtb-end-sec" aria-label="Visit or stock HST Medical">
+  <div class="counter wtb-end">
+    <div class="wtb-end-info">
+      <div class="wtb-end-b">
+        <h2>Visit HST Medical</h2>
+        <address><b>{esc(hq['name'])}</b>{esc(hq['address'])}</address>
+        <a class="wtb-end-tel" href="tel:{dial(hq['tel'])}">{esc(hq['tel'])}{ext}</a>
+      </div>
+      <div class="wtb-end-b">
+        <h2>Stock HST Medical</h2>
+        <p>Retailers, clinics and distributors order direct from HST Medical.</p>
+        <a class="btn btn-stamp" href="{root}resellers/">Trade enquiries {IC['arrow']}</a>
+        {tbc_html}
+      </div>
     </div>
-    <div class="wtb-trade wtb-rv">{I['box']}
-      <h2>Stock HST Medical</h2>
-      <p>Retailers, clinics and distributors order direct from HST Medical.</p>
-      <a class="btn btn-stamp" href="{root}resellers/">Trade enquiries {IC['arrow']}</a>
-      {tbc_html}
-    </div>
+    {map_embed('HST Medical Pte Ltd, 152 Paya Lebar Road, Singapore')}
   </div>
 </section>"""
 

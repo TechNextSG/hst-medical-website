@@ -28,3 +28,13 @@
 .ar{margin-top:clamp(1.25rem,2.4vw,2rem)}
 .pdp2{margin-top:clamp(.75rem,1.6vw,1.25rem)}
 @media (max-width:760px){.ab-page>section:first-of-type{padding-top:1.25rem}}
+
+/* 6. Rheuma-Salve format links (Balm / Crème / Liniment / Patch / Medi-Stick): compact centred pills.
+   style.css gave them min-height 44 + flex, sections.css later reset display to inline-block, so the label sat at the top of a tall pill. */
+.bp-formats{gap:.35rem}
+.bp-formats a{display:inline-flex!important;align-items:center;justify-content:center;min-height:30px!important;padding:.25rem .75rem;line-height:1.2;font-size:.8rem;border-radius:var(--r-pill);background:rgba(255,255,255,.78);box-shadow:none!important}
+.bp-formats a:hover{transform:none;background:#fff;color:var(--brand-ink)}
+.bp-copy{position:relative;z-index:5}
+.bp-rs .bp-fan{margin-top:1rem;height:clamp(200px,17vw,250px);min-height:0}
+.bp-rs .bp-fan img{width:auto;height:92%;bottom:4%}
+@media (max-width:640px){.bp-rs .bp-fan img{height:78%}}
