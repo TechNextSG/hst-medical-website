@@ -11,9 +11,9 @@
   position:relative;isolation:isolate;overflow:visible;
   display:inline-flex;align-items:center;justify-content:flex-start;gap:.5rem;
   width:auto;max-width:calc(100% + var(--bx));justify-self:start;align-self:flex-start;
-  min-height:44px;margin:0 0 0 calc(-1 * var(--bx));padding:.55rem var(--bx);
+  min-height:40px;margin:0 0 0 calc(-1 * var(--bx));padding:.4rem var(--bx);
   border:0;border-radius:12px;background:none;box-shadow:none;transform:none;
-  color:var(--brand-ink);font:600 .94rem/1.1 var(--font);letter-spacing:-.005em;white-space:nowrap;
+  color:var(--brand-ink);font:600 .88rem/1.1 var(--font);letter-spacing:-.005em;white-space:nowrap;
   transition:color .22s var(--ease-out),box-shadow .3s var(--ease-out),transform .18s var(--ease-out);
 }
 .plabel .btn::before,.btn-card::before,.mfoot .btn::before{
@@ -21,12 +21,12 @@
   transform:none;clip-path:inset(0 100% 0 0 round 12px);
   transition:clip-path .42s var(--ease-out),background-color .2s;
 }
-.plabel .btn .ic,.btn-card .ic,.mfoot .btn .ic{width:18px;height:18px;transform:none;transition:transform .35s cubic-bezier(.34,1.6,.64,1)}
+.plabel .btn .ic,.btn-card .ic,.mfoot .btn .ic{width:18px;height:18px;transform:none;transition:transform .3s var(--ease-out)}
 
 @media (hover:hover){
   .plabel .btn:hover,.btn-card:hover,.mfoot .btn:hover{color:#fff;background:none;box-shadow:0 10px 20px -12px rgba(221,24,96,.7);transform:none}
   .plabel .btn:hover::before,.btn-card:hover::before,.mfoot .btn:hover::before{clip-path:inset(0 0 0 0 round 12px)}
-  .plabel .btn:hover .ic,.btn-card:hover .ic,.mfoot .btn:hover .ic{transform:translateY(-2px) rotate(-6deg)}
+  .plabel .btn:hover .ic,.btn-card:hover .ic,.mfoot .btn:hover .ic{transform:translateY(-1px) rotate(-4deg)}
 }
 .plabel .btn:focus-visible,.btn-card:focus-visible,.mfoot .btn:focus-visible{color:#fff;background:none;outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px var(--ink)}
 .plabel .btn:focus-visible::before,.btn-card:focus-visible::before,.mfoot .btn:focus-visible::before{clip-path:inset(0 0 0 0 round 12px)}
@@ -38,9 +38,10 @@
 
 /* phones: same behaviour, a touch smaller; still a 44px target */
 @media (max-width:760px){
-  .plabel .btn,.btn-card,.mfoot .btn{--bx:.6rem;min-height:44px;font-size:.88rem;width:auto}
+  .plabel .btn,.btn-card,.mfoot .btn{--bx:.6rem;min-height:40px;font-size:.84rem;width:auto}
   .mfoot .btn{align-self:flex-start}
 }
+@media (pointer:coarse){.plabel .btn::after,.btn-card::after,.mfoot .btn::after{content:"";position:absolute;left:0;right:0;top:50%;height:max(100%,44px);translate:0 -50%}}
 @media (prefers-reduced-motion:reduce){
   .plabel .btn,.btn-card,.mfoot .btn,.plabel .btn::before,.btn-card::before,.mfoot .btn::before,.plabel .btn .ic,.btn-card .ic,.mfoot .btn .ic{transition:none}
 }
@@ -49,7 +50,7 @@
    Desktop: a hairline axis through the dots; the magenta part is "history so far" and scrubs back to whichever
    milestone is hovered. Phones / tablets: a vertical line on the left, compact sub-text. Scroll-driven wipe-in
    where supported (no JS; everything is visible without it). */
-.tline{--n:4;--p:3;--g:clamp(1.25rem,3vw,2.75rem);position:relative;list-style:none;margin:clamp(1.75rem,3.5vw,2.75rem) 0 0;padding:4px 0 0;
+.tline{--n:4;--p:3;--g:clamp(1.25rem,3vw,2.75rem);position:relative;list-style:none;margin:clamp(1.25rem,2.5vw,1.75rem) 0 0;padding:4px 0 0;
   display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:var(--g)}
 .tline::before,.tline::after{content:"";position:absolute;left:8px;top:11px;height:2px;border-radius:2px;pointer-events:none}
 .tline::before{width:calc((100% + var(--g)) / var(--n) * (var(--n) - 1));background:var(--line-2)}
@@ -59,12 +60,12 @@
 .tline:has(.tl:nth-child(3):hover){--p:2}
 .tl{position:relative;min-width:0;max-width:none;margin:0;padding:0}
 .tl-dot{position:relative;z-index:1;display:block;width:16px;height:16px;border:2.5px solid var(--brand);border-radius:50%;background:#fff;
-  transition:background-color .25s,transform .4s cubic-bezier(.34,1.6,.64,1)}
+  transition:background-color .25s,transform .3s var(--ease-out)}
 .tl:last-child .tl-dot,.tl:hover .tl-dot{background:var(--brand)}
 .tl:hover .tl-dot{transform:scale(1.2)}
 .tl-year{display:block;margin-top:1.15rem;font:800 clamp(1.85rem,1.3rem + 1.3vw,2.55rem)/1 var(--font-display);letter-spacing:-.045em;color:var(--brand-ink);transition:color .25s}
-.tl h3{margin:.5rem 0 0;font-size:1.02rem;line-height:1.3;letter-spacing:-.01em}
-.tl p{margin:.3rem 0 0;max-width:30ch;font-size:.9rem;line-height:1.5;color:var(--ink-2)}
+.tl h3{margin:.4rem 0 0;font-size:1.1rem;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.tl p{margin:.2rem 0 0;max-width:30ch;font-size:.85rem;line-height:1.5;color:var(--ink-2)}
 .tline:has(.tl:hover) .tl:not(:hover) .tl-year{color:var(--muted)}
 @supports (animation-timeline: view()){
   @media (prefers-reduced-motion:no-preference){
@@ -80,8 +81,8 @@
   .tl:not(:last-child)::after{content:"";position:absolute;left:7px;top:calc(.3rem + 16px);bottom:calc(-1 * (1.15rem + .3rem));width:2px;background:var(--line-2)}
   .tl-dot{grid-row:1 / span 3;margin-top:.3rem}
   .tl-year{grid-column:2;margin-top:0;font-size:1.5rem}
-  .tl h3{grid-column:2;margin-top:.25rem;font-size:.96rem}
-  .tl p{grid-column:2;margin-top:.15rem;max-width:44ch;font-size:.85rem;line-height:1.45;color:var(--muted)}
+  .tl h3{grid-column:2;margin-top:.2rem;font-size:1rem}
+  .tl p{grid-column:2;margin-top:.15rem;max-width:44ch;font-size:.8rem;line-height:1.45;color:var(--muted)}
   @keyframes tl-wipe{from{clip-path:inset(-8px -8px 100% -8px)}to{clip-path:inset(-8px -8px -8px -8px)}}
 }
 @media (prefers-reduced-motion:reduce){.tline::after,.tl-dot,.tl-year{transition:none}}
@@ -134,3 +135,22 @@
 }
 @keyframes pdp-float{50%{translate:0 -8px}}
 @media (prefers-reduced-motion:reduce){.pdp2 .pdp-pack .zoomer img{animation:none}}
+
+
+/* Product-card foot = ONE row: price (with "incl. GST" under it) on the left, "Add to bag" on the right.
+   The button keeps its fill-on-hover box; its optical overhang moves to the right edge. On narrow cards
+   (2-up phones, <=210px) the label shortens to "Add" so the row never wraps. */
+.plabel{container-type:inline-size}
+.plabel .foot{display:flex;align-items:center;justify-content:flex-start;gap:.9rem;flex-wrap:nowrap}
+.plabel .foot .price{display:grid;gap:.05rem;line-height:1.15;min-width:0}
+.plabel .foot .price small{display:block;font-size:.68rem;line-height:1.2}
+/* card button = the site's small button size (34px, .82rem), sitting just after the price, not pushed to the edge */
+.plabel .foot .btn{--bx:.7rem;flex:none;align-self:center;justify-self:auto;min-height:34px;margin:0;padding:.3rem var(--bx);gap:.4rem;border-radius:10px;font-size:.82rem}
+.plabel .foot .btn::before{border-radius:10px}
+.plabel .foot .btn .ic{width:15px;height:15px}
+.plabel .foot .btn-quiet{min-height:34px;padding:.3rem .75rem}
+@container (max-width:210px){
+  .plabel .al2{display:none}
+  .plabel .foot{gap:.5rem}
+  .plabel .foot .btn{--bx:.55rem;gap:.3rem}
+}

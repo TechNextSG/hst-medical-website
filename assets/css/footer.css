@@ -1,74 +1,83 @@
 /* HST Medical: site footer (owned separately from style.css).
    Simplified light footer: logo + one line, one row of links, three contact links, legal line.
    No cards, no columns, no icon boxes. The full address and every desk live on /contact/.
-   Phones (<=760px): the same content in about half the height (see the last block). Desktop is unchanged. */
+   Compact pass 15 Dec: desktop one row (logo + blurb | links | contact) + slim legal row, about 130px; phones about 215px. */
 
 .site-footer{
   --ft-line:#f1dbe4;
-  margin-top:3rem;
-  padding-top:clamp(2.25rem,4vw,3.25rem);
+  margin-top:2rem;
+  padding-top:.9rem;
   background:#fff7fa;
   border-top:1px solid var(--ft-line);
   color:var(--ink-2);
-  font-size:.95rem;
-  line-height:1.55;
+  font-size:.88rem;
+  line-height:1.45;
   overflow-x:clip;
 }
 .site-footer p,.site-footer li{max-width:none}
 .site-footer ul{list-style:none;margin:0;padding:0}
-.site-footer .ic{flex:none;width:17px;height:17px}
+.site-footer .ic{flex:none;width:16px;height:16px}
 
-.ft-top-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem 3rem}
-.ft-brand{display:flex;align-items:center;gap:1.1rem;min-width:0}
-.ft-logo{display:block;flex:none;border-radius:10px}
-.ft-logo img{display:block;width:auto;height:58px}
-.site-footer .ft-blurb{margin:0;max-width:40ch;color:var(--ink-2);font-size:.92rem;line-height:1.5}
+/* desktop: one grid row (brand | nav | contact), legal row underneath */
+.site-footer .counter{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"brand nav contact" "legal legal legal";align-items:center;gap:0 2rem}
+.ft-top-row{display:contents}
+.ft-brand{grid-area:brand;display:flex;align-items:center;gap:.8rem;min-width:0}
+.ft-logo{display:block;flex:none;border-radius:8px}
+.ft-logo img{display:block;width:auto;height:40px}
+.site-footer .ft-blurb{margin:0;max-width:30ch;color:var(--ink-2);font-size:.8125rem;line-height:1.4}
 
-.ft-nav ul{display:flex;flex-wrap:wrap;gap:.15rem 1.6rem}
-.ft-nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600;text-decoration:none;
-  background:linear-gradient(var(--brand),var(--brand)) 0 calc(100% - 9px)/0 2px no-repeat;transition:color .2s,background-size .35s var(--ease-out)}
+.ft-nav{grid-area:nav;justify-self:center}
+.ft-nav ul{display:flex;flex-wrap:wrap;gap:.1rem 1.25rem;justify-content:center}
+.ft-nav a{position:relative;display:inline-flex;align-items:center;min-height:28px;color:var(--ink);font-size:.88rem;font-weight:600;text-decoration:none;
+  background:linear-gradient(var(--brand),var(--brand)) 0 calc(100% - 4px)/0 2px no-repeat;transition:color .2s,background-size .35s var(--ease-out)}
 .ft-nav a:hover,.ft-nav a:focus-visible{color:var(--brand-ink);background-size:100% 2px}
 
-.ft-contact{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem;margin-top:1.4rem!important;padding-top:1.1rem!important;border-top:1px solid var(--ft-line)}
-.ft-contact a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;color:var(--ink-2);text-decoration:none;transition:color .2s}
-.ft-contact .ic{color:var(--brand);transition:transform .35s cubic-bezier(.34,1.6,.64,1)}
+.ft-contact{grid-area:contact;display:flex;flex-direction:column;align-items:flex-start;gap:0;margin:0!important;padding:0!important}
+.ft-contact a{position:relative;display:inline-flex;align-items:center;gap:.45rem;min-height:24px;font-size:.88rem;color:var(--ink-2);text-decoration:none;transition:color .2s}
+.ft-contact .ic{color:var(--brand);transition:transform .3s var(--ease-out)}
 .ft-contact a:hover{color:var(--brand-ink)}
-.ft-contact a:hover .ic{transform:translateY(-2px) rotate(-8deg)}
+.ft-contact a:hover .ic{transform:translateY(-1px)}
 .ft-sh{display:none}                 /* short contact labels (Call / Email / Telegram) are phone-only */
 
-.ft-legal{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem;margin-top:.9rem;padding-block:1rem 1.4rem;border-top:1px solid var(--ft-line);font-size:.84rem;color:var(--muted,#6b7280)}
+.ft-legal{grid-area:legal;display:flex;flex-wrap:wrap;align-items:center;gap:.1rem 1.25rem;margin-top:.6rem;padding-block:.5rem .6rem;border-top:1px solid var(--ft-line);font-size:.78rem;color:var(--muted,#6b7280)}
 .ft-legal p{margin:0}
 .ft-legal a{color:inherit;text-decoration:none;font-weight:600}
 .ft-legal a:hover{color:var(--brand-ink)}
 .ft-legal .ft-note{flex:1 1 auto}
-.ft-top{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;margin-left:auto;color:var(--brand-ink)!important;font-weight:600;text-decoration:none}
-.ft-top .ic{transition:transform .35s cubic-bezier(.34,1.6,.64,1)}
-.ft-top:hover .ic{transform:translateY(-3px)}
+.ft-top{position:relative;display:inline-flex;align-items:center;gap:.3rem;min-height:24px;margin-left:auto;color:var(--brand-ink)!important;font-weight:600;text-decoration:none}
+.ft-top .ic{transition:transform .3s var(--ease-out)}
+.ft-top:hover .ic{transform:translateY(-2px)}
 
-/* ---- phones: logo + one short line, links in a 3-up grid, contact as one row, legal in three tight rows (about 325px) ---- */
+/* touch screens: visual size stays small, the hit area grows to 44px through an invisible extension */
+@media (pointer:coarse){
+  .ft-nav a::after,.ft-contact a::after,.ft-top::after,.ft-priv::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+  .ft-priv{position:relative}
+}
+
+/* ---- phones: logo + one short line, links in a 3-up grid, contact as one row, legal in tight rows (about 215px) ---- */
 @media (max-width:760px){
-  .site-footer{margin-top:1.75rem;padding-top:1.1rem;padding-bottom:.25rem;line-height:1.45}
-  .ft-top-row{display:grid;gap:.1rem}
-  .ft-brand{gap:.8rem}
-  .ft-logo{padding-block:3px}                                  /* 38px logo + 6px = a 44px tap target */
-  .ft-logo img{height:38px}
-  .site-footer .ft-blurb{font-size:var(--meta,.8125rem);line-height:1.4;max-width:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}   /* 2 lines from 375px up; 3 on 360px so "Singapore since 1994" is never cut */
+  .site-footer{margin-top:1.5rem;padding-top:.6rem;padding-bottom:0;line-height:1.4}
+  .site-footer .counter{display:block}
+  .ft-top-row{display:grid;gap:0}
+  .ft-brand{gap:.7rem}
+  .ft-logo img{height:34px}
+  .site-footer .ft-blurb{font-size:.78rem;line-height:1.35;max-width:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}   /* 2 lines from 375px up; 3 on 360px so "Singapore since 1994" is never cut */
 
-  .ft-nav ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 .5rem}
-  .ft-nav a{min-width:44px;font-size:.9375rem}
+  .ft-nav{margin-top:.1rem}
+  .ft-nav ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 .5rem;justify-content:stretch}
+  .ft-nav a{min-height:30px;font-size:.88rem}
 
-  .ft-contact{flex-wrap:nowrap;justify-content:space-between;gap:.25rem;margin-top:.15rem!important;padding-top:.1rem!important}
-  .ft-contact a{gap:.4rem;min-width:44px;font-size:.9rem}
+  .ft-contact{flex-direction:row;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:.25rem;margin-top:0!important;padding-top:0!important;border-top:1px solid var(--ft-line);margin-top:.15rem!important}
+  .ft-contact a{gap:.35rem;min-height:32px;font-size:.88rem}
   .ft-lg{display:none}
   .ft-sh{display:inline}
 
-  .ft-legal{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"id id" "priv top" "note note";gap:0;margin-top:.15rem;padding-block:.55rem .6rem;font-size:.75rem;line-height:1.45}
+  .ft-legal{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"id id" "priv top" "note note";gap:0;margin-top:0;padding-block:.2rem .5rem;font-size:.72rem;line-height:1.4}
   .ft-copy{display:contents}                                   /* its parts become grid items so Privacy and Top share a row */
   .ft-id{grid-area:id}
   .ft-dot{display:none}
-  .ft-priv{grid-area:priv;justify-self:start;display:inline-flex;align-items:center;min-height:44px;font-size:.8125rem}
-  .ft-top{grid-area:top;justify-self:end;margin-left:0;min-width:44px;justify-content:flex-end;font-size:.8125rem}
-  .ft-legal .ft-note{grid-area:note;margin-top:-.2rem}
+  .ft-priv{grid-area:priv;justify-self:start;display:inline-flex;align-items:center;min-height:28px;font-size:.78rem}
+  .ft-top{grid-area:top;justify-self:end;margin-left:0;justify-content:flex-end;min-height:28px;font-size:.78rem}
+  .ft-legal .ft-note{grid-area:note}
 }
-@media (pointer:coarse){.ft-nav a{min-width:44px}}   /* touch screens wider than a phone (landscape, tablets): link boxes stay 44px wide; a mouse sees the footer as before */
 @media (prefers-reduced-motion:reduce){.site-footer *{transition:none!important}}

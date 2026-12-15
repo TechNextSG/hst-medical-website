@@ -15,7 +15,7 @@ import chat_kb
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
 BASE = "https://technextsg.github.io/hst-medical-website/"
-V = "20261007e"
+V = "20261215a"
 PROTOTYPE = True
 TODAY = datetime.date.today().isoformat()
 
@@ -176,6 +176,28 @@ def add_btn(p, root, cls="btn btn-sm", from_pdp=False, label="Add to bag"):
     return ('<button class="%s" data-add data-id="%s" data-name="%s" data-price="%s" data-variant="%s" data-code="%s" data-img="assets/img/products/%s-thumb.webp" data-url="products/%s/"%s>%s %s</button>'
             % (cls, p["slug"], esc(p["name"]), v["price"], esc(v["label"]), v["code"], p["image"], p["slug"], " data-from-pdp" if from_pdp else "", IC["bag"], label))
 
+def what_it_is(desc):
+    """Product description for the flat info block: a short lead (about two sentences) and, when longer,
+    the rest plus any inline bullet points behind a native <details> "Read more" (no JS, Classic Editor safe)."""
+    desc = re.sub(r"\s+", " ", desc or "").strip()
+    parts = [x.strip(" .") for x in re.split(r"\s*[\u2022]\s*", desc) if x.strip(" .")]
+    body, points = (parts[0] + ".") if parts else "", parts[1:]
+    sents = re.split(r"(?<=[.!?])\s+(?=[A-Z])", body)
+    lead, rest = "", []
+    for k, x in enumerate(sents):
+        if not lead or (len(lead) + len(x) < 240 and k < 2):
+            lead = (lead + " " + x).strip()
+        else:
+            rest = sents[k:]; break
+    html = "<p>%s</p>" % esc(lead)
+    more = ("<p>%s</p>" % esc(" ".join(rest))) if rest else ""
+    if points:
+        more += '<ul class="ps-points">%s</ul>' % "".join("<li>%s</li>" % esc(x.rstrip(".") + ".") for x in points)
+    if more:
+        html += '<details class="ps-more"><summary><span class="sm-o">Read more</span><span class="sm-c">Show less</span></summary>%s</details>' % more
+    return html
+
+
 def product_label(p, root):
     img = "%sassets/img/products/%s-thumb.webp" % (root, p["image"])
     url = "%sproducts/%s/" % (root, p["slug"])
@@ -185,7 +207,7 @@ def product_label(p, root):
   <div class="body"><span class="brand {brand_class(p['brand'])}">{esc(brand_label(p['brand']))} · {esc(p['size'])}</span>
   <h3><a href="{url}">{esc(p['name'])}</a></h3>
   <p class="for">For: {esc(p['for'])}</p></div>
-  <div class="foot"><span class="price">{esc(money(p['price']))}<small>{'incl. GST' if p['price'] else 'ask in store'}</small></span>{add_btn(p, root)}</div>
+  <div class="foot"><span class="price">{esc(money(p['price']))}<small>{'incl. GST' if p['price'] else 'ask in store'}</small></span>{add_btn(p, root, label='<span class="al">Add<span class="al2"> to bag</span></span>')}</div>
 </article>"""
 
 def compare_table(cid, root, with_price=True):
@@ -754,6 +776,7 @@ def build_products():
             (need_ic(p["slug"], "ic") or AIC["leaf"], "For", p["for"]), (AIC["flask"], "How to use", use1), (AIC["store"], "Origin", (p["country"] or "See pack") + halal)])
         caution = 'External use only. Not for broken skin; ask a pharmacist before use in pregnancy or for young children.' if p['category'] in ('pain-relief', 'traditional-pain-relief') else 'A health supplement or herbal remedy, not a substitute for medical care. Ask a pharmacist if symptoms persist.'
         partners = "".join('<li><img src="%sassets/img/partners/%s.webp" alt="%s" width="%d" height="%d" loading="lazy" decoding="async"></li>' % (root, f, n, w_, h_) for f, n, w_, h_ in (("guardian", "Guardian", 875, 226), ("nhg-polyclinics", "NHG Polyclinics", 834, 240))) + "".join("<li class=\"pt\">%s</li>" % n for n in ("Watsons", "Essentials Pharmacy"))
+        what_html = what_it_is(p["description"])
         body = f"""
 <main id="main"><div class="counter">{crumb}
 <article class="pdp2 {brand_class(p['brand'])}" data-pdp>
@@ -779,10 +802,12 @@ def build_products():
 <div class="buybar" data-buybar hidden><img src="{root}assets/img/products/{p['image']}-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><span class="bb-t"><b>{esc(p['name'])}</b><small data-price-out>{esc(money(v0['price']))}</small></span><button class="btn btn-stamp" type="button" data-buybar-add{' hidden' if not v0['price'] else ''}>{IC['bag']} Add</button></div>
 <section class="band pdp-info" aria-label="Product information">
   <div class="counter">
-    <div class="pdp-cards">
-      <article class="pdp-card"><svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><h2>What it is</h2><p>{esc(p['description'])}</p></article>
-      <article class="pdp-card"><svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l-1 4h-4z"/><path d="M8 8h8l1 12H7z"/><path d="M10 13h4"/></svg><h2>How to use</h2><ol class="pdp-steps">{steps}</ol></article>
-      <article class="pdp-card"><svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15z"/><path d="M5 19c3-4 6-7 10-9"/></svg><h2>Active ingredients</h2><ul class="pdp-ingr">{ingr_items}</ul></article>
+    <div class="pdp-spec">
+      <div class="ps-what"><h2><svg class="ps-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>What it is</h2>{what_html}</div>
+      <div class="ps-side">
+        <div class="ps-block"><h2><svg class="ps-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l-1 4h-4z"/><path d="M8 8h8l1 12H7z"/><path d="M10 13h4"/></svg>How to use</h2><ol class="pdp-steps">{steps}</ol></div>
+        <div class="ps-block"><h2><svg class="ps-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15z"/><path d="M5 19c3-4 6-7 10-9"/></svg>Active ingredients</h2><ul class="pdp-ingr">{ingr_items}</ul></div>
+      </div>
     </div>
     <p class="caution pdp-caution"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>Always read the label and follow directions for use. {caution}</span></p>
     <div class="pdp-where"><div><h2>Also on the shelf at</h2><p>Singapore's pharmacy chains carry the core HST Medical® range.</p></div><ul>{partners}</ul><a class="btn btn-quiet" href="{root}where-to-buy/">Find a store {IC['arrow']}</a></div>

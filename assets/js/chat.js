@@ -2251,11 +2251,19 @@
     function sync() {
       var nav = d.getElementById('site-nav'), bb = d.querySelector('.buybar');
       root.classList.toggle('hc--hide', !!(nav && nav.classList.contains('open')) || d.documentElement.classList.contains('intro'));
+      root.classList.toggle('hc--nobook', !!d.querySelector('.bag-grid'));
       root.classList.toggle('hc--lift', !!(bb && bb.classList.contains('show')));
     }
     /* the book steps aside while the footer is in view; the whole stack fades while it would sit on a footer link */
     function checkFoot() {
-      if (!foot || isOpen) { root.classList.remove('hc--foot', 'hc--cover'); return; }
+      if (isOpen) { root.classList.remove('hc--foot', 'hc--cover'); return; }
+      /* bag + checkout: the catalogue book never shows; on phones the stack fades while it would sit on the order summary */
+      var sum = phone() ? d.querySelector('.bag-grid .summary') : null, sumCover = false;
+      if (sum) {
+        var smr = sum.getBoundingClientRect(), lr = UI.launch.getBoundingClientRect();
+        sumCover = smr.bottom > 0 && smr.top < w.innerHeight && hits(lr, smr, 6);
+      }
+      if (!foot) { root.classList.remove('hc--foot'); root.classList.toggle('hc--cover', sumCover); return; }
       var fr = foot.getBoundingClientRect(), inView = fr.top < w.innerHeight && fr.bottom > 0, cover = false;
       root.classList.toggle('hc--foot', inView);
       if (inView) {
@@ -2267,7 +2275,7 @@
           if (r.width && r.height && r.bottom > 0 && r.top < w.innerHeight && hits(r, box, 6)) cover = true;
         });
       }
-      root.classList.toggle('hc--cover', cover);
+      root.classList.toggle('hc--cover', cover || sumCover);
     }
     function setAway(v) { if (v !== away) { away = v; root.classList.toggle('hc--away', v); } }
     function onScroll() {

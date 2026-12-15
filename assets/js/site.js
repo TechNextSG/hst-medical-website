@@ -81,7 +81,7 @@
     var variant = b.getAttribute('data-variant') || '', id = b.getAttribute('data-id') + (variant ? '|' + variant : ''), c = load();
     var hit = c.filter(function (i) { return i.id === id; })[0];
     if (hit) hit.qty += q; else c.push({ id: id, name: b.getAttribute('data-name'), variant: variant, code: b.getAttribute('data-code') || '', price: p, img: b.getAttribute('data-img'), url: b.getAttribute('data-url'), qty: q });
-    save(c); fly(b);
+    save(c); renderBag(); fly(b);
     var t = b.innerHTML; b.classList.add('is-added'); b.innerHTML = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> In your bag';
     setTimeout(function () { b.classList.remove('is-added'); b.innerHTML = t; }, 1600);
     var n = c.reduce(function (s, i) { return s + i.qty; }, 0);
@@ -109,9 +109,13 @@
     d.querySelectorAll('[data-total]').forEach(function (e) { e.textContent = money(sub + ship); });
     d.querySelectorAll('[data-free]').forEach(function (e) { e.textContent = !sub ? 'Free delivery on orders above ' + money(FREE) + '.' : (sub > FREE ? 'You have free island-wide delivery.' : 'Add ' + money(Math.max(0.01, FREE - sub + 0.01)) + ' more for free delivery.'); });
     d.querySelectorAll('.meter i').forEach(function (e) { e.style.transform = 'scaleX(' + Math.min(1, sub / FREE) + ')'; });
-    d.querySelectorAll('[data-needs-items]').forEach(function (e) { e.toggleAttribute('disabled', !c.length); e.setAttribute('aria-disabled', !c.length); });
+    d.querySelectorAll('[data-needs-items]').forEach(function (e) { e.setAttribute('aria-disabled', !c.length ? 'true' : 'false'); });
   }
   renderBag();
+  d.addEventListener('click', function (ev) {
+    var g = ev.target.closest('[data-needs-items][aria-disabled="true"]'); if (!g) return;
+    ev.preventDefault(); ev.stopImmediatePropagation(); say('Your bag is empty. Add a product first.');
+  }, true);
   d.addEventListener('click', function (ev) {
     var b = ev.target.closest('[data-rm]'); if (!b) return;
     var c = load(), id = b.getAttribute('data-rm'), removed = c.filter(function (i) { return i.id === id; })[0];
