@@ -54,3 +54,14 @@
 .ab-aw-body{gap:.35rem}
 .ab-aw-body>p{font-size:.9rem;font-weight:500;color:var(--ink);line-height:1.45;margin-bottom:.25rem}
 @media (max-width:640px){.ab-aw h3{font-size:.72rem}.ab-aw-body>p{font-size:.875rem}}
+
+/* 9. "51 products" banner (owner, 15 Dec): packs in one row, fully inside the card, between the copy and the arrow */
+.ball-fan{display:flex;align-items:flex-end;justify-content:center;top:12%;bottom:10%;height:auto;translate:none;left:44%;right:4.5rem;width:auto}
+.ball-fan img,.ball-fan img:nth-child(3){position:static;flex:0 1 auto;width:auto;height:80%;max-width:22%;object-fit:contain;margin:0 -4px;transform:none!important}
+.ball-fan img:nth-child(3){height:100%}
+.ball-fan img:first-child,.ball-fan img:last-child{display:none}
+.ball-fan img{max-width:30%!important;margin:0!important}
+.ball-fan img+img{margin-left:-6px!important}
+.ball-fan{left:47%!important;right:5.5rem!important}
+.bento .b-all .bt{max-width:40%}
+@media (max-width:1100px){.ball-fan{display:none}.bento .b-all .bt{max-width:none}}
