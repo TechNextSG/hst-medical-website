@@ -263,7 +263,7 @@
   function catOf(id) { for (var i = 0; i < KB.cats.length; i++) if (KB.cats[i].id === id) return KB.cats[i]; return null; }
   function pageOf(id) { for (var i = 0; i < KB.pages.length; i++) if (KB.pages[i].id === id) return KB.pages[i]; return null; }
   function chainOf(id) { for (var i = 0; i < KB.chains.length; i++) if (KB.chains[i].id === id) return KB.chains[i]; return null; }
-  function href(rel) { return /^(https?:)?\/\//.test(rel) || rel.charAt(0) === '/' ? rel : ROOT + rel; }   /* EasyCart gives absolute image and product URLs */
+  function href(rel) { if (/^(https?:)?\/\//.test(rel) || rel.charAt(0) === '/') return rel; if (CFG.assets && rel.indexOf('assets/') === 0) return CFG.assets + rel.slice(7); return ROOT + rel; }   /* EasyCart gives absolute image and product URLs */
 
   /* spelling repair of one word against the vocabulary (same first letter, edits scaled to length) */
   function correctToken(t) {
@@ -2164,7 +2164,7 @@
     STATE = initState();
     var root = d.createElement('div');
     root.className = 'hc'; root.id = 'hc';
-    var cover = ROOT + 'assets/img/catalogue/p001.webp';
+    var cover = href('assets/img/catalogue/p001.webp');
     root.innerHTML =
       '<a class="hc-book" href="' + esc(KB_FLIP) + '" target="_blank" rel="noopener" aria-label="Product catalogue (opens in a new tab)">'
       + '<span class="hc-bk" aria-hidden="true"><span class="hc-bk-b"></span><span class="hc-bk-s"></span><span class="hc-bk-r"></span><span class="hc-bk-f"><img src="' + esc(cover) + '" alt="" width="339" height="480" decoding="async"></span></span>'

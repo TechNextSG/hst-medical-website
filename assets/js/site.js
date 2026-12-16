@@ -28,8 +28,12 @@
   /* bag storage */
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
   function save(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) { say('Your browser blocks storage, so the bag cannot be kept between pages.'); } paint(); }
+  /* WordPress: window.HST_WP (theme functions.php) means the bag is WP EasyCart's cart, not this demo bag */
+  var WP = window.HST_WP || null, wpCount = WP ? (+WP.count || 0) : 0;
+  if (WP) d.querySelectorAll('a.bag, a.mbar-bag').forEach(function (a) { a.href = WP.cart; });
+  if (WP && !wpCount) { try { localStorage.removeItem(KEY); } catch (e) {} } /* EasyCart cart empty (new visit, order placed): Ask HST's bag list starts empty too */
   function paint() {
-    var n = load().reduce(function (s, i) { return s + i.qty; }, 0);
+    var n = WP ? wpCount : load().reduce(function (s, i) { return s + i.qty; }, 0);
     d.querySelectorAll('.bag .count, .mbar-bag .count').forEach(function (el) { el.textContent = n; el.hidden = !n; });
     d.querySelectorAll('.bag').forEach(function (el) { el.setAttribute('aria-label', 'Bag, ' + n + ' item' + (n === 1 ? '' : 's')); });
   }
@@ -72,6 +76,34 @@
     var c = load(); c.forEach(function (i) { if (i.id === id) i.qty = v; }); save(c); renderBag();
   });
 
+  /* WordPress: add through the theme's bridge to EasyCart's add-to-cart */
+  function wpAdd(b, variant, q) {
+    var fd = new FormData(); fd.append('action', 'hst_add'); fd.append('id', b.getAttribute('data-id') || ''); fd.append('variant', variant); fd.append('qty', q);
+    b.classList.add('is-busy');
+    fetch(WP.ajax, { method: 'POST', body: fd, credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (res) {
+      b.classList.remove('is-busy');
+      var r0 = res && res[0] || {};
+      if (r0.added === false) { if (r0.redirect) location.href = r0.redirect; else say('Sorry, this pack could not be added. Please try again.'); return; }
+      wpCount = +r0.total_items || wpCount + q; paint(); fly(b);
+      var t = b.innerHTML; b.classList.add('is-added'); b.innerHTML = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> In your bag';
+      setTimeout(function () { b.classList.remove('is-added'); b.innerHTML = t; }, 1600);
+      say(b.getAttribute('data-name') + (variant ? ', ' + variant : '') + ' added. ' + wpCount + ' item' + (wpCount === 1 ? '' : 's') + ' in your bag.');
+    }).catch(function () { b.classList.remove('is-busy'); say('Sorry, the bag could not be reached. Please try again.'); });
+  }
+  /* Ask HST keeps its own bag list; in WordPress anything it adds is also added to the EasyCart cart */
+  if (WP) {
+    var saveDemo = window.HSTBag.save;
+    window.HSTBag.save = function (c) {
+      var prev = {}; load().forEach(function (i) { prev[i.id] = i.qty; });
+      (c || []).forEach(function (i) {
+        var more = i.qty - (prev[i.id] || 0); if (more <= 0) return;
+        var b = d.createElement('button'); b.setAttribute('data-id', String(i.id).split('|')[0]); b.setAttribute('data-name', i.name || '');
+        wpAdd(b, i.variant || '', more);
+      });
+      saveDemo(c);
+    };
+  }
+
   /* add to bag */
   d.addEventListener('click', function (ev) {
     var b = ev.target.closest('[data-add]'); if (!b || b.hidden) return;
@@ -79,6 +111,7 @@
     var p = parseFloat(b.getAttribute('data-price')) || 0; if (!p) { say('This pack size is price on request.'); return; }
     var q = 1, qi = d.getElementById('qty'); if (qi && b.hasAttribute('data-from-pdp')) q = Math.max(1, parseInt(qi.value, 10) || 1);
     var variant = b.getAttribute('data-variant') || '', id = b.getAttribute('data-id') + (variant ? '|' + variant : ''), c = load();
+    if (WP) { wpAdd(b, variant, q); return; }
     var hit = c.filter(function (i) { return i.id === id; })[0];
     if (hit) hit.qty += q; else c.push({ id: id, name: b.getAttribute('data-name'), variant: variant, code: b.getAttribute('data-code') || '', price: p, img: b.getAttribute('data-img'), url: b.getAttribute('data-url'), qty: q });
     save(c); renderBag(); fly(b);

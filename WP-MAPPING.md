@@ -56,3 +56,17 @@ minify plugins that move or delay inline scripts do not break them.
 | Old product URLs | — | Load `WP-REDIRECTS.csv` (85 rows, 5 marked REVIEW) into the redirect plugin |
 | `sitemap.xml`, `robots.txt` | Static files | Do not copy; WordPress core sitemap and robots filter |
 | Fonts | Google Fonts | Self-host in the theme |
+
+
+## Tested in a local WordPress (16 Dec 2026)
+
+The whole site was built as a classic theme and run in a local WordPress 6 + WP EasyCart 6.0.9 test site (WordPress Playground, `C:/Users/leuss/ClaudeWork/hst-wp`). What it proved:
+
+| Part | How it works in WordPress |
+|---|---|
+| Pages | 76 pages, one WordPress page each, same URLs. Theme `hst` renders each from `pages/<path>.php`. |
+| Products | 80 EasyCart products, one per pack size (item code = model number; packs with no code get `HST-<slug>-<n>`). 3 price-on-request packs stay off sale. Brands = manufacturers, 11 shelves = categories. |
+| Add to bag | Site buttons and Ask HST call the theme's `hst_add` AJAX, which hands over to EasyCart's own add-to-cart. `site.js` switches to this when `window.HST_WP` is set; the static prototype keeps its demo bag. |
+| Cart and checkout | EasyCart's cart on `/cart/`; `/checkout/` opens EasyCart's checkout step. Styled by the theme's `easycart.css`. Singapore only, S$, S$1.99 delivery up to S$30, free above. |
+| Payment | Test site used EasyCart's manual "bank transfer / PayNow" option. Live site: connect HST's own Stripe, PayPal or HitPay account in EasyCart settings. |
+| Test order | Order #1 placed end to end: product page, cart, details, delivery, payment, receipt. |
