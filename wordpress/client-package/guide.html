@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HST Medical - WordPress Install Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:16mm 16mm 18mm}
+*{box-sizing:border-box}
+body{margin:0;font:400 10pt/1.55 Inter,system-ui,sans-serif;color:#1f2933;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;color:#1f2933;letter-spacing:-.01em}
+.top{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #dd1860;padding-bottom:8mm;margin-bottom:7mm}
+.top img{height:15mm}
+.top .meta{text-align:right;font-size:8.5pt;color:#6b7280}
+h1{font-size:21pt;font-weight:800;margin:0 0 2mm}
+.lead{font-size:11pt;color:#4b5563;margin:0 0 7mm;max-width:150mm}
+h2{font-size:12.5pt;font-weight:800;margin:8mm 0 3mm;display:flex;align-items:center;gap:3mm}
+h2 .n{display:inline-grid;place-items:center;width:7mm;height:7mm;border-radius:50%;border:1.5px solid #dd1860;color:#a8114a;font-size:9.5pt}
+table{width:100%;border-collapse:collapse;font-size:9.5pt}
+th{text-align:left;font-weight:600;color:#6b7280;font-size:8.5pt;text-transform:uppercase;letter-spacing:.04em;border-bottom:1px solid #e5e9ee;padding:2mm 3mm 2mm 0}
+td{border-bottom:1px solid #e5e9ee;padding:2.4mm 3mm 2.4mm 0;vertical-align:top}
+td:first-child{white-space:nowrap;font-weight:600}
+code,.file{font:600 9pt/1.3 Consolas,"Cascadia Mono",monospace;color:#a8114a}
+ol.steps{margin:0;padding-left:5.5mm}
+ol.steps li{margin:0 0 1.6mm}
+.path{font-weight:600}
+.note{border-left:3px solid #dd1860;padding:2.5mm 4mm;background:#fdf2f6;margin:4mm 0;font-size:9.5pt}
+.shot{margin:4mm 0 0;border:1px solid #e5e9ee;border-radius:2mm;overflow:hidden}
+.shot img{display:block;width:100%}
+.cap{font-size:8.5pt;color:#6b7280;margin-top:1.5mm}
+.page2{break-before:page}
+h2{break-after:avoid}
+table,ol.steps,.shot,.note,tr{break-inside:avoid}
+h2.first{margin-top:0}
+.foot{margin-top:8mm;padding-top:3mm;border-top:1px solid #e5e9ee;font-size:8.5pt;color:#6b7280}
+</style>
+</head>
+<body>
+<div class="top">
+  <img src="logo.png" alt="HST Medical">
+  <div class="meta">WordPress website package<br>Version {{VERSION}} · {{DATE}}</div>
+</div>
+
+<h1>Install the new website on WordPress</h1>
+<p class="lead">This package turns a WordPress site into the new HST Medical website: every page, the shop with {{PRODUCTS}} products, the bag and checkout. It takes about 10 minutes and needs no coding.</p>
+
+<h2><span class="n">i</span>What is in the package</h2>
+<table>
+<tr><th>File</th><th>What it is</th></tr>
+<tr><td><span class="file">hst-medical-theme.zip</span></td><td>The website design: all pages, photos, product pages, health notes, the shop look and the chat helper. Upload it as a theme.</td></tr>
+<tr><td><span class="file">hst-medical-setup.zip</span></td><td>A one-time helper. It creates the pages, loads the products into WP EasyCart and sets the store to Singapore. Delete it after use.</td></tr>
+<tr><td>This guide</td><td>The steps below.</td></tr>
+</table>
+
+<h2><span class="n">!</span>Before you start</h2>
+<table>
+<tr><td>WordPress</td><td>Version 6.0 or newer, PHP 7.4 or newer, and an administrator login.</td></tr>
+<tr><td>Upload size</td><td>The theme file is {{THEME_MB}} MB. If WordPress says the file is too large, ask the hosting company to raise the upload limit to 16 MB, or unzip it into <code>wp-content/themes/</code> with the hosting File Manager.</td></tr>
+<tr><td>Which site</td><td>Install it on a new or staging WordPress site first. The setup replaces the current theme and sets the home page, so an existing website will change straight away.</td></tr>
+<tr><td>Backup</td><td>If the site already has content, take a backup in the hosting panel first.</td></tr>
+</table>
+
+<h2 class="page2 first"><span class="n">1</span>Install WP EasyCart (the shop)</h2>
+<ol class="steps">
+<li>In WordPress, go to <span class="path">Plugins &gt; Add New Plugin</span>.</li>
+<li>Search for <b>WP EasyCart</b>. On <b>WP EasyCart: Shopping Cart and eCommerce Store</b>, click <b>Install Now</b>, then <b>Activate</b>.</li>
+<li>Skip WP EasyCart’s own “Initial Setup” screens. The setup helper in step 3 fills them in for HST.</li>
+</ol>
+
+<h2><span class="n">2</span>Upload the website theme</h2>
+<ol class="steps">
+<li>Go to <span class="path">Appearance &gt; Themes &gt; Add New Theme &gt; Upload Theme</span>.</li>
+<li>Choose <span class="file">hst-medical-theme.zip</span> and click <b>Install Now</b>.</li>
+<li>Click <b>Activate</b> under “HST Medical”.</li>
+</ol>
+
+<h2><span class="n">3</span>Upload and run the setup helper</h2>
+<ol class="steps">
+<li>Go to <span class="path">Plugins &gt; Add New Plugin &gt; Upload Plugin</span>.</li>
+<li>Choose <span class="file">hst-medical-setup.zip</span>, click <b>Install Now</b>, then <b>Activate Plugin</b>. The <span class="path">Tools &gt; HST Medical setup</span> page opens.</li>
+<li>Both checks should say <b>Ready</b>. Click <b>Run setup</b> and wait about 30 seconds.</li>
+<li>When it says <b>Setup finished</b>, go to <span class="path">Plugins</span>, then <b>Deactivate</b> and <b>Delete</b> “HST Medical Setup”.</li>
+</ol>
+<div class="shot"><img src="setup-screen.png" alt="The HST Medical setup page after Run setup"></div>
+<p class="cap">The setup page after <b>Run setup</b>: pages, products, brands and shelves are listed.</p>
+
+<h2 class="page2 first"><span class="n">4</span>Store settings to fill in</h2>
+<table>
+<tr><th>Setting</th><th>Where</th><th>What to do</th></tr>
+<tr><td>Card payments</td><td><span class="path">WP EasyCart &gt; Settings &gt; Payments</span></td><td>Connect HST's payment provider account. Until then, checkout offers bank transfer / PayNow; add HST's bank details to that message.</td></tr>
+<tr><td>Order emails</td><td><span class="path">WP EasyCart &gt; Settings &gt; Email</span></td><td>Set the address that sends and receives order emails.</td></tr>
+<tr><td>Search engines</td><td><span class="path">Settings &gt; Reading</span></td><td>Leave “Discourage search engines” ticked on a staging site. Untick it when the site goes live.</td></tr>
+</table>
+
+<h2><span class="n">i</span>Already set by the setup</h2>
+<table>
+<tr><td>Currency</td><td>Singapore dollars (S$). Prices include GST.</td></tr>
+<tr><td>Delivery</td><td>Singapore only. S$1.99 for orders of S$30 and below, free above S$30.</td></tr>
+<tr><td>Products</td><td>{{PRODUCTS}} products, one per pack size, with brand, shelf, price and photo. {{SKIPPED}} pack sizes sold on request are left out. Edit them any time in <span class="path">WP EasyCart &gt; Products</span>.</td></tr>
+<tr><td>Pages and links</td><td>The same page addresses as the new design, for example <code>/shop/</code>, <code>/products/…/</code>, <code>/about/</code>, <code>/cart/</code>.</td></tr>
+</table>
+
+<div class="note"><b>Moving the site to another address later</b> (for example from staging to the live domain): upload the setup helper again and click <b>Run setup</b> once more. It updates the product photo links and never makes duplicates.</div>
+
+<div class="foot">HST Medical Pte Ltd · WordPress website package {{VERSION}}</div>
+</body>
+</html>

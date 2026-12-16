@@ -6,7 +6,8 @@ header('Content-Type: text/plain');
 if (!current_user_can('manage_options') && php_sapi_name() !== 'cli' && empty($_GET['local'])) { exit('forbidden'); }
 
 switch_theme('hst');
-update_option('permalink_structure', '/%postname%/');
+global $wp_rewrite;
+$wp_rewrite->set_permalink_structure('/%postname%/');   /* on the live object too, so the flush below builds pretty rules */
 update_option('blogname', 'HST Medical');
 update_option('blogdescription', 'Remedies formulated by pharmacists and TCM physicians. Singapore since 1994.');
 
@@ -47,5 +48,6 @@ foreach ($paths as $path) {
     hst_ensure($path, hst_title_of($file, basename($path)));
     $made++;
 }
+$wp_rewrite->init();
 flush_rewrite_rules();
 echo "theme: " . get_stylesheet() . "\npages: $made\nfront page: " . get_option('page_on_front') . "\n";

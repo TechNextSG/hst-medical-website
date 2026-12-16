@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clear Eyes Plus (60 vegicaps) — HST Medical® | HST Medical</title>
 <meta name="description" content="Eye Health. For Maintains healthy vision, Helps relieve eye fatigue. Clear Eye Plus is specially formulated with a combination of premium Chinese herbs and ph">
-<meta name="robots" content="noindex,nofollow">
 <link rel="canonical" href="<?php echo HST_H; ?>products/clear-eyes-plus/">
 <meta property="og:title" content="Clear Eyes Plus (60 vegicaps) — HST Medical® | HST Medical">
 <meta property="og:description" content="Eye Health. For Maintains healthy vision, Helps relieve eye fatigue. Clear Eye Plus is specially formulated with a combination of premium Chinese herbs and ph">
@@ -168,7 +167,7 @@ s.addEventListener('click',finish);addEventListener('keydown',finish);addEventLi
     </ul>
     <div class="ft-legal">
       <p class="ft-copy"><span class="ft-id">&copy; 2026 HST Medical Pte Ltd <span aria-hidden="true">&middot;</span> UEN 199405743E</span> <span class="ft-dot" aria-hidden="true">&middot;</span> <a class="ft-priv" href="<?php echo HST_H; ?>privacy/">Privacy</a></p>
-      <p class="ft-note">Always read the label and follow directions for use. Prototype by TechNext.</p>
+      <p class="ft-note">Always read the label and follow directions for use.</p>
       <a class="ft-top" href="#main"><span>Top</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></a>
     </div>
   </div>

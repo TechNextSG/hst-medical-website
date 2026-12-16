@@ -30,6 +30,10 @@ ATTR = re.compile(r'\b(href|src|action|data-root|data-img|data-url|content|poste
 def convert(path, html):
     base = "/" + (path + "/" if path and path != "404" else "")
     html = html.replace("<?", "<?php echo '<?'; ?>")
+    # the theme is the client's real site: no test-link noindex (WordPress' own "search engine visibility" setting
+    # decides) and no prototype credit in the footer
+    html = re.sub(r'<meta name="robots" content="noindex,nofollow">\n?', "", html)
+    html = html.replace(" Prototype by TechNext.", "")
     html = html.replace(GH, "{{H}}").replace('"/hst-medical-website/assets/', '"{{T}}/assets/').replace('"/hst-medical-website/', '"{{H}}')
 
     def fix(u):

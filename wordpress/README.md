@@ -32,3 +32,11 @@ queries. Never copy it to a real host.
 3. Upload `setup/hst-setup.php` and `setup/hst-import.php` to the WordPress folder, open each once while logged in as admin, then delete both.
 4. Connect HST's own payment account (Stripe, PayPal or HitPay) in EasyCart > Settings > Payment.
 5. Follow the Launch checklist in `../WP-MAPPING.md` (noindex off, redirects, sitemap).
+
+## Client package (upload to the client's own WordPress)
+
+- `setup-plugin/hst-medical-setup/`: one-click setup plugin (Tools > HST Medical setup): pages, 80 EasyCart products, S$, SG delivery, S$1.99 / free above S$30. Same logic as `setup/hst-setup.php` + `setup/hst-import.php`, for a real host (no command line).
+- `client-package/guide.html` + `setup-screen.png`: source of the install guide PDF.
+- `client-package/make_package.py <out_dir>`: builds `HST Medical - WordPress Website Package/` (guide PDF, `hst-medical-theme.zip`, `hst-medical-setup.zip`) and its zip. Run `python _src/build.py` first.
+- Tested 16 Dec 2026 on two empty WordPress 7.2 sites: install EasyCart, upload theme, upload plugin, Run setup; full desktop + phone audit matched the local site.
+- The built package is attached to the GitHub release `wp-theme-2026-12-16`.

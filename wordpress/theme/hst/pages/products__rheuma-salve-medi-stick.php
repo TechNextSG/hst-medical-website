@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rheuma-Salve® On-the-Go Medi-Stick (15g) — Heritage® | HST Medical</title>
 <meta name="description" content="On-the-Go Relief. For Pocket relief at the desk, gym or on the road; no mess. Made from 100% natural ingredients, the Rheuma- Salve® Medi-Stick is a convenien">
-<meta name="robots" content="noindex,nofollow">
 <link rel="canonical" href="<?php echo HST_H; ?>products/rheuma-salve-medi-stick/">
 <meta property="og:title" content="Rheuma-Salve® On-the-Go Medi-Stick (15g) — Heritage® | HST Medical">
 <meta property="og:description" content="On-the-Go Relief. For Pocket relief at the desk, gym or on the road; no mess. Made from 100% natural ingredients, the Rheuma- Salve® Medi-Stick is a convenien">
@@ -168,7 +167,7 @@ s.addEventListener('click',finish);addEventListener('keydown',finish);addEventLi
     </ul>
     <div class="ft-legal">
       <p class="ft-copy"><span class="ft-id">&copy; 2026 HST Medical Pte Ltd <span aria-hidden="true">&middot;</span> UEN 199405743E</span> <span class="ft-dot" aria-hidden="true">&middot;</span> <a class="ft-priv" href="<?php echo HST_H; ?>privacy/">Privacy</a></p>
-      <p class="ft-note">Always read the label and follow directions for use. Prototype by TechNext.</p>
+      <p class="ft-note">Always read the label and follow directions for use.</p>
       <a class="ft-top" href="#main"><span>Top</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></a>
     </div>
   </div>
