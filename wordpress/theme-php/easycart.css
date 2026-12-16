@@ -29,3 +29,23 @@ body .wp-main .ec_cart_button_column > .ec_cart_button:hover{border-color:var(--
 .wp-main .ec_cart_modern_tool_giftcard,.wp-main .ec_cart_modern_tool_estimate{display:none!important}
 /* receipt page buttons */
 body .wp-main .ec_cart_success_continue_shopping_button_v2 > a:first-child{background:var(--brand)!important;border-color:var(--brand)!important;color:#fff!important;border-radius:10px!important}
+/* EasyCart floats some blocks (empty cart) without clearing them: keep floats inside the content area,
+   so the footer never wraps around them */
+.wp-main,.wp-main .wp-content{display:flow-root}
+/* empty bag: the prototype's .bag-empty card (styled in style.css); EasyCart's own button row is not needed */
+body .wp-main .ec_cart_empty{float:none;width:auto;padding:0;margin:0 0 clamp(2rem,5vw,3.5rem);text-align:center;font:inherit;color:var(--ink-2)}
+body .wp-main .ec_cart_empty_button_row{display:none}
+.bag-empty-note{margin-top:.35rem;font-size:.8125rem;color:var(--muted)}
+/* EasyCart colours every link on the cart page (.ec_cart_page a): keep the site's button colours */
+body .wp-main .bag-empty .btn-stamp{color:#fff!important}
+body .wp-main .bag-empty .btn-quiet{color:var(--brand-ink)!important}
+/* checkout: comfortable tap targets, sentence-case step links */
+body .wp-main #ec_user_login_link,body .wp-main .ec_cart_breadcrumb a,body .wp-main .ec_checkout_steps_back{display:inline-flex;align-items:center;min-height:32px;text-transform:none;letter-spacing:0}
+body .wp-main .ec_cart_breadcrumb,body .wp-main .ec_checkout_steps_phone{text-transform:none;letter-spacing:0}
+body .wp-main .ec_cart_check_label input[type=checkbox]{width:22px!important;min-width:22px!important;height:22px!important;accent-color:var(--brand)}
+body .wp-main a.ec_cartitem_title{display:inline-block;padding-block:.2rem}
+@media (max-width:760px){body .wp-main a.ec_cartitem_title{padding-right:4.75rem}}
+/* page heading on EasyCart pages (bag, checkout, account): same compact size as the prototype's bag and checkout */
+body .wp-main .page-head h1{font-size:clamp(1.9rem,1.3rem + 1.6vw,2.5rem);margin:0}
+@media (max-width:760px){body .wp-main .page-head h1{font-size:1.6rem}}
+@media (orientation:landscape) and (max-height:520px) and (min-width:761px) and (max-width:1100px){body .wp-main .page-head h1{font-size:1.7rem}}

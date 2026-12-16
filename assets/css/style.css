@@ -35,6 +35,10 @@
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--font);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+/* footer always at the bottom of the screen, even on a short page (empty bag, 404): main takes the spare height */
+body{display:flex;flex-direction:column;min-height:100vh;min-height:calc(100dvh - var(--wp-admin--admin-bar--height,0px))}
+body>*{flex-shrink:0}
+body>main{flex:1 0 auto}
 ::selection{background:var(--brand-tint-2);color:var(--ink)}
 img::selection{background:transparent}
 :root{caret-color:var(--brand);scrollbar-color:var(--line-2) var(--bg);scrollbar-width:thin}

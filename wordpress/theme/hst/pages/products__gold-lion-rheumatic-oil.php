@@ -19,10 +19,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216d">
+<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216e">
 <script>document.documentElement.classList.add('js');</script>
-<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216d" defer></script>
-<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216e" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216e" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "<?php echo HST_H; ?>"}, {"@type": "ListItem", "position": 2, "name": "All products", "item": "<?php echo HST_H; ?>shop/"}, {"@type": "ListItem", "position": 3, "name": "Traditional Pain Relief", "item": "<?php echo HST_H; ?>shop/traditional-pain-relief/"}, {"@type": "ListItem", "position": 4, "name": "Gold Lion Rheumatic Oil"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Gold Lion Rheumatic Oil", "brand": {"@type": "Brand", "name": "Heritage"}, "image": "<?php echo HST_H; ?>assets/img/products/p18-white.webp", "description": "Heritage Gold Lion Rheumatic Oil is a natural remedy that is made from a traditional blend of oils with anti-inflammatory properties and a soothing fragrance. Heritage Gold Lion Rheumatic Oil effectively reduces joint, muscle, and rheumatic discomforts.", "category": "Traditional Pain Relief", "manufacturer": {"@id": "<?php echo HST_H; ?>#org"}, "url": "<?php echo HST_H; ?>products/gold-lion-rheumatic-oil/", "offers": [{"@type": "Offer", "name": "Single pack", "priceCurrency": "SGD", "price": "26.00", "availability": "https://schema.org/InStock", "sku": "114009", "url": "<?php echo HST_H; ?>products/gold-lion-rheumatic-oil/"}, {"@type": "Offer", "name": "Triple pack", "priceCurrency": "SGD", "price": "66.00", "availability": "https://schema.org/InStock", "url": "<?php echo HST_H; ?>products/gold-lion-rheumatic-oil/"}]}</script>
 
@@ -167,7 +167,7 @@ s.addEventListener('click',finish);addEventListener('keydown',finish);addEventLi
   <a class="mbar-bag" href="<?php echo HST_H; ?>cart/" data-mb="bag" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Bag</span><span class="count" hidden>0</span></a>
 </nav>
 <div class="toast" id="toast" hidden role="status"><span></span><button type="button">Undo</button></div>
-<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216e" defer></script>
 <?php wp_footer(); ?>
 </body>
 </html>

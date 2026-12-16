@@ -19,10 +19,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216d">
+<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216e">
 <script>document.documentElement.classList.add('js');</script>
-<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216d" defer></script>
-<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216e" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216e" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "<?php echo HST_H; ?>"}, {"@type": "ListItem", "position": 2, "name": "All products", "item": "<?php echo HST_H; ?>shop/"}, {"@type": "ListItem", "position": 3, "name": "Immunity & Energy"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Immunity & Energy", "url": "<?php echo HST_H; ?>shop/immunity-energy/", "description": "Heritage® ginseng, cordyceps, deer antler and lingzhi tonics in vegicaps.", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "<?php echo HST_H; ?>products/american-ginseng/", "name": "American Ginseng"}, {"@type": "ListItem", "position": 2, "url": "<?php echo HST_H; ?>products/cordyceps-cs-4/", "name": "Cordyceps CS-4"}, {"@type": "ListItem", "position": 3, "url": "<?php echo HST_H; ?>products/deer-antler/", "name": "Deer Antler"}, {"@type": "ListItem", "position": 4, "url": "<?php echo HST_H; ?>products/korean-red-ginseng/", "name": "Korean Red Ginseng"}, {"@type": "ListItem", "position": 5, "url": "<?php echo HST_H; ?>products/lingzhi-cracked-spores/", "name": "Lingzhi Cracked Spores Plus"}]}}</script>
 
@@ -160,7 +160,7 @@ s.addEventListener('click',finish);addEventListener('keydown',finish);addEventLi
   <a class="mbar-bag" href="<?php echo HST_H; ?>cart/" data-mb="bag" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Bag</span><span class="count" hidden>0</span></a>
 </nav>
 <div class="toast" id="toast" hidden role="status"><span></span><button type="button">Undo</button></div>
-<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216e" defer></script>
 <?php wp_footer(); ?>
 </body>
 </html>

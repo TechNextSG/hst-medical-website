@@ -77,7 +77,7 @@ def main():
         n += 1
     # shell for WordPress-rendered pages (EasyCart): the privacy page's chrome with the_content() in <main>
     priv = open(os.path.join(OUT, "pages", "privacy.php"), encoding="utf-8").read()
-    shell = re.sub(r"<main\b[^>]*>.*</main>", '<main id="main" class="wp-main"><div class="counter wp-content"><?php while (have_posts()) { the_post(); ?><h1 class="wp-title"><?php the_title(); ?></h1><?php the_content(); } ?></div></main>', priv, flags=re.S)
+    shell = re.sub(r"<main\b[^>]*>.*</main>", '<main id="main" class="wp-main"><div class="counter wp-content"><?php while (have_posts()) { the_post(); ?><header class="page-head"><h1 class="wp-title"><?php the_title(); ?></h1></header><?php the_content(); } ?></div></main>', priv, flags=re.S)
     shell = re.sub(r"<title>.*?</title>", "<title><?php echo esc_html(wp_get_document_title()); ?></title>", shell, flags=re.S)
     open(os.path.join(OUT, "pages", "_shell.php"), "w", encoding="utf-8", newline="\n").write(shell)
     shutil.copy(os.path.join(SRC, "assets", "css", "hst.css"), os.path.join(OUT, "style.css"))

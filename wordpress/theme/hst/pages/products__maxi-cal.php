@@ -19,10 +19,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216d">
+<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216e">
 <script>document.documentElement.classList.add('js');</script>
-<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216d" defer></script>
-<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216e" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216e" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "<?php echo HST_H; ?>"}, {"@type": "ListItem", "position": 2, "name": "All products", "item": "<?php echo HST_H; ?>shop/"}, {"@type": "ListItem", "position": 3, "name": "Bones & Joints", "item": "<?php echo HST_H; ?>shop/bones-joints/"}, {"@type": "ListItem", "position": 4, "name": "Maxi-Cal"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Maxi-Cal", "brand": {"@type": "Brand", "name": "HST Medical"}, "image": "<?php echo HST_H; ?>assets/img/products/p34-white.webp", "description": "Maxi-Cal is coral calcium in a vegetarian softgel and in liquid form to allow easy swallowing and faster absorption. It has been formulated with essential vitamin D to further enhance the uptake of calcium, and is free artificial preservatives, artificial colours, artificial flavours, and free from ", "category": "Bones & Joints", "manufacturer": {"@id": "<?php echo HST_H; ?>#org"}, "url": "<?php echo HST_H; ?>products/maxi-cal/"}</script>
 
@@ -174,7 +174,7 @@ s.addEventListener('click',finish);addEventListener('keydown',finish);addEventLi
   <a class="mbar-bag" href="<?php echo HST_H; ?>cart/" data-mb="bag" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Bag</span><span class="count" hidden>0</span></a>
 </nav>
 <div class="toast" id="toast" hidden role="status"><span></span><button type="button">Undo</button></div>
-<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216e" defer></script>
 <?php wp_footer(); ?>
 </body>
 </html>

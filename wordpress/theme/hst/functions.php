@@ -114,3 +114,30 @@ add_action('template_redirect', function () {
 
 /* WordPress body classes that clash with the theme's own class names: .search is the theme's search box */
 add_filter('body_class', function ($c) { return array_values(array_diff($c, ['search'])); });
+
+/* The theme brings all its own CSS. WordPress's block-editor styles (global styles, block library) reset
+   body padding to 0 (which hid the footer behind the phone bar) and add their own link and spacing rules: leave them out. */
+add_action('wp_enqueue_scripts', function () {
+    foreach (['global-styles', 'classic-theme-styles', 'wp-block-library', 'wp-block-library-theme', 'core-block-supports'] as $h) {
+        wp_dequeue_style($h);
+        wp_deregister_style($h);
+    }
+}, 100);
+remove_action('wp_enqueue_scripts', 'wp_enqueue_global_styles');
+remove_action('wp_footer', 'wp_enqueue_global_styles', 1);
+remove_action('wp_body_open', 'wp_global_styles_render_svg_filters');
+
+/* EasyCart wording in the site's voice; the empty bag uses the prototype's own empty-bag design */
+function hst_empty_bag_html() {
+    $h = esc_url(home_url('/'));
+    return '<div class="empty bag-empty"><svg class="ic bag-empty-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>'
+        . '<b>Your bag is empty.</b><span>Start with what you need today.</span>'
+        . '<span class="bag-empty-ctas"><a class="btn btn-stamp" href="' . $h . 'shop/pain-relief/">Pain relief</a><a class="btn btn-quiet" href="' . $h . 'shop/cough-cold-flu/">Cough and cold</a><a class="btn btn-quiet" href="' . $h . 'shop/">All products</a></span>'
+        . '<small class="bag-empty-note">Free delivery in Singapore on orders above S$30.</small></div>';
+}
+add_filter('wp_easycart_language_text', function ($text, $section, $var) {
+    if ($section !== 'cart') return $text;
+    if ($var === 'cart_empty_cart') return hst_empty_bag_html();
+    if ($var === 'cart_return_to_store') return 'Continue shopping';
+    return $text;
+}, 10, 3);

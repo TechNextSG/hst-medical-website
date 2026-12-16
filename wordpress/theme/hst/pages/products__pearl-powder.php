@@ -19,10 +19,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216d">
+<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216e">
 <script>document.documentElement.classList.add('js');</script>
-<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216d" defer></script>
-<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216e" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216e" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "<?php echo HST_H; ?>"}, {"@type": "ListItem", "position": 2, "name": "All products", "item": "<?php echo HST_H; ?>shop/"}, {"@type": "ListItem", "position": 3, "name": "Beauty & Wellness", "item": "<?php echo HST_H; ?>shop/beauty-wellness/"}, {"@type": "ListItem", "position": 4, "name": "Pure Medicinal Pearl Powder"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Pure Medicinal Pearl Powder", "brand": {"@type": "Brand", "name": "Heritage"}, "image": "<?php echo HST_H; ?>assets/img/products/p14-white.webp", "description": "Heritage Pure Medicinal Pearl Powder is processed stringently, and contains only 100% natural pearl powder—not a mixture of the inner oyster shells. It is sourced from medicinal pearls to ensure only the purest quality. Pearls are listed in the classics of Chinese medicine for their beauty and medic", "category": "Beauty & Wellness", "manufacturer": {"@id": "<?php echo HST_H; ?>#org"}, "url": "<?php echo HST_H; ?>products/pearl-powder/", "offers": [{"@type": "Offer", "name": "Single pack", "priceCurrency": "SGD", "price": "224.10", "availability": "https://schema.org/InStock", "sku": "110001", "url": "<?php echo HST_H; ?>products/pearl-powder/"}, {"@type": "Offer", "name": "Twin pack", "priceCurrency": "SGD", "price": "328.90", "availability": "https://schema.org/InStock", "url": "<?php echo HST_H; ?>products/pearl-powder/"}]}</script>
 
@@ -181,7 +181,7 @@ s.addEventListener('click',finish);addEventListener('keydown',finish);addEventLi
   <a class="mbar-bag" href="<?php echo HST_H; ?>cart/" data-mb="bag" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Bag</span><span class="count" hidden>0</span></a>
 </nav>
 <div class="toast" id="toast" hidden role="status"><span></span><button type="button">Undo</button></div>
-<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216e" defer></script>
 <?php wp_footer(); ?>
 </body>
 </html>
