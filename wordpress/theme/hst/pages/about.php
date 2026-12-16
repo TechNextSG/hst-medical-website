@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" class="pg-about">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About HST Medical — Higher, Stronger, Together | Since 1930 in Singapore</title>
+<meta name="description" content="HST Medical (博诚药业): Singapore&#x27;s home of Rheuma-Salve® pain relief and Zoo-Vite® kids&#x27; vitamins, from the Heng Say Tong medical hall (1930), incorporated 1994, part of Kowa Pharmaceutical Asia since 29 May 2026.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="<?php echo HST_H; ?>about/">
+<meta property="og:title" content="About HST Medical — Higher, Stronger, Together | Since 1930 in Singapore">
+<meta property="og:description" content="HST Medical (博诚药业): Singapore&#x27;s home of Rheuma-Salve® pain relief and Zoo-Vite® kids&#x27; vitamins, from the Heng Say Tong medical hall (1930), incorporated 1994, part of Kowa Pharmaceutical Asia since 29 May 2026.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="<?php echo HST_H; ?>about/">
+<meta property="og:site_name" content="HST Medical">
+<meta property="og:image" content="<?php echo HST_H; ?>assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b3124c">
+<link rel="icon" type="image/svg+xml" href="<?php echo HST_T; ?>/assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216d">
+<script>document.documentElement.classList.add('js');</script>
+<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216d" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "<?php echo HST_H; ?>"}, {"@type": "ListItem", "position": 2, "name": "About HST Medical"}]}</script>
+<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/about.css?v=20261216d">
+
+<?php wp_head(); ?>
+</head>
+<body <?php body_class(); ?>>
+<script>/* entry: the HST Medical logo performs itself, then flies into the header. Once per visit (add ?intro to replay);
+   click, key, scroll, swipe or Skip ends it; never under reduced motion. Parts in assets/img/intro (cut by _src/logo_cutout.py). */
+(function(){var d=document,r=d.documentElement,force=/[?&]intro\b/.test(location.search);
+try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(!force&&sessionStorage.getItem('hst-intro'))return;sessionStorage.setItem('hst-intro','1');}catch(e){if(!force)return;}
+r.classList.add('intro');var R='<?php echo HST_T; ?>/assets/img/',P=R+'intro/ix-',im=function(n,k){return '<img class="ix-part ix-'+n+'" src="'+P+n+'.webp" alt="" draggable="false" style="--k:'+(k||0)+'">';};
+var parts=im('mark')+im('h0',0)+im('h1',1)+im('h2',2);for(var i=0;i<7;i++)parts+=im('m'+i,i);parts+=im('kowa');
+var leaves='';for(var j=0;j<6;j++)leaves+='<i class="ix-leaf" style="--j:'+j+'"><svg viewBox=\'0 0 24 24\'><path d=\'M12 21C6 17 5 9 12 3c7 6 6 14 0 18z\'/><path d=\'M12 21V9\'/></svg></i>';
+d.body.insertAdjacentHTML('afterbegin','<div class="intro-splash" aria-hidden="true"><div class="ix-curtain"><div class="ix-light"></div><button class="ix-skip" type="button" tabindex="-1">Skip</button><i class="ix-bar"></i></div><div class="ix-stage"><div class="ix-logo"><i class="ix-ring r1"></i><i class="ix-ring r2"></i><span class="ix-ripple"></span><span class="ix-aroma">'+leaves+'</span><div class="ix-white">'+parts+'<span class="ix-sheen"></span></div><img class="ix-col" src="'+R+'logo-hst.webp" alt="" draggable="false"></div><p class="ix-tag"><span>Higher</span><i></i><span>Stronger</span><i></i><span>Together</span></p></div></div>');
+var s=d.querySelector('.intro-splash'),lg=s.querySelector('.ix-logo'),wh=s.querySelector('.ix-white'),col=s.querySelector('.ix-col'),mk=s.querySelector('.ix-mark'),gone=false,t1=0,started=false;
+var finish=function(){if(gone)return;gone=true;clearTimeout(t1);removeEventListener('keydown',finish);removeEventListener('wheel',finish);removeEventListener('touchmove',finish);
+ var tg=d.querySelector('.site-header .brand'),cur=getComputedStyle(lg).transform;
+ r.classList.remove('intro');lg.style.transition='none';lg.style.transform='none';   /* measure in the layout the page will have, lock-up untilted */
+ var a=lg.getBoundingClientRect(),b=tg&&tg.getBoundingClientRect();lg.style.transform='';
+ s.classList.add('ix-exit');r.classList.add('ix-out');
+ if(b&&b.width&&a.width&&lg.animate){var sc=b.width/a.width,dx=b.left+b.width/2-a.left-a.width/2,dy=b.top+b.height/2-a.top-a.height/2,end='translate('+dx+'px,'+dy+'px) scale('+sc+')';   /* centre to centre: the transform origin is the middle of the logo */
+  lg.animate([{transform:cur},{transform:'translate('+dx*.45+'px,'+(dy*.45-40*a.width/600)+'px) scale('+(1-(1-sc)*.5)+')',offset:.45},{transform:end,offset:.88},{transform:end}],{duration:1000,easing:'cubic-bezier(.65,0,.25,1)',fill:'forwards'});
+  lg.animate([{opacity:1},{opacity:1,offset:.92},{opacity:0}],{duration:1050,easing:'linear',fill:'forwards'});   /* it stays until the curtain's edge has cleared the header (about .97s), then hands over to the real logo underneath */
+  var rv=tg.querySelector('.logo-rev');
+  if(!(rv&&parseFloat(getComputedStyle(rv).opacity)>.5)&&wh.animate){   /* white header: as the curtain's edge passes the landed logo, the white lock-up turns into the coloured one, so the hand-off is seamless */
+   var xf=function(el,on){el.animate([{opacity:on?0:1},{opacity:on?0:1,offset:.8},{opacity:on?1:0,offset:.94},{opacity:on?1:0}],{duration:1000,easing:'linear',fill:'forwards'});};xf(wh,0);xf(col,1);}}
+ else if(lg.animate)lg.animate([{opacity:1},{opacity:0}],{duration:500,fill:'forwards'});
+ setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},1050);setTimeout(function(){r.classList.remove('ix-out');},1400);};
+var start=function(){if(started)return;started=true;s.classList.add('ix-go');t1=setTimeout(finish,4100);};
+var imgs=[].slice.call(s.querySelectorAll('.ix-part')),left=imgs.length,one=function(){if(--left<=0)start();};
+imgs.forEach(function(i){var go=function(){i.decode?i.decode().then(one,one):one();};if(i.complete&&i.naturalWidth)go();else{i.addEventListener('load',go,{once:true});i.addEventListener('error',one,{once:true});}});   /* start once every part is decoded, so no decode work lands inside the animation */
+if(left<=0)start();setTimeout(start,1200);setTimeout(function(){if(!gone)finish();},7000);
+var raf=0,px=0,py=0;s.addEventListener('pointermove',function(e){if(e.pointerType&&e.pointerType!=='mouse')return;px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5;if(!raf)raf=requestAnimationFrame(function(){raf=0;s.style.setProperty('--ix',px.toFixed(3));s.style.setProperty('--iy',py.toFixed(3));});});
+mk.addEventListener('pointerenter',function(e){if(e.pointerType&&e.pointerType!=='mouse')return;s.classList.remove('ix-puff');void s.offsetWidth;s.classList.add('ix-puff');});
+s.addEventListener('click',finish);addEventListener('keydown',finish);addEventListener('wheel',finish,{passive:true});addEventListener('touchmove',finish,{passive:true});})();</script>
+<a class="sr-only" href="#main">Skip to content</a>
+<div class="live" id="live" aria-live="polite" aria-atomic="true"></div>
+<header class="site-header">
+  <div class="counter header-inner">
+    <a class="brand" href="<?php echo HST_H; ?>" aria-label="HST Medical, a Kowa subsidiary. Home"><img class="logo-std" src="<?php echo HST_T; ?>/assets/img/logo-hst.webp" alt="HST Medical, Kowa subsidiary" width="121" height="60" fetchpriority="high"><img class="logo-rev" src="<?php echo HST_T; ?>/assets/img/logo-hst-rev.webp" alt="" width="121" height="60" decoding="async"></a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg class="ic i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="<?php echo HST_H; ?>shop/pain-relief/">Pain relief</a>
+      <a href="<?php echo HST_H; ?>shop/cough-cold-flu/">Cough &amp; cold</a>
+      <a href="<?php echo HST_H; ?>shop/">All products</a>
+      <a href="<?php echo HST_H; ?>where-to-buy/">Where to buy</a>
+      <a href="<?php echo HST_H; ?>resellers/">Trade</a>
+      <a href="<?php echo HST_H; ?>about/" class="active">About</a>
+      <a href="<?php echo HST_H; ?>blog/">Health notes</a>
+    </nav>
+    <div class="hs-slot">
+      <form class="hsearch" role="search" action="<?php echo HST_H; ?>shop/" method="get"><label class="hs-ic" for="hq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><span class="sr-only">Search products</span></label><input id="hq" type="search" name="q" placeholder="Search products" autocomplete="off" enterkeyhint="search"><button type="submit" aria-label="Search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 7l5 5-5 5"/></svg></button></form>
+    </div>
+    <a class="bag" href="<?php echo HST_H; ?>cart/" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span class="bag-t">Bag</span><span class="count" hidden>0</span></a>
+  </div>
+</header>
+
+<main id="main" class="ab-page"><script>(function(m){try{if(m&&'IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)m.classList.add('ab-js')}catch(e){}})(document.currentScript&&document.currentScript.parentNode||document.querySelector('.ab-page'))</script>
+<div class="counter"></div>
+<section class="ab-hero" aria-labelledby="h-about">
+  <div class="counter ab-hero-grid">
+    <div class="ab-hero-copy">
+      <h1 id="h-about">About <span class="ab-grad">HST Medical</span></h1>
+      <p class="lead">HST Medical (博诚药业) is a Singapore health supplements and pain-relief company, home of the Rheuma-Salve® Pain Relief Balm and the Zoo-Vite® kids' vitamins, and part of Kowa Pharmaceutical Asia since 29 May 2026.</p>
+      <div class="ab-ctas"><a class="btn btn-stamp" href="<?php echo HST_H; ?>shop/">Shop all 51 products <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-quiet" href="<?php echo HST_H; ?>where-to-buy/">Where to buy</a></div>
+    </div>
+    <div class="ab-hero-visual">
+      <svg class="ab-seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="ab-seal-c" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><circle cx="60" cy="60" r="58" class="ab-seal-bg"/><circle cx="60" cy="60" r="33" class="ab-seal-in"/><g class="ab-seal-ring"><text><textPath href="#ab-seal-c" textLength="280" lengthAdjust="spacing">HENG SAY TONG · SINCE 1930 · HIGHER · STRONGER · TOGETHER ·</textPath></text></g><text x="60" y="58" text-anchor="middle" class="ab-seal-s">SINCE</text><text x="60" y="76" text-anchor="middle" class="ab-seal-y">1930</text></svg>
+      <figure class="ab-hero-photo"><img src="<?php echo HST_T; ?>/assets/img/live/kowa-joined-signing.webp" alt="Vice-Chairman of Kowa Board of Directors, Mr. Shigeru Kimura, shakes hands with HST Medical co-founder Ms Simone Tan at the acquisition signing ceremony." width="1400" height="933" fetchpriority="high" decoding="async"></figure>
+      <p class="ab-hero-cap"><b>We have joined Kowa Pharmaceutical Asia</b>Mr. Shigeru Kimura, Vice-Chairman of Kowa's Board of Directors, with HST Medical co-founder Simone Tan at the signing ceremony.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ab-facts" aria-label="HST Medical in numbers">
+  <dl class="counter"><div class="ab-fact" data-rv style="--d:0ms"><dt>Heng Say Tong medical hall founded</dt><dd><span class="ab-num" aria-hidden="true" data-to="1930" data-from="1900" style="--w:4">1930</span><span class="sr-only">1930</span></dd></div><div class="ab-fact" data-rv style="--d:90ms"><dt>HST Medical Pte Ltd incorporated</dt><dd><span class="ab-num" aria-hidden="true" data-to="1994" data-from="1960" style="--w:4">1994</span><span class="sr-only">1994</span></dd></div><div class="ab-fact" data-rv style="--d:180ms"><dt>products</dt><dd><span class="ab-num" aria-hidden="true" data-to="51" data-from="0" style="--w:2">51</span><span class="sr-only">51</span></dd></div><div class="ab-fact" data-rv style="--d:270ms"><dt>health ranges</dt><dd><span class="ab-num" aria-hidden="true" data-to="11" data-from="0" style="--w:2">11</span><span class="sr-only">11</span></dd></div><div class="ab-fact" data-rv style="--d:360ms"><dt>pharmacy chains: Guardian, Watsons and NHGP</dt><dd><span class="ab-num" aria-hidden="true" data-to="3" data-from="0" style="--w:1">3</span><span class="sr-only">3</span></dd></div></dl>
+</section>
+
+<section class="ab-hstwrap" aria-labelledby="h-hst">
+  <div class="ab-hst" style="background-image:linear-gradient(160deg,rgba(221,24,96,.88),rgba(179,18,76,.9)),url('<?php echo HST_T; ?>/assets/img/live/about-og-summit-sunrise.webp')">
+    <div class="counter">
+      <h2 id="h-hst"><span class="ab-w">HST =</span> <span class="ab-w"><b>H</b>igher,</span> <span class="ab-w"><b>S</b>tronger,</span> <span class="ab-w"><b>T</b>ogether</span></h2>
+      <p>HST Medical's philosophy has evolved through the years. Today it stands for Higher, Stronger, Together: everyone's aspiration to go higher, be stronger and get together to do great things for the world.</p>
+    </div>
+  </div>
+  <div class="counter ab-values"><article class="ab-value ab-lift" data-rv data-tilt style="--d:0ms"><span class="ab-letter" aria-hidden="true">H</span><svg class="ic ab-draw" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M2.5 20 9 9.5l3.2 5.2L15 10.5 21.5 20z"/><path pathLength="1" d="M15 8V3.5M12.8 5.6 15 3.5l2.2 2.1"/></svg><h3>Higher</h3><p>Everyone&#x27;s aspiration to go higher, and it all starts with one&#x27;s holistic health.</p></article><article class="ab-value ab-lift" data-rv data-tilt style="--d:110ms"><span class="ab-letter" aria-hidden="true">S</span><svg class="ic ab-draw" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 20.5s-7.5-4.6-7.5-10.4A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.8c0 5.8-7.5 10.4-7.5 10.4z"/><path pathLength="1" d="M7.6 12.3h2.6l1.3-2.4 2 4.6 1.3-2.2h1.6"/></svg><h3>Stronger</h3><p>The best of East and West in integrative supplements, to help everyone be stronger on their journey of health.</p></article><article class="ab-value ab-lift" data-rv data-tilt style="--d:220ms"><span class="ab-letter" aria-hidden="true">T</span><svg class="ic ab-draw" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="7.5" r="2.8"/><path pathLength="1" d="M6.5 19.5c.6-3.4 2.7-5.2 5.5-5.2s4.9 1.8 5.5 5.2"/><circle pathLength="1" cx="5" cy="10.2" r="2"/><path pathLength="1" d="M1.8 18c.4-2.3 1.6-3.5 3.4-3.6"/><circle pathLength="1" cx="19" cy="10.2" r="2"/><path pathLength="1" d="M22.2 18c-.4-2.3-1.6-3.5-3.4-3.6"/></svg><h3>Together</h3><p>Professionals from Traditional Chinese Medicine and Western pharmacology, working together to do great things for the world.</p></article></div>
+</section>
+
+<section class="band ab-pursuit" aria-labelledby="h-pursuit">
+  <div class="counter ab-split">
+    <div class="ab-text" data-rv>
+      <h2 id="h-pursuit">The pursuit of health</h2>
+      <p>Health is a universal pursuit, and HST Medical grew from the aspiration to provide the best of East and West in integrative supplements for everyone's journey of health.</p>
+      <div class="ab-duo">
+        <span class="ab-duo-i"><svg class="ic ab-draw" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15z"/><path pathLength="1" d="M5 19c3-4 6-7 10-9"/></svg><b>Traditional Chinese Medicine</b></span>
+        <span class="ab-duo-plus" aria-hidden="true">+</span>
+        <span class="ab-duo-i"><svg class="ic ab-draw" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path pathLength="1" d="M7.5 14h9"/></svg><b>Western pharmacology</b></span>
+      </div>
+      <p>The company brings these professionals together to formulate health products that are easy and affordable to reach, anywhere in the world: pain relief balm, kids' vitamins, immunity support for colds and flu, joint support, beauty support and much more.</p>
+      <ul class="ab-points">
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ingredients tested for authenticity, finished products verified for safety</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Made under GMP, with Halal-certified and vegan options</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>On the shelf at Guardian, Watsons and NHGP pharmacies</span></li>
+      </ul>
+    </div>
+    <figure class="ab-collage" data-rv style="--d:120ms"><img src="<?php echo HST_T; ?>/assets/img/live/about-what-is-hst-products.webp" alt="HST Medical Singapore - home of pain relief, beauty and other supplements" width="1400" height="788" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="band ab-make" aria-labelledby="h-make">
+  <div class="counter">
+    <div class="ab-head"><h2 id="h-make">What we make</h2><p>Four brands, 51 products across 11 ranges, formulated by pharmacists and TCM physicians and made under GMP.</p></div>
+    <div class="ab-brands"><article class="ab-brand ab-lift ab-b-rs" data-rv data-tilt style="--d:0ms">
+  <div class="ab-stage" aria-hidden="true"><img class="c1" src="<?php echo HST_T; ?>/assets/img/products/p06-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="c2" src="<?php echo HST_T; ?>/assets/img/products/p03-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="c3" src="<?php echo HST_T; ?>/assets/img/products/p07-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></div>
+  <div class="ab-brand-body">
+    <h3>Rheuma-Salve®</h3>
+    <p>Balm, crème, liniment, cooling patch and Medi-Stick for joint and muscle pain, with travel packs too.</p>
+    <p class="ab-bcount"><b>5</b> products in <b>1</b> range</p>
+    <ul class="ab-ranges" aria-label="Rheuma-Salve® ranges"><li><a href="<?php echo HST_H; ?>shop/pain-relief/" title="Premium Pain Relief">Pain relief</a></li></ul>
+    <a class="btn btn-quiet btn-sm" href="<?php echo HST_H; ?>shop/pain-relief/">Shop Rheuma-Salve® <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="ab-brand ab-lift ab-b-her" data-rv data-tilt style="--d:100ms">
+  <div class="ab-stage" aria-hidden="true"><img class="c1" src="<?php echo HST_T; ?>/assets/img/products/p14-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="c2" src="<?php echo HST_T; ?>/assets/img/products/p11-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="c3" src="<?php echo HST_T; ?>/assets/img/products/p18-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></div>
+  <div class="ab-brand-body">
+    <h3>Heritage®</h3>
+    <p>Ginseng, cordyceps and lingzhi tonics, pearl powder and squalene, and traditional medicated oils.</p>
+    <p class="ab-bcount"><b>12</b> products in <b>3</b> ranges</p>
+    <ul class="ab-ranges" aria-label="Heritage® ranges"><li><a href="<?php echo HST_H; ?>shop/immunity-energy/" title="Immunity &amp; Energy">Tonics</a></li><li><a href="<?php echo HST_H; ?>shop/beauty-wellness/" title="Beauty &amp; Wellness">Beauty</a></li><li><a href="<?php echo HST_H; ?>shop/traditional-pain-relief/" title="Traditional Pain Relief">Traditional oils</a></li></ul>
+    <a class="btn btn-quiet btn-sm" href="<?php echo HST_H; ?>shop/?q=heritage">Shop Heritage® <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="ab-brand ab-lift ab-b-hst" data-rv data-tilt style="--d:200ms">
+  <div class="ab-stage" aria-hidden="true"><img class="c1" src="<?php echo HST_T; ?>/assets/img/products/p15-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="c2" src="<?php echo HST_T; ?>/assets/img/products/p46-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="c3" src="<?php echo HST_T; ?>/assets/img/products/p44-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></div>
+  <div class="ab-brand-body">
+    <h3>HST Medical®</h3>
+    <p>Cough and cold remedies, with support for joints, sleep, immunity, eyes, memory, heart and liver.</p>
+    <p class="ab-bcount"><b>29</b> products in <b>7</b> ranges</p>
+    <ul class="ab-ranges" aria-label="HST Medical® ranges"><li><a href="<?php echo HST_H; ?>shop/cough-cold-flu/" title="Cough, Cold &amp; Flu">Cough and cold</a></li><li><a href="<?php echo HST_H; ?>shop/alertness-memory-vision/" title="Alertness, Memory &amp; Vision">Memory and vision</a></li><li><a href="<?php echo HST_H; ?>shop/bones-joints/" title="Bones &amp; Joints">Bones and joints</a></li><li><a href="<?php echo HST_H; ?>shop/?q=hst+medical">+4 more</a></li></ul>
+    <a class="btn btn-quiet btn-sm" href="<?php echo HST_H; ?>shop/?q=hst+medical">Shop HST Medical® <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="ab-brand ab-lift ab-b-zoo" data-rv data-tilt style="--d:300ms">
+  <div class="ab-stage" aria-hidden="true"><img class="c1" src="<?php echo HST_T; ?>/assets/img/products/p24-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="c2" src="<?php echo HST_T; ?>/assets/img/products/p23-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="c3" src="<?php echo HST_T; ?>/assets/img/products/p25-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></div>
+  <div class="ab-brand-body">
+    <h3>Zoo-Vite®</h3>
+    <p>Kids&#x27; gummies and jelly sticks for immunity, eyes and brain (DHA).</p>
+    <p class="ab-bcount"><b>5</b> products in <b>1</b> range</p>
+    <ul class="ab-ranges" aria-label="Zoo-Vite® ranges"><li><a href="<?php echo HST_H; ?>shop/kids/" title="Kids Supplements">Kids</a></li></ul>
+    <a class="btn btn-quiet btn-sm" href="<?php echo HST_H; ?>shop/kids/">Shop Zoo-Vite® <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article></div>
+  </div>
+</section>
+
+<section class="band ab-heritage2" aria-labelledby="h-heritage">
+  <div class="counter">
+    <div class="ab-her-head">
+      <h2 id="h-heritage">A heritage that began in 1930</h2>
+      <p>The name is a tribute to Heng Say Tong, the medical hall established by the family of the company's co-founders. HST Medical Pte Ltd was incorporated in 1994 and draws on nearly a century of heritage in healthcare.</p>
+    </div>
+    <ol class="tline ab-journey"><li class="tl"><span class="tl-dot" aria-hidden="true"></span><b class="tl-year"><time datetime="1930">1930</time></b><h3>The medical hall</h3><p>Heng Say Tong, the family medical hall behind the HST name, opens.</p></li><li class="tl"><span class="tl-dot" aria-hidden="true"></span><b class="tl-year"><time datetime="1994">1994</time></b><h3>HST Medical is incorporated</h3><p>Pharmacists and TCM physicians begin formulating for Singapore&#x27;s pharmacies.</p></li><li class="tl"><span class="tl-dot" aria-hidden="true"></span><b class="tl-year"><time datetime="2024">2024</time></b><h3>Award-winning</h3><p>Beauty Insider Health &amp; Wellness Awards and The Guardian Awards.</p></li><li class="tl"><span class="tl-dot" aria-hidden="true"></span><b class="tl-year"><time datetime="2026">2026</time></b><h3>Part of Kowa</h3><p>Joins Kowa Pharmaceutical Asia on 29 May, within the Japanese Kowa group.</p></li></ol>
+  </div>
+</section>
+
+<section class="band ab-kowa" aria-labelledby="h-kowa">
+  <div class="counter ab-kowa-grid">
+    <figure class="ab-kowa-photo" data-rv>
+      <div class="ab-kowa-frame"><img src="<?php echo HST_T; ?>/assets/img/live/kowa-joined-banner.webp" alt="Management and staff from Kowa and HST Medical commemorate the acquisition signing ceremony" width="1400" height="933" loading="lazy" decoding="async"></div>
+      <figcaption>Management and staff from Kowa and HST Medical commemorate the acquisition signing ceremony.</figcaption>
+    </figure>
+    <div class="ab-kowa-copy" data-rv style="--d:140ms">
+      <h2 id="h-kowa">Part of Kowa Pharmaceutical Asia</h2>
+      <p>Since 29 May 2026 HST Medical has been part of Kowa Pharmaceutical Asia Pte. Ltd., within the Japanese Kowa group, whose consumer brands include Vantelin and Three Dimension Mask.</p>
+      <ol class="ab-tree" aria-label="Group structure">
+        <li><b>Kowa group</b><span>Japan</span></li>
+        <li><b>Kowa Pharmaceutical Asia Pte. Ltd.</b><span>Parent company since 29 May 2026</span></li>
+        <li><b>HST Medical Pte Ltd</b><span>Incorporated 1994, heritage since 1930</span></li>
+      </ol>
+      <a class="btn btn-quiet" href="https://hstmedical.com/hst-medical-joins-kowa-pharmaceutical-asia/" target="_blank" rel="noopener">Read the announcement <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="band ab-homeband" aria-labelledby="h-home">
+  <div class="counter">
+    <div class="ab-head"><h2 id="h-home">Home of <span class="ab-nw">Rheuma-Salve®</span> and <span class="ab-nw">Zoo-Vite®</span></h2></div>
+    <div class="ab-spots">
+      <article class="ab-spot ab-spot-rs ab-lift" data-rv>
+        <ul class="ab-formats" aria-label="Rheuma-Salve formats"><li><a href="<?php echo HST_H; ?>products/rheuma-salve-balm/" style="--k:0"><img src="<?php echo HST_T; ?>/assets/img/products/p03-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><span>Balm</span></a></li><li><a href="<?php echo HST_H; ?>products/rheuma-salve-creme/" style="--k:1"><img src="<?php echo HST_T; ?>/assets/img/products/p04-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><span>Crème</span></a></li><li><a href="<?php echo HST_H; ?>products/rheuma-salve-liniment/" style="--k:2"><img src="<?php echo HST_T; ?>/assets/img/products/p05-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><span>Liniment</span></a></li><li><a href="<?php echo HST_H; ?>products/rheuma-salve-pain-relief-patch-cool/" style="--k:3"><img src="<?php echo HST_T; ?>/assets/img/products/p06-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><span>Cooling patch</span></a></li><li><a href="<?php echo HST_H; ?>products/rheuma-salve-medi-stick/" style="--k:4"><img src="<?php echo HST_T; ?>/assets/img/products/p07-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><span>Medi-Stick</span></a></li></ul>
+        <h3>Rheuma-Salve®: a format for each pain</h3>
+        <p>Backache, sprains and strains, arthritis, rheumatism or other joint pain: the Rheuma-Salve® range has a format for each, from the balm, liniment and crème to the cooling patch, with travel packs too.</p>
+        <a class="btn btn-quiet" href="<?php echo HST_H; ?>shop/pain-relief/">Rheuma-Salve® range <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="ab-spot ab-spot-zoo ab-lift" data-rv style="--d:120ms">
+        <div class="ab-zoo-vis">
+          <a class="ab-sassy" href="https://www.sassymamasg.com/health-picky-eaters-multivitamins-zoo-vite/" target="_blank" rel="noopener" aria-label="Read the Sassy Mama feature (opens in a new tab)"><img src="<?php echo HST_T; ?>/assets/img/live/about-sassy-mama-badge-2020.webp" alt="Zoo-Vite Kids Vitamins featured on Sassy Mama 2020" width="417" height="417" loading="lazy" decoding="async"></a>
+          <span class="ab-zoo-packs" aria-hidden="true"><img class="z1" src="<?php echo HST_T; ?>/assets/img/products/p22-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="z2" src="<?php echo HST_T; ?>/assets/img/products/p21-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span>
+        </div>
+        <h3>Zoo-Vite®: featured by Sassy Mama</h3>
+        <p>Zoo-Vite® kids' vitamins were featured by Sassy Mama in 2020: <a href="https://www.sassymamasg.com/health-picky-eaters-multivitamins-zoo-vite/" target="_blank" rel="noopener">Picky eaters? Why multivitamins can help fill your kid's nutrient gap</a>.</p>
+        <a class="btn btn-quiet" href="<?php echo HST_H; ?>shop/kids/">Zoo-Vite® for kids <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band ab-awardsx-band" aria-labelledby="h-awards">
+  <div class="counter">
+    <div class="ab-head"><h2 id="h-awards">Award-winning</h2><p>Recognised by Beauty Insider readers and by Guardian in 2024.</p></div>
+    <div class="ab-awardsx"><article class="ab-aw ab-lift" data-rv data-tilt style="--d:0ms">
+  <div class="ab-aw-art"><img src="<?php echo HST_T; ?>/assets/img/live/award-beauty-insider-2024-shou-wu.webp" alt="Beauty Insider Health &amp; Wellness Awards 2024: HST Medical Shou Wu Hair Plus, Best Hair Supplements (Beauty Insiders&#x27; Choice)" width="1400" height="1400" loading="lazy" decoding="async"></div>
+  <div class="ab-aw-body">
+    <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="9" r="5.5"/><path pathLength="1" d="m8.6 13.3-1.6 7.2 5-2.6 5 2.6-1.6-7.2"/><path pathLength="1" d="m9.8 9 1.5 1.5 2.9-2.9"/></svg><span>Beauty Insider Health &amp; Wellness Awards 2024</span></h3>
+    <p>Best Hair Supplements (Beauty Insiders&#x27; Choice): HST Medical Shou Wu Hair Plus</p>
+    <a class="btn btn-quiet btn-sm" href="<?php echo HST_H; ?>products/shou-wu-hair-plus/">View Shou Wu Hair Plus <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="ab-aw ab-lift" data-rv data-tilt style="--d:110ms">
+  <div class="ab-aw-art"><img src="<?php echo HST_T; ?>/assets/img/live/award-beauty-insider-2024-sleep-aid.webp" alt="Beauty Insider Health &amp; Wellness Awards 2024: HST Medical Sleep Aid, Best Wellness Supplement (Readers&#x27; Choice)" width="1400" height="1400" loading="lazy" decoding="async"></div>
+  <div class="ab-aw-body">
+    <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="9" r="5.5"/><path pathLength="1" d="m8.6 13.3-1.6 7.2 5-2.6 5 2.6-1.6-7.2"/><path pathLength="1" d="m9.8 9 1.5 1.5 2.9-2.9"/></svg><span>Beauty Insider Health &amp; Wellness Awards 2024</span></h3>
+    <p>Best Wellness Supplement (Readers&#x27; Choice): HST Medical Sleep Aid</p>
+    <a class="btn btn-quiet btn-sm" href="<?php echo HST_H; ?>products/sleep-aid-melatonin-10mg/">View Sleep Aid <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="ab-aw ab-lift" data-rv data-tilt style="--d:220ms">
+  <div class="ab-aw-art"><img src="<?php echo HST_T; ?>/assets/img/live/award-guardian-2024.webp" alt="The Guardian Awards 2024: winner" width="1024" height="1024" loading="lazy" decoding="async"></div>
+  <div class="ab-aw-body">
+    <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="9" r="5.5"/><path pathLength="1" d="m8.6 13.3-1.6 7.2 5-2.6 5 2.6-1.6-7.2"/><path pathLength="1" d="m9.8 9 1.5 1.5 2.9-2.9"/></svg><span>The Guardian Awards 2024</span></h3>
+    <p>Winner</p>
+    <a class="btn btn-quiet btn-sm" href="<?php echo HST_H; ?>products/rheuma-salve-balm/">View Rheuma-Salve® Balm <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article></div>
+    <p class="small ab-note">Award artwork as published on hstmedical.com.</p>
+  </div>
+</section>
+
+<section class="band ab-resell" aria-labelledby="h-resell">
+  <div class="counter">
+    <div class="ab-cta-card" data-rv>
+      <div class="ab-cta-copy">
+        <h2 id="h-resell">Be an entrepreneur. Join us as a reseller.</h2>
+        <p>Sell HST Medical products and buy from us in bulk: pharmacies, clinics, TCM halls and online sellers are welcome.</p>
+        <div class="ab-ctas"><a class="btn btn-light" href="<?php echo HST_H; ?>resellers/">Become a reseller <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="ab-cta-packs" aria-hidden="true"><img class="k1" src="<?php echo HST_T; ?>/assets/img/products/p03-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="k2" src="<?php echo HST_T; ?>/assets/img/products/p46-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><img class="k3" src="<?php echo HST_T; ?>/assets/img/products/p23-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band ab-visit" aria-labelledby="h-find">
+  <div class="counter ab-visit-grid">
+    <div class="ab-visit-copy" data-rv>
+      <h2 id="h-find">Find us</h2>
+      <address class="ab-contact">
+        <span class="ab-ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle pathLength="1" cx="12" cy="9.8" r="2.4"/></svg><span><b>HST Medical Pte Ltd</b>152 Paya Lebar Road #02-06, Citipoint Industrial Complex, Singapore 409020</span></span>
+        <span class="ab-ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5.2 3.5h3l1.6 4.1-2.1 1.4a11.5 11.5 0 0 0 5.3 5.3l1.4-2.1 4.1 1.6v3a2.3 2.3 0 0 1-2.5 2.3C9.4 18.6 5.4 14.6 4.9 6a2.3 2.3 0 0 1 .3-2.5z"/></svg><a href="tel:+6565365108">+65 6536 5108 ext 816</a></span>
+        <span class="ab-ci"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="3" y="5.5" width="18" height="13" rx="2"/><path pathLength="1" d="m3.5 7 8.5 6 8.5-6"/></svg><a href="mailto:contact@hstmedical.com">contact@hstmedical.com</a></span>
+      </address>
+      <div class="ab-ctas"><a class="btn btn-stamp" href="https://www.google.com/maps/dir/?api=1&amp;destination=HST+Medical+Pte+Ltd,+152+Paya+Lebar+Road,+Singapore+409020" target="_blank" rel="noopener">Get directions <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <figure class="map"><iframe title="HST Medical Pte Ltd, 152 Paya Lebar Road, Singapore" src="https://maps.google.com/maps?q=HST+Medical+Pte+Ltd,+152+Paya+Lebar+Road,+Citipoint+Industrial+Complex,+Singapore+409020&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></figure>
+  </div>
+</section>
+<script>
+(function(){
+  var m=document.getElementById('main');
+  if(!m||!m.classList.contains('ab-js'))return;
+  function count(el){
+    var to=+el.getAttribute('data-to'),from=+(el.getAttribute('data-from')||0),t0=0,dur=1500;
+    function step(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,4);el.textContent=Math.round(from+(to-from)*e);if(k<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  }
+  m.querySelectorAll('[data-to]').forEach(function(el){el.textContent=el.getAttribute('data-from')||'0';});
+  var ob=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;var el=e.target;ob.unobserve(el);el.classList.add('is-in');
+    el.querySelectorAll('[data-to]').forEach(count);
+  });},{rootMargin:'0px 0px -8% 0px',threshold:0.12});
+  m.querySelectorAll('[data-rv]').forEach(function(el){ob.observe(el);});
+
+  var tl=m.querySelector('[data-tl]');
+  if(tl){
+    var track=tl.querySelector('.ab-tl-track'),dots=[].slice.call(tl.querySelectorAll('.ab-tl-dot')),stops=[].slice.call(tl.querySelectorAll('.ab-tl-stop')),fr=[],vert=false,a0=0,len=1,busy=false,best=0;
+    var update=function(){
+      busy=false;var r=tl.getBoundingClientRect(),vh=innerHeight,p;
+      p=vert?(vh*0.7-(r.top+a0))/len:(vh*0.92-r.top)/(vh*0.45);
+      p=Math.max(best,Math.min(1,p));best=p;
+      tl.style.setProperty('--p',p.toFixed(4));
+      stops.forEach(function(s,i){s.classList.toggle('on',p>0.001&&p>=fr[i]-0.002);});
+    };
+    var layout=function(){
+      if(!dots.length)return;
+      var r=tl.getBoundingClientRect(),a=dots[0].getBoundingClientRect(),b=dots[dots.length-1].getBoundingClientRect();
+      var ax=a.left+a.width/2-r.left,ay=a.top+a.height/2-r.top,bx=b.left+b.width/2-r.left,by=b.top+b.height/2-r.top;
+      vert=Math.abs(bx-ax)<4;
+      if(vert){a0=ay;len=Math.max(1,by-ay);track.style.cssText='left:'+(ax-1.5)+'px;top:'+ay+'px;width:3px;height:'+len+'px;right:auto;bottom:auto';}
+      else{len=Math.max(1,bx-ax);track.style.cssText='left:'+ax+'px;top:'+(ay-1.5)+'px;width:'+len+'px;height:3px;right:auto;bottom:auto';}
+      fr=dots.map(function(d){var q=d.getBoundingClientRect();return vert?(q.top+q.height/2-r.top-ay)/len:(q.left+q.width/2-r.left-ax)/len;});
+      update();
+    };
+    addEventListener('scroll',function(){if(!busy){busy=true;requestAnimationFrame(update);}},{passive:true});
+    addEventListener('resize',layout);addEventListener('load',layout);
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(layout);
+    layout();
+  }
+
+  if(matchMedia('(hover: hover) and (pointer: fine)').matches){
+    m.querySelectorAll('[data-tilt]').forEach(function(el){
+      var raf=0,x=0,y=0;
+      el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();x=(e.clientX-r.left)/r.width-0.5;y=(e.clientY-r.top)/r.height-0.5;
+        if(!raf)raf=requestAnimationFrame(function(){raf=0;el.style.setProperty('--rx',(x*7).toFixed(2)+'deg');el.style.setProperty('--ry',(-y*7).toFixed(2)+'deg');});});
+      el.addEventListener('pointerleave',function(){el.style.removeProperty('--rx');el.style.removeProperty('--ry');});
+    });
+  }
+})();
+</script>
+</main><footer class="site-footer">
+  <div class="counter">
+    <div class="ft-top-row">
+      <div class="ft-brand">
+        <a class="ft-logo" href="<?php echo HST_H; ?>" aria-label="HST Medical, a Kowa subsidiary. Home"><img src="<?php echo HST_T; ?>/assets/img/logo-hst.webp" alt="HST Medical, Kowa subsidiary" width="484" height="240" loading="lazy" decoding="async"></a>
+        <p class="ft-blurb">Remedies formulated by pharmacists and TCM physicians. Singapore since 1994.</p>
+      </div>
+      <nav class="ft-nav" aria-label="Footer">
+        <ul>
+        <li><a href="<?php echo HST_H; ?>shop/">Shop</a></li>
+        <li><a href="<?php echo HST_H; ?>where-to-buy/">Where to buy</a></li>
+        <li><a href="<?php echo HST_H; ?>about/">About</a></li>
+        <li><a href="<?php echo HST_H; ?>resellers/">Trade</a></li>
+        <li><a href="<?php echo HST_H; ?>blog/">Health notes</a></li>
+        <li><a href="<?php echo HST_H; ?>contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <ul class="ft-contact">
+      <li><a href="tel:+6565365108" aria-label="Call +65 6536 5108"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l2 5-2.5 1.5a11 11 0 0 0 5.5 5.5l1.5-2.5 5 2V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span class="ft-lg">+65 6536 5108</span><span class="ft-sh" aria-hidden="true">Call</span></a></li>
+      <li><a href="mailto:contact@hstmedical.com" aria-label="Email contact@hstmedical.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span class="ft-lg">contact@hstmedical.com</span><span class="ft-sh" aria-hidden="true">Email</span></a></li>
+      <li><a href="https://t.me/hstmedical" target="_blank" rel="noopener" aria-label="Telegram offers (opens in a new tab)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5l6.5 2.5L12 20z"/><path d="M21 3 9.5 13"/></svg><span class="ft-lg">Telegram offers</span><span class="ft-sh" aria-hidden="true">Telegram</span></a></li>
+    </ul>
+    <div class="ft-legal">
+      <p class="ft-copy"><span class="ft-id">&copy; 2026 HST Medical Pte Ltd <span aria-hidden="true">&middot;</span> UEN 199405743E</span> <span class="ft-dot" aria-hidden="true">&middot;</span> <a class="ft-priv" href="<?php echo HST_H; ?>privacy/">Privacy</a></p>
+      <p class="ft-note">Always read the label and follow directions for use. Prototype by TechNext.</p>
+      <a class="ft-top" href="#main"><span>Top</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></a>
+    </div>
+  </div>
+</footer>
+<nav class="mbar" aria-label="Quick links">
+  <a href="<?php echo HST_H; ?>" data-mb="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg><span>Home</span></a>
+  <a href="<?php echo HST_H; ?>shop/" data-mb="shop"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Shop</span></a>
+  <a href="<?php echo HST_H; ?>shop/?focus=search" data-mb="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><span>Search</span></a>
+  <a href="<?php echo HST_H; ?>where-to-buy/" data-mb="where"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Stores</span></a>
+  <a class="mbar-bag" href="<?php echo HST_H; ?>cart/" data-mb="bag" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Bag</span><span class="count" hidden>0</span></a>
+</nav>
+<div class="toast" id="toast" hidden role="status"><span></span><button type="button">Undo</button></div>
+<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216d" defer></script>
+<?php wp_footer(); ?>
+</body>
+</html>

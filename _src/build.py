@@ -1115,3 +1115,6 @@ if __name__ == "__main__":
     print("built %d sitemap URLs, %d products, prototype=%s" % (len(SITEMAP), len(PRODUCTS), PROTOTYPE))
     for s in ("rheuma-salve-balm", "rheuma-salve-creme", "alievaid-herbal-drops", "cordyceps-cs-4", "maxi-cal"):
         print(s, [(v["label"], v["price"], v["code"]) for v in BY_SLUG[s]["variants"]])
+    # keep the WordPress theme in step with the prototype (wordpress/theme/hst is what WordPress runs)
+    import subprocess, sys as _sys
+    subprocess.run([_sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "wordpress", "build_theme.py")], check=True)

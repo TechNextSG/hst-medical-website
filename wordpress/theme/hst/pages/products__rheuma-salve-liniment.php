@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rheuma-Salve® Liniment (10ml) — Heritage® | HST Medical</title>
+<meta name="description" content="Roll-on Pain Relief. For Sudden headache, giddiness or motion sickness; blocked nose. Rheuma-Salve Liniment is a handy and convenient roll-on pain for on-the-">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="<?php echo HST_H; ?>products/rheuma-salve-liniment/">
+<meta property="og:title" content="Rheuma-Salve® Liniment (10ml) — Heritage® | HST Medical">
+<meta property="og:description" content="Roll-on Pain Relief. For Sudden headache, giddiness or motion sickness; blocked nose. Rheuma-Salve Liniment is a handy and convenient roll-on pain for on-the-">
+<meta property="og:type" content="website">
+<meta property="og:url" content="<?php echo HST_H; ?>products/rheuma-salve-liniment/">
+<meta property="og:site_name" content="HST Medical">
+<meta property="og:image" content="<?php echo HST_H; ?>assets/img/products/p05-white.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b3124c">
+<link rel="icon" type="image/svg+xml" href="<?php echo HST_T; ?>/assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216d">
+<script>document.documentElement.classList.add('js');</script>
+<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216d" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "<?php echo HST_H; ?>"}, {"@type": "ListItem", "position": 2, "name": "All products", "item": "<?php echo HST_H; ?>shop/"}, {"@type": "ListItem", "position": 3, "name": "Premium Pain Relief", "item": "<?php echo HST_H; ?>shop/pain-relief/"}, {"@type": "ListItem", "position": 4, "name": "Rheuma-Salve® Liniment"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Rheuma-Salve® Liniment", "brand": {"@type": "Brand", "name": "Heritage"}, "image": "<?php echo HST_H; ?>assets/img/products/p05-white.webp", "description": "Rheuma-Salve Liniment is a handy and convenient roll-on pain for on-the-spot pain relief for sudden onset of headache, giddiness, or motion-sickness. It also helps clear blocked nose and soothes insect bites. This roll-on can be carried around discreetly in the pocket, is easily absorbed, and is non", "category": "Premium Pain Relief", "manufacturer": {"@id": "<?php echo HST_H; ?>#org"}, "url": "<?php echo HST_H; ?>products/rheuma-salve-liniment/", "offers": [{"@type": "Offer", "name": "10ml Single Bottle", "priceCurrency": "SGD", "price": "6.05", "availability": "https://schema.org/InStock", "url": "<?php echo HST_H; ?>products/rheuma-salve-liniment/"}, {"@type": "Offer", "name": "10ml Triple pack", "priceCurrency": "SGD", "price": "14.50", "availability": "https://schema.org/InStock", "url": "<?php echo HST_H; ?>products/rheuma-salve-liniment/"}, {"@type": "Offer", "name": "10ml × 6 bottles", "priceCurrency": "SGD", "price": "29.80", "availability": "https://schema.org/InStock", "sku": "113453", "url": "<?php echo HST_H; ?>products/rheuma-salve-liniment/"}]}</script>
+
+<?php wp_head(); ?>
+</head>
+<body <?php body_class(); ?>>
+<script>/* entry: the HST Medical logo performs itself, then flies into the header. Once per visit (add ?intro to replay);
+   click, key, scroll, swipe or Skip ends it; never under reduced motion. Parts in assets/img/intro (cut by _src/logo_cutout.py). */
+(function(){var d=document,r=d.documentElement,force=/[?&]intro\b/.test(location.search);
+try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(!force&&sessionStorage.getItem('hst-intro'))return;sessionStorage.setItem('hst-intro','1');}catch(e){if(!force)return;}
+r.classList.add('intro');var R='<?php echo HST_T; ?>/assets/img/',P=R+'intro/ix-',im=function(n,k){return '<img class="ix-part ix-'+n+'" src="'+P+n+'.webp" alt="" draggable="false" style="--k:'+(k||0)+'">';};
+var parts=im('mark')+im('h0',0)+im('h1',1)+im('h2',2);for(var i=0;i<7;i++)parts+=im('m'+i,i);parts+=im('kowa');
+var leaves='';for(var j=0;j<6;j++)leaves+='<i class="ix-leaf" style="--j:'+j+'"><svg viewBox=\'0 0 24 24\'><path d=\'M12 21C6 17 5 9 12 3c7 6 6 14 0 18z\'/><path d=\'M12 21V9\'/></svg></i>';
+d.body.insertAdjacentHTML('afterbegin','<div class="intro-splash" aria-hidden="true"><div class="ix-curtain"><div class="ix-light"></div><button class="ix-skip" type="button" tabindex="-1">Skip</button><i class="ix-bar"></i></div><div class="ix-stage"><div class="ix-logo"><i class="ix-ring r1"></i><i class="ix-ring r2"></i><span class="ix-ripple"></span><span class="ix-aroma">'+leaves+'</span><div class="ix-white">'+parts+'<span class="ix-sheen"></span></div><img class="ix-col" src="'+R+'logo-hst.webp" alt="" draggable="false"></div><p class="ix-tag"><span>Higher</span><i></i><span>Stronger</span><i></i><span>Together</span></p></div></div>');
+var s=d.querySelector('.intro-splash'),lg=s.querySelector('.ix-logo'),wh=s.querySelector('.ix-white'),col=s.querySelector('.ix-col'),mk=s.querySelector('.ix-mark'),gone=false,t1=0,started=false;
+var finish=function(){if(gone)return;gone=true;clearTimeout(t1);removeEventListener('keydown',finish);removeEventListener('wheel',finish);removeEventListener('touchmove',finish);
+ var tg=d.querySelector('.site-header .brand'),cur=getComputedStyle(lg).transform;
+ r.classList.remove('intro');lg.style.transition='none';lg.style.transform='none';   /* measure in the layout the page will have, lock-up untilted */
+ var a=lg.getBoundingClientRect(),b=tg&&tg.getBoundingClientRect();lg.style.transform='';
+ s.classList.add('ix-exit');r.classList.add('ix-out');
+ if(b&&b.width&&a.width&&lg.animate){var sc=b.width/a.width,dx=b.left+b.width/2-a.left-a.width/2,dy=b.top+b.height/2-a.top-a.height/2,end='translate('+dx+'px,'+dy+'px) scale('+sc+')';   /* centre to centre: the transform origin is the middle of the logo */
+  lg.animate([{transform:cur},{transform:'translate('+dx*.45+'px,'+(dy*.45-40*a.width/600)+'px) scale('+(1-(1-sc)*.5)+')',offset:.45},{transform:end,offset:.88},{transform:end}],{duration:1000,easing:'cubic-bezier(.65,0,.25,1)',fill:'forwards'});
+  lg.animate([{opacity:1},{opacity:1,offset:.92},{opacity:0}],{duration:1050,easing:'linear',fill:'forwards'});   /* it stays until the curtain's edge has cleared the header (about .97s), then hands over to the real logo underneath */
+  var rv=tg.querySelector('.logo-rev');
+  if(!(rv&&parseFloat(getComputedStyle(rv).opacity)>.5)&&wh.animate){   /* white header: as the curtain's edge passes the landed logo, the white lock-up turns into the coloured one, so the hand-off is seamless */
+   var xf=function(el,on){el.animate([{opacity:on?0:1},{opacity:on?0:1,offset:.8},{opacity:on?1:0,offset:.94},{opacity:on?1:0}],{duration:1000,easing:'linear',fill:'forwards'});};xf(wh,0);xf(col,1);}}
+ else if(lg.animate)lg.animate([{opacity:1},{opacity:0}],{duration:500,fill:'forwards'});
+ setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},1050);setTimeout(function(){r.classList.remove('ix-out');},1400);};
+var start=function(){if(started)return;started=true;s.classList.add('ix-go');t1=setTimeout(finish,4100);};
+var imgs=[].slice.call(s.querySelectorAll('.ix-part')),left=imgs.length,one=function(){if(--left<=0)start();};
+imgs.forEach(function(i){var go=function(){i.decode?i.decode().then(one,one):one();};if(i.complete&&i.naturalWidth)go();else{i.addEventListener('load',go,{once:true});i.addEventListener('error',one,{once:true});}});   /* start once every part is decoded, so no decode work lands inside the animation */
+if(left<=0)start();setTimeout(start,1200);setTimeout(function(){if(!gone)finish();},7000);
+var raf=0,px=0,py=0;s.addEventListener('pointermove',function(e){if(e.pointerType&&e.pointerType!=='mouse')return;px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5;if(!raf)raf=requestAnimationFrame(function(){raf=0;s.style.setProperty('--ix',px.toFixed(3));s.style.setProperty('--iy',py.toFixed(3));});});
+mk.addEventListener('pointerenter',function(e){if(e.pointerType&&e.pointerType!=='mouse')return;s.classList.remove('ix-puff');void s.offsetWidth;s.classList.add('ix-puff');});
+s.addEventListener('click',finish);addEventListener('keydown',finish);addEventListener('wheel',finish,{passive:true});addEventListener('touchmove',finish,{passive:true});})();</script>
+<a class="sr-only" href="#main">Skip to content</a>
+<div class="live" id="live" aria-live="polite" aria-atomic="true"></div>
+<header class="site-header">
+  <div class="counter header-inner">
+    <a class="brand" href="<?php echo HST_H; ?>" aria-label="HST Medical, a Kowa subsidiary. Home"><img class="logo-std" src="<?php echo HST_T; ?>/assets/img/logo-hst.webp" alt="HST Medical, Kowa subsidiary" width="121" height="60" fetchpriority="high"><img class="logo-rev" src="<?php echo HST_T; ?>/assets/img/logo-hst-rev.webp" alt="" width="121" height="60" decoding="async"></a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg class="ic i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="<?php echo HST_H; ?>shop/pain-relief/" class="active">Pain relief</a>
+      <a href="<?php echo HST_H; ?>shop/cough-cold-flu/">Cough &amp; cold</a>
+      <a href="<?php echo HST_H; ?>shop/">All products</a>
+      <a href="<?php echo HST_H; ?>where-to-buy/">Where to buy</a>
+      <a href="<?php echo HST_H; ?>resellers/">Trade</a>
+      <a href="<?php echo HST_H; ?>about/">About</a>
+      <a href="<?php echo HST_H; ?>blog/">Health notes</a>
+    </nav>
+    <div class="hs-slot">
+      <form class="hsearch" role="search" action="<?php echo HST_H; ?>shop/" method="get"><label class="hs-ic" for="hq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><span class="sr-only">Search products</span></label><input id="hq" type="search" name="q" placeholder="Search products" autocomplete="off" enterkeyhint="search"><button type="submit" aria-label="Search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 7l5 5-5 5"/></svg></button></form>
+    </div>
+    <a class="bag" href="<?php echo HST_H; ?>cart/" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span class="bag-t">Bag</span><span class="count" hidden>0</span></a>
+  </div>
+</header>
+
+<main id="main"><div class="counter">
+<article class="pdp2 heritage" data-pdp>
+  <div class="pdp2-media">
+    <figure class="pdp-pack"><span class="pdp-halo" aria-hidden="true"></span><span class="zoomer"><img src="<?php echo HST_T; ?>/assets/img/products/p05.webp" alt="Rheuma-Salve® Liniment, 10ml" width="900" height="900" fetchpriority="high" decoding="async"><span class="zoom-hint" aria-hidden="true"><span class="h-hover">Click to zoom</span><span class="h-tap">Tap to zoom</span></span></span></figure>
+  </div>
+  <div class="pdp2-main">
+    <p class="pdp-meta"><span class="pdp-brand">Heritage®</span><a href="<?php echo HST_H; ?>shop/pain-relief/">Premium Pain Relief</a><span class="print" data-code-out>Item —</span></p>
+    <h1>Rheuma-Salve® Liniment</h1>
+    <p class="pdp-tag">Roll-on Pain Relief</p>
+    <ul class="pdp-facts"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 19v-2.5A6.5 6.5 0 1 1 17.5 11l1.5 3h-2v3a2 2 0 0 1-2 2h-2"/><path d="M10 6.5l1.2 2.5 1.6-2 .9 2.6"/></svg><span><b>For</b>Sudden headache, giddiness or motion sickness; blocked nose</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 14h9"/></svg><span><b>How to use</b>Gently roll and massage the liniment onto affected area</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16l-1.5-5h-13zM5 9v11h14V9"/><path d="M10 20v-6h4v6"/></svg><span><b>Origin</b>Made in Singapore</span></li></ul>
+    <div class="price-line print"><span class="price" data-price-out>S$6.05</span><span class="meta"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>incl. GST · free Singapore delivery above S$30</span></div>
+    <fieldset class="pdp-packs"><legend>Pack size <span class="print" data-size-out>10ml Single Bottle</span></legend><div class="packs"><div class="pack"><input type="radio" name="pack" id="pack0" value="10ml Single Bottle" data-price="6.05" data-code="" data-size="10ml Single Bottle" checked><label for="pack0">10ml Single Bottle<small>S$6.05</small></label></div><div class="pack"><input type="radio" name="pack" id="pack1" value="10ml Triple pack" data-price="14.5" data-code="" data-size="10ml Triple pack"><label for="pack1">10ml Triple pack<small>S$14.50</small></label></div><div class="pack"><input type="radio" name="pack" id="pack2" value="10ml × 6 bottles" data-price="29.8" data-code="113453" data-size="10ml × 6 bottles"><label for="pack2">10ml × 6 bottles<small>S$29.80 · Item 113453</small></label></div></div><p class='small' style='margin-top:.5rem'>Also in store: Rheuma-Salve Liniment 10ml (item 113095).</p></fieldset>
+    <div class="buy">
+      <div class="qty" aria-label="Quantity"><button type="button" data-step="-1" aria-label="Decrease quantity">−</button><input id="qty" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Quantity"><button type="button" data-step="1" aria-label="Increase quantity">+</button></div>
+      <button class="btn btn-stamp pdp-add" data-add data-id="rheuma-salve-liniment" data-name="Rheuma-Salve® Liniment" data-price="6.05" data-variant="10ml Single Bottle" data-code="" data-img="<?php echo HST_H; ?>products/rheuma-salve-liniment/assets/img/products/p05-thumb.webp" data-url="<?php echo HST_H; ?>products/rheuma-salve-liniment/products/rheuma-salve-liniment/" data-from-pdp><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg> Add to bag</button>
+      <a class="btn btn-quiet" href="<?php echo HST_H; ?>where-to-buy/" data-enquire hidden>Ask in store</a>
+    </div>
+    <ul class="pdp-benefits"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Relieves headache, giddiness and motion sickness</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Clears blocked nose</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Conveniently pocket-sized</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Travel-friendly</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Easy to apply without contact of oil on hands</span></li></ul>
+  </div>
+</article>
+</div>
+<div class="buybar" data-buybar hidden><img src="<?php echo HST_T; ?>/assets/img/products/p05-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"><span class="bb-t"><b>Rheuma-Salve® Liniment</b><small data-price-out>S$6.05</small></span><button class="btn btn-stamp" type="button" data-buybar-add><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg> Add</button></div>
+<section class="band pdp-info" aria-label="Product information">
+  <div class="counter">
+    <div class="pdp-spec">
+      <div class="ps-what"><h2><svg class="ps-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>What it is</h2><p>Rheuma-Salve Liniment is a handy and convenient roll-on pain for on-the-spot pain relief for sudden onset of headache, giddiness, or motion-sickness. It also helps clear blocked nose and soothes insect bites.</p><details class="ps-more"><summary><span class="sm-o">Read more</span><span class="sm-c">Show less</span></summary><p>This roll-on can be carried around discreetly in the pocket, is easily absorbed, and is non-greasy.</p></details></div>
+      <div class="ps-side">
+        <div class="ps-block"><h2><svg class="ps-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l-1 4h-4z"/><path d="M8 8h8l1 12H7z"/><path d="M10 13h4"/></svg>How to use</h2><ol class="pdp-steps"><li><span>1</span><p>Gently roll and massage the liniment onto affected area.</p></li></ol></div>
+        <div class="ps-block"><h2><svg class="ps-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15z"/><path d="M5 19c3-4 6-7 10-9"/></svg>Active ingredients</h2><ul class="pdp-ingr"><li>Menthol, Peppermint, Wintergreen, Eucalyptus Oil.</li></ul></div>
+      </div>
+    </div>
+    <p class="caution pdp-caution"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>Always read the label and follow directions for use. External use only. Not for broken skin; ask a pharmacist before use in pregnancy or for young children.</span></p>
+    <div class="pdp-where"><div><h2>Also on the shelf at</h2><p>Singapore's pharmacy chains carry the core HST Medical® range.</p></div><ul><li><img src="<?php echo HST_T; ?>/assets/img/partners/guardian.webp" alt="Guardian" width="875" height="226" loading="lazy" decoding="async"></li><li><img src="<?php echo HST_T; ?>/assets/img/partners/nhg-polyclinics.webp" alt="NHG Polyclinics" width="834" height="240" loading="lazy" decoding="async"></li><li class="pt">Watsons</li><li class="pt">Essentials Pharmacy</li></ul><a class="btn btn-quiet" href="<?php echo HST_H; ?>where-to-buy/">Find a store <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+<section class="band" aria-labelledby="h-rel"><div class="counter"><div class="band-head"><h2 id="h-rel">Also at the premium pain relief counter</h2><a class="btn btn-quiet" href="<?php echo HST_H; ?>shop/pain-relief/">The whole shelf <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="labels"><article class="label plabel heritage" data-cat="pain-relief" data-search="rheuma-salve® pain relief balm heritage premium pain relief extra-strength pain relief balm deep joint and muscle pain, stiffness, chest congestion">
+  <a class="img" href="<?php echo HST_H; ?>products/rheuma-salve-balm/" tabindex="-1" aria-hidden="true"><img src="<?php echo HST_T; ?>/assets/img/products/p03-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></a>
+  <div class="body"><span class="brand heritage">Heritage® · 50g (also 20g, value &amp; travel packs)</span>
+  <h3><a href="<?php echo HST_H; ?>products/rheuma-salve-balm/">Rheuma-Salve® Pain Relief Balm</a></h3>
+  <p class="for">For: Deep joint and muscle pain, stiffness, chest congestion</p></div>
+  <div class="foot"><span class="price">S$10.10<small>incl. GST</small></span><a class="btn btn-sm btn-choose" href="<?php echo HST_H; ?>products/rheuma-salve-balm/" aria-label="Choose a pack size for Rheuma-Salve® Pain Relief Balm">Choose size</a></div>
+</article>
+<article class="label plabel heritage" data-cat="pain-relief" data-search="rheuma-salve® crème heritage premium pain relief rapid &amp; deep penetrating pain relief everyday aches; absorbs fast, will not stain clothes">
+  <a class="img" href="<?php echo HST_H; ?>products/rheuma-salve-creme/" tabindex="-1" aria-hidden="true"><img src="<?php echo HST_T; ?>/assets/img/products/p04-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></a>
+  <div class="body"><span class="brand heritage">Heritage® · 50g</span>
+  <h3><a href="<?php echo HST_H; ?>products/rheuma-salve-creme/">Rheuma-Salve® Crème</a></h3>
+  <p class="for">For: Everyday aches; absorbs fast, will not stain clothes</p></div>
+  <div class="foot"><span class="price">S$10.10<small>incl. GST</small></span><a class="btn btn-sm btn-choose" href="<?php echo HST_H; ?>products/rheuma-salve-creme/" aria-label="Choose a pack size for Rheuma-Salve® Crème">Choose size</a></div>
+</article>
+<article class="label plabel heritage" data-cat="pain-relief" data-search="rheuma-salve® pain relief patch (cool) heritage premium pain relief experience rapid, cooling on-the-spot relief hands-free relief for up to 6 hours: back, neck, shoulders, sore muscles">
+  <a class="img" href="<?php echo HST_H; ?>products/rheuma-salve-pain-relief-patch-cool/" tabindex="-1" aria-hidden="true"><img src="<?php echo HST_T; ?>/assets/img/products/p06-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></a>
+  <div class="body"><span class="brand heritage">Heritage® · 8 patches, 10 × 7 cm</span>
+  <h3><a href="<?php echo HST_H; ?>products/rheuma-salve-pain-relief-patch-cool/">Rheuma-Salve® Pain Relief Patch (Cool)</a></h3>
+  <p class="for">For: Hands-free relief for up to 6 hours: back, neck, shoulders, sore muscles</p></div>
+  <div class="foot"><span class="price">S$10.10<small>incl. GST</small></span><button class="btn btn-sm" data-add data-id="rheuma-salve-pain-relief-patch-cool" data-name="Rheuma-Salve® Pain Relief Patch (Cool)" data-price="10.1" data-variant="Single pack" data-code="114375" data-img="<?php echo HST_H; ?>products/rheuma-salve-liniment/assets/img/products/p06-thumb.webp" data-url="<?php echo HST_H; ?>products/rheuma-salve-liniment/products/rheuma-salve-pain-relief-patch-cool/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg> <span class="al">Add<span class="al2"> to bag</span></span></button></div>
+</article>
+<article class="label plabel heritage" data-cat="pain-relief" data-search="rheuma-salve® on-the-go medi-stick heritage premium pain relief on-the-go relief pocket relief at the desk, gym or on the road; no mess">
+  <a class="img" href="<?php echo HST_H; ?>products/rheuma-salve-medi-stick/" tabindex="-1" aria-hidden="true"><img src="<?php echo HST_T; ?>/assets/img/products/p07-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></a>
+  <div class="body"><span class="brand heritage">Heritage® · 15g</span>
+  <h3><a href="<?php echo HST_H; ?>products/rheuma-salve-medi-stick/">Rheuma-Salve® On-the-Go Medi-Stick</a></h3>
+  <p class="for">For: Pocket relief at the desk, gym or on the road; no mess</p></div>
+  <div class="foot"><span class="price">S$13.00<small>incl. GST</small></span><button class="btn btn-sm" data-add data-id="rheuma-salve-medi-stick" data-name="Rheuma-Salve® On-the-Go Medi-Stick" data-price="13.0" data-variant="Single pack" data-code="114016" data-img="<?php echo HST_H; ?>products/rheuma-salve-liniment/assets/img/products/p07-thumb.webp" data-url="<?php echo HST_H; ?>products/rheuma-salve-liniment/products/rheuma-salve-medi-stick/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg> <span class="al">Add<span class="al2"> to bag</span></span></button></div>
+</article></div></div></section>
+</main><footer class="site-footer">
+  <div class="counter">
+    <div class="ft-top-row">
+      <div class="ft-brand">
+        <a class="ft-logo" href="<?php echo HST_H; ?>" aria-label="HST Medical, a Kowa subsidiary. Home"><img src="<?php echo HST_T; ?>/assets/img/logo-hst.webp" alt="HST Medical, Kowa subsidiary" width="484" height="240" loading="lazy" decoding="async"></a>
+        <p class="ft-blurb">Remedies formulated by pharmacists and TCM physicians. Singapore since 1994.</p>
+      </div>
+      <nav class="ft-nav" aria-label="Footer">
+        <ul>
+        <li><a href="<?php echo HST_H; ?>shop/">Shop</a></li>
+        <li><a href="<?php echo HST_H; ?>where-to-buy/">Where to buy</a></li>
+        <li><a href="<?php echo HST_H; ?>about/">About</a></li>
+        <li><a href="<?php echo HST_H; ?>resellers/">Trade</a></li>
+        <li><a href="<?php echo HST_H; ?>blog/">Health notes</a></li>
+        <li><a href="<?php echo HST_H; ?>contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <ul class="ft-contact">
+      <li><a href="tel:+6565365108" aria-label="Call +65 6536 5108"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l2 5-2.5 1.5a11 11 0 0 0 5.5 5.5l1.5-2.5 5 2V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span class="ft-lg">+65 6536 5108</span><span class="ft-sh" aria-hidden="true">Call</span></a></li>
+      <li><a href="mailto:contact@hstmedical.com" aria-label="Email contact@hstmedical.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span class="ft-lg">contact@hstmedical.com</span><span class="ft-sh" aria-hidden="true">Email</span></a></li>
+      <li><a href="https://t.me/hstmedical" target="_blank" rel="noopener" aria-label="Telegram offers (opens in a new tab)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5l6.5 2.5L12 20z"/><path d="M21 3 9.5 13"/></svg><span class="ft-lg">Telegram offers</span><span class="ft-sh" aria-hidden="true">Telegram</span></a></li>
+    </ul>
+    <div class="ft-legal">
+      <p class="ft-copy"><span class="ft-id">&copy; 2026 HST Medical Pte Ltd <span aria-hidden="true">&middot;</span> UEN 199405743E</span> <span class="ft-dot" aria-hidden="true">&middot;</span> <a class="ft-priv" href="<?php echo HST_H; ?>privacy/">Privacy</a></p>
+      <p class="ft-note">Always read the label and follow directions for use. Prototype by TechNext.</p>
+      <a class="ft-top" href="#main"><span>Top</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></a>
+    </div>
+  </div>
+</footer>
+<nav class="mbar" aria-label="Quick links">
+  <a href="<?php echo HST_H; ?>" data-mb="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg><span>Home</span></a>
+  <a href="<?php echo HST_H; ?>shop/" data-mb="shop"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Shop</span></a>
+  <a href="<?php echo HST_H; ?>shop/?focus=search" data-mb="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><span>Search</span></a>
+  <a href="<?php echo HST_H; ?>where-to-buy/" data-mb="where"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Stores</span></a>
+  <a class="mbar-bag" href="<?php echo HST_H; ?>cart/" data-mb="bag" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Bag</span><span class="count" hidden>0</span></a>
+</nav>
+<div class="toast" id="toast" hidden role="status"><span></span><button type="button">Undo</button></div>
+<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216d" defer></script>
+<?php wp_footer(); ?>
+</body>
+</html>

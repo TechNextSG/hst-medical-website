@@ -1,0 +1,197 @@
+/* calm.css (owner, 15 Dec) — loaded last on every page.
+   1. Buttons and selected controls: no coloured glow on hover, press or selection. Focus stays visible as an outline ring.
+   2. Clickable cards: a light neutral hover shadow only, no pink halo, no lift beyond 1px. */
+
+/* 1. buttons + selected states */
+.btn,.btn:hover,.btn:active,.btn-stamp,.btn-stamp:hover,.btn-light,.btn-light:hover,.btn-quiet:hover,.btn-card,.btn-card:hover,.btn-card:active,
+.plabel .btn:hover,.plabel .btn:active,.mfoot .btn:hover,.mfoot .btn:active,
+.bag,.bag:hover,.filters .cat,.filters .cat:hover,.filters .cat[aria-pressed="true"],.need,.need:hover,.need[aria-pressed="true"],.tab,.tab:hover,
+.pdp2 .pack label,.pdp2 .pack label:hover,.pdp2 .pack input:checked+label,.wtb-dir,.wtb-dir:hover,.wtb-tab[aria-selected="true"],
+.hc-launch,.hc-launch:hover,.hc-add,.hc-add:hover,.hc-send,.hc-send:hover{box-shadow:none!important}
+.btn:focus-visible,.bag:focus-visible,.plabel .btn:focus-visible,.btn-card:focus-visible,.mfoot .btn:focus-visible,
+.hc-launch:focus-visible,.hc-add:focus-visible,.hc-send:focus-visible,.hc-btn-p:focus-visible{box-shadow:none!important;outline:2px solid var(--ink);outline-offset:2px}
+.hc.is-open .hc-launch{box-shadow:0 0 0 1px var(--line-2)!important}
+
+/* 2. clickable cards: soft neutral hover */
+.label:hover,.plabel:hover,.bento a:hover,.awards .award:hover,.ab-award:hover,.trade-card:hover,.kowa-card:hover,.bp:hover,.nc:hover,
+.ab-lift:hover,.ab-visit .map:hover,.ab-cta-card:hover,.hn-card:hover .hn-art,.cbk:hover .cbk-vol,.cbk:focus-within .cbk-vol{box-shadow:0 8px 20px -16px rgba(31,41,51,.35)!important}
+.label:hover,.plabel:hover,.bento a:hover,.awards .award:hover,.ab-award:hover,.trade-card:hover,.kowa-card:hover,.bp:hover,.hn-card:hover,.ab-lift:hover,.ab-visit .map:hover{transform:none!important}
+
+/* 3. header: no hairline under the bar at the top of the page; the soft shadow appears only once scrolled */
+.site-header{border-bottom-color:transparent}
+
+/* 4. product cards: no hover box at all (owner, 15 Dec) — every product card, any page */
+.plabel,.plabel:hover,.plabel:focus-within,.plabel.label:hover,.labels>.plabel:hover,.mcard,.mcard:hover,.shelf>a:hover{box-shadow:none!important;background-color:transparent!important;transform:none!important}
+
+/* 5. breadcrumbs removed (owner, 15 Dec): give the first block on each page its own breathing room under the header */
+.page-head{margin-top:clamp(1rem,2vw,1.5rem)}
+.ar{margin-top:clamp(1.25rem,2.4vw,2rem)}
+.pdp2{margin-top:clamp(.75rem,1.6vw,1.25rem)}
+
+/* 6. Rheuma-Salve format links (Balm / Crème / Liniment / Patch / Medi-Stick): compact centred pills.
+   style.css gave them min-height 44 + flex, sections.css later reset display to inline-block, so the label sat at the top of a tall pill. */
+.bp-formats{gap:.35rem}
+.bp-formats a{display:inline-flex!important;align-items:center;justify-content:center;min-height:30px!important;padding:.25rem .75rem;line-height:1.2;font-size:.8rem;border-radius:var(--r-pill);background:rgba(255,255,255,.78);box-shadow:none!important}
+.bp-formats a:hover{transform:none;background:#fff;color:var(--brand-ink)}
+.bp-copy{position:relative;z-index:5}
+.bp-rs .bp-fan{margin-top:1rem;height:clamp(200px,17vw,250px);min-height:0}
+.bp-rs .bp-fan img{width:auto;height:92%;bottom:4%}
+@media (max-width:640px){.bp-rs .bp-fan img{height:78%}}
+
+/* 7. quiet buttons (owner, 15 Dec): the pink-tint pill becomes a plain text link with an arrow,
+      like "Shop Rheuma-Salve ->". Product-card buttons and full-width form buttons keep their box. */
+.btn-quiet:not(.btn-block):not(.plabel .btn-quiet){background:transparent!important;border-color:transparent!important;color:var(--brand-ink);
+  padding-inline:0;min-height:36px;gap:.4rem;font-size:.9rem;font-weight:600;border-radius:0}
+.btn-quiet:not(.btn-block):not(.plabel .btn-quiet):hover{background:transparent!important;color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.btn-quiet:not(.btn-block):not(.plabel .btn-quiet) .ic{transition:transform .3s var(--ease-out)}
+.btn-quiet:not(.btn-block):not(.plabel .btn-quiet):hover .ic{transform:translateX(3px)}
+@media (pointer:coarse){.btn-quiet:not(.btn-block):not(.plabel .btn-quiet){min-height:44px}}
+
+/* 9. "51 products" banner (owner, 15 Dec): packs in one row, fully inside the card, between the copy and the arrow */
+.ball-fan{display:flex;align-items:flex-end;justify-content:center;top:12%;bottom:10%;height:auto;translate:none;left:44%;right:4.5rem;width:auto}
+.ball-fan img,.ball-fan img:nth-child(3){position:static;flex:0 1 auto;width:auto;height:80%;max-width:22%;object-fit:contain;margin:0 -4px;transform:none!important}
+.ball-fan img:nth-child(3){height:100%}
+.ball-fan img:first-child,.ball-fan img:last-child{display:none}
+.ball-fan img{max-width:30%!important;margin:0!important}
+.ball-fan img+img{margin-left:-6px!important}
+.ball-fan{left:47%!important;right:5.5rem!important}
+.bento .b-all .bt{max-width:40%}
+/* below 1100px the card is narrow: copy on top, packs in their own row underneath, never over the copy */
+@media (max-width:1100px){
+  .bento .b-all{flex-direction:column!important;align-items:stretch!important;flex-wrap:nowrap}
+  .bento .b-all .bt{max-width:none;padding-right:2.5rem}
+  .bento .b-all .bgo{position:absolute;top:1.1rem;right:1.1rem;margin:0}
+  .ball-fan{display:flex!important;position:relative!important;inset:auto!important;left:auto!important;right:auto!important;width:100%!important;height:96px;margin-top:.75rem;justify-content:flex-start}
+  .ball-fan{gap:4px;overflow:hidden}
+  .ball-fan img,.ball-fan img:nth-child(3){flex:1 1 0;min-width:0;height:100%;max-width:96px!important;margin:0!important;object-fit:contain;object-position:50% 100%}
+  .ball-fan{justify-content:center;height:100px;margin-top:.5rem!important}
+  .ball-fan img:first-child,.ball-fan img:last-child{display:block}
+  .ball-fan img:nth-of-type(n+4){display:none!important}
+  .ball-fan img,.ball-fan img:nth-child(3){max-width:110px!important}
+}
+
+/* 11. home shelf tiles on phones (audit 15 Dec): the pack image gets its own space under the text instead of
+       sitting behind long titles and the product count; arrow stays bottom-left */
+@media (max-width:640px){
+  .bento a:not(.b-all):not(.b-0){justify-content:flex-start;gap:.35rem}
+  .bento a:not(.b-all):not(.b-0) .bimg{position:relative;right:auto;bottom:auto;width:52%;max-width:96px;align-self:flex-end;margin:auto -.35rem -.45rem 0}
+  .bento a:not(.b-all):not(.b-0) .bgo{position:absolute;left:.9rem;bottom:.85rem}
+  .bento a:not(.b-all):not(.b-0):hover .bimg{transform:none}
+}
+
+/* 12. very narrow folds (<=300px, audit 15 Dec): product cards one per row so titles, price and Add fit;
+       hero chapter labels a touch smaller */
+@media (max-width:300px){
+  .labels{grid-template-columns:minmax(0,1fr)!important}
+}
+
+/* 13. product card foot (audit 15 Dec): price and button stay on one row when they fit; on very narrow cards
+       the button drops under the price instead of overlapping "incl. GST" */
+.plabel .foot{flex-wrap:wrap;row-gap:.35rem}
+.plabel h3{overflow-wrap:anywhere}
+/* Kowa date badge: day and year on their own lines, no overlap */
+.kowa-badge{line-height:1.15;gap:.1rem}
+
+/* ================================================================ 14 bag + checkout: compact rows (owner, 15 Dec) */
+/* cart page rows */
+.line{grid-template-columns:64px minmax(0,1fr) auto auto;gap:.9rem;padding:.6rem .5rem}
+.line img{width:64px;height:64px}
+.line .name{display:block;min-height:0;font-size:.98rem;position:relative}
+.line .meta{font-size:.82rem;margin-top:.1rem}
+.line .rm{min-height:28px;margin-top:.1rem;font-size:.8rem;position:relative}
+.line .rm .ic{width:15px;height:15px}
+.line .qty button,.line .qty input{min-height:34px}
+.line .qty button{min-width:34px;width:34px;font-size:1rem}
+.line .qty input{width:2.2rem;font-size:.92rem}
+.line .sum{font-size:.98rem;min-width:4.5rem}
+@media (pointer:coarse){.line .rm::after,.line .name::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}.line .qty button{min-width:40px;width:40px}}
+.lines{gap:.25rem}
+/* cart summary */
+.summary{padding:1.15rem 1.25rem 1rem}
+.summary h2{font-size:1.15rem;margin-bottom:.4rem}
+.summary .field{padding:.45rem 0}
+.summary .total dd{font-size:1.2rem}
+.summary .total dt{font-size:1.05rem}
+.sum-ctas{gap:.4rem;margin-top:.8rem}
+.sum-ctas .btn{min-height:42px}
+.summary .trust,.summary ul{margin-top:.75rem}
+.summary .trust li,.summary ul li{padding:.2rem 0;font-size:.85rem}
+/* checkout aside: a short summary row, not the full cart row */
+.label.summary #bag-lines .line{grid-template-columns:48px minmax(0,1fr) auto;gap:.15rem .75rem;padding:.55rem 0;border-top:1px solid var(--line);border-radius:0;align-items:start}
+.label.summary #bag-lines .line:first-child{border-top:0}
+.label.summary #bag-lines .line img{width:48px;height:48px;grid-row:1 / span 2}
+.label.summary #bag-lines .line>div:first-of-type{grid-column:2;min-width:0}
+.label.summary #bag-lines .line .name{font-size:.9rem;line-height:1.3}
+.label.summary #bag-lines .line .meta{font-size:.76rem}
+.label.summary #bag-lines .line .rm{display:none}
+.label.summary #bag-lines .line .qty{grid-column:2;grid-row:2;justify-self:start;margin-top:.25rem}
+.label.summary #bag-lines .line .qty button,.label.summary #bag-lines .line .qty input{min-height:28px}
+.label.summary #bag-lines .line .qty button{min-width:28px;width:28px;font-size:.9rem}
+.label.summary #bag-lines .line .qty input{width:1.9rem;font-size:.82rem}
+.label.summary #bag-lines .line .sum{grid-column:3;grid-row:1;font-size:.9rem;min-width:0;text-align:right}
+@media (pointer:coarse){.label.summary #bag-lines .line .qty button{min-width:36px;width:36px}}
+@media (max-width:640px){
+  .line{grid-template-columns:56px minmax(0,1fr) auto;gap:.3rem .75rem;padding:.6rem .25rem}
+  .line img{width:56px;height:56px}
+}
+@media (max-width:640px){.line .sum{min-width:0}}
+@media (max-width:340px){.line .qty{grid-column:2 / -1}.line .sum{grid-column:2 / -1;grid-row:auto;text-align:left}}
+
+/* ================================================================ 15 phone/tablet fixes (owner, 15 Dec) */
+/* 51-products banner: shadow was clipped into a dark box by the fan's overflow; let it breathe, soften it */
+@media (max-width:1100px){
+  .ball-fan{overflow:visible!important}
+  .ball-fan img{filter:drop-shadow(0 8px 8px rgba(40,0,14,.28))!important}
+}
+/* Rheuma-Salve panel on phones and tablets: no dead gap above the packs, shorter stage */
+@media (max-width:900px){
+  .bp-rs{grid-template-rows:auto auto!important}
+  .bp-rs .bp-fan{margin-top:.25rem;height:clamp(150px,38vw,190px)}
+  .bp-rs .bp-fan img{height:96%;bottom:0}
+}
+/* phone footer: one 3-column grid for links AND contacts so everything lines up; lighter, smaller type; legal in 2 short rows */
+@media (max-width:760px){
+  .site-footer{padding-top:.75rem!important}
+  .ft-top-row{gap:.5rem!important}
+  .ft-nav ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0 .75rem!important}
+  .ft-nav a{min-height:32px!important;font-size:.8rem!important;font-weight:500!important;color:var(--ink-2)!important}
+  .ft-contact{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0 .75rem!important;margin-top:.35rem!important;padding-top:.3rem!important}
+  .ft-contact li{min-width:0}
+  .ft-contact a{justify-content:flex-start!important;min-height:32px!important;font-size:.8rem!important;font-weight:500!important}
+  .ft-contact .ic{width:15px;height:15px}
+  .ft-legal{grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:"id priv" "note top"!important;column-gap:.75rem!important;align-items:center;margin-top:.3rem!important;padding-top:.35rem!important;border-top:1px solid var(--ft-line);font-size:.68rem!important}
+  .ft-priv,.ft-top{min-height:26px!important;font-size:.72rem!important}
+  .ft-priv{justify-self:end!important}
+  .ft-legal .ft-note{margin:0}
+}
+@media (max-width:340px){
+  .ft-nav ul,.ft-contact{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .ft-legal{grid-template-areas:"id id" "note note" "priv top"!important}
+  .ft-priv{justify-self:start!important}
+}
+@media (max-width:340px){.site-footer .ft-blurb{-webkit-line-clamp:unset!important;display:block!important}}
+/* audit 16 Dec: phone/tablet leftovers */
+@media (max-width:760px){.ft-legal{font-size:.72rem!important}}                      /* legal lines were 10.9px */
+.rg-name{-webkit-line-clamp:3;line-clamp:3}                                           /* short names like "Super Panda Immune Jelly" were cut at 2 lines */
+@media (max-width:760px){.plabel h3{-webkit-line-clamp:3!important;line-clamp:3}}     /* Zoo-Vite names were cut at 344px */
+.line .name{padding-block:.75rem;margin-block:-.75rem}                                 /* 44px tap box on bag/checkout names, same look */
+.label.summary #bag-lines .line .name{padding-block:.6rem;margin-block:-.6rem}
+.rs-form .check input{width:22px;height:22px}                                          /* trade form tick boxes were 18px */
+
+/* ================================================================ 16 WordPress core classes (Classic Editor content, nav, admin bar) */
+.screen-reader-text{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.screen-reader-text:focus{position:fixed!important;top:8px;left:8px;width:auto;height:auto;clip:auto;padding:.6rem 1rem;z-index:100000;background:#fff;color:var(--ink);border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+.alignleft{float:left;margin:.3rem 1.25rem 1rem 0}
+.alignright{float:right;margin:.3rem 0 1rem 1.25rem}
+.aligncenter{display:block;margin-inline:auto}
+.alignnone{margin-block:1rem}
+.wp-caption{max-width:100%}
+.wp-caption img{display:block;max-width:100%;height:auto}
+.wp-caption-text,.gallery-caption{margin-top:.4rem;font-size:.85rem;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.75rem;margin-block:1rem}
+.gallery img{width:100%;height:auto;border-radius:var(--r-s)}
+@media (max-width:640px){.alignleft,.alignright{float:none;margin:1rem auto}}
+/* logged-in editors: keep the sticky header below the WordPress admin bar */
+.admin-bar .site-header{top:32px}
+@media (max-width:782px){.admin-bar .site-header{top:46px}}
+@media (max-width:600px){.admin-bar .site-header{top:0}}   /* WP's bar scrolls away under 600px */

@@ -1,0 +1,31 @@
+/* HST Medical theme: WP EasyCart pages (cart, checkout, account) in the site's look.
+   Loaded after EasyCart's own CSS. Selectors are EasyCart 6.0.x. */
+.wp-main .ec_cart_breadcrumbs_cart,.wp-main .ec_cart_breadcrumbs_cart+*:empty{display:none}
+.wp-main [class^="ec_"],.wp-main [class*=" ec_"]{font-family:var(--font)}
+.wp-main .ec_cartitem_title{color:var(--ink);font-weight:600;text-decoration:none}
+.wp-main .ec_cartitem_title:hover{color:var(--brand-ink)}
+/* main actions: brand pink, as the site's primary buttons */
+.wp-main .ec_cart_button_checkout,.wp-main .ec_cart_modern_bar_button,.wp-main .ec_cart_button,.wp-main input[type=submit].ec_cart_button,
+.wp-main .ec_cart_bottom_nav_right .ec_cart_button,.wp-main .ec_account_button,.wp-main .ec_account_login_button{
+  background:var(--brand)!important;border:1.5px solid var(--brand)!important;color:#fff!important;border-radius:10px!important;
+  font:600 .95rem/1.1 var(--font)!important;letter-spacing:-.005em!important;text-transform:none!important;box-shadow:none!important}
+.wp-main .ec_cart_button_checkout:hover,.wp-main .ec_cart_modern_bar_button:hover,.wp-main .ec_cart_button:hover,.wp-main .ec_account_button:hover{
+  background:var(--brand-deep)!important;border-color:var(--brand-deep)!important}
+/* small actions (Apply): quiet outline */
+.wp-main .ec_cart_modern_tool button,.wp-main .ec_cart_modern_tool input[type=submit],.wp-main [class*="_apply"] button,.wp-main button[class*="apply"]{
+  background:#fff!important;color:var(--ink)!important;border:1.5px solid var(--line-2)!important;border-radius:10px!important;text-transform:none!important;font-weight:600!important}
+/* fields */
+.wp-main input[type=text],.wp-main input[type=email],.wp-main input[type=tel],.wp-main input[type=password],.wp-main select,.wp-main textarea{
+  border:1.5px solid var(--line-2);border-radius:10px;font:400 .95rem/1.3 var(--font);color:var(--ink)}
+.wp-main input:focus,.wp-main select:focus,.wp-main textarea:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+/* panels: hairlines, no heavy boxes */
+.wp-main .ec_cart_modern_summary,.wp-main [class*="ec_cart_modern_table"]{border-color:var(--line)!important;border-radius:14px}
+.wp-main .ec_cart_table_qty_step{color:var(--ink)}
+.wp-main .ec_cart_price_row_total,.wp-main .ec_cart_price_row_total *{color:var(--ink)}
+/* Apply (coupon): quiet outline; EasyCart's own rule is .ec_cart_button_column > .ec_cart_button, so outrank it */
+body .wp-main .ec_cart_button_column > .ec_cart_button{background:#fff!important;color:var(--ink)!important;border:1.5px solid var(--line-2)!important;border-radius:10px!important;text-transform:none!important;font:600 .9rem/1 var(--font)!important}
+body .wp-main .ec_cart_button_column > .ec_cart_button:hover{border-color:var(--brand)!important;color:var(--brand-ink)!important;background:#fff!important}
+/* one flat Singapore delivery rate and no gift cards: hide those two tools */
+.wp-main .ec_cart_modern_tool_giftcard,.wp-main .ec_cart_modern_tool_estimate{display:none!important}
+/* receipt page buttons */
+body .wp-main .ec_cart_success_continue_shopping_button_v2 > a:first-child{background:var(--brand)!important;border-color:var(--brand)!important;color:#fff!important;border-radius:10px!important}

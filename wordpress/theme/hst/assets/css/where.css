@@ -1,0 +1,384 @@
+/* HST Medical: Where to buy (owned separately; linked only on this page, after style.css, header.css, footer.css and
+   sections.css). Prefix wtb-. Rules: light tints only, no line boxes, no tiles behind icons (plain magenta strokes),
+   no eyebrow labels, every CTA highlighted, every motion has a reduced-motion fallback.
+   Rhythm: sections --wtb-sec apart (about 92px at desktop), 24px gutters, everything on the 1240px .counter. */
+
+.wtb{--wtb-top:85px;--wtb-sec:clamp(1.75rem,3.2vw,3rem);--wtb-gap:16px;
+  --wtb-sh:0 1px 2px rgba(31,41,51,.04),0 8px 22px -12px rgba(31,41,51,.14),0 22px 40px -30px rgba(31,41,51,.22);
+  --wtb-sh-hi:0 2px 4px rgba(31,41,51,.04),0 18px 34px -18px rgba(179,18,76,.3),0 32px 52px -38px rgba(31,41,51,.32);
+  overflow-x:clip;font-variant-numeric:normal}  /* body's tabular-nums widens Inter's hyphens ("B1 - 291") */
+@media (max-width:960px){.wtb{--wtb-top:73px}}
+@media (max-width:640px){.wtb{--wtb-top:65px;--wtb-gap:12px;--wtb-sec:1.75rem}}
+.wtb [hidden]{display:none!important}
+.wtb .ic{flex:none}
+.wtb li{max-width:none}
+:where(.wtb) ul{list-style:none;margin:0;padding:0}
+.wtb-word{font:800 1.4rem/1 var(--font-display);letter-spacing:-.02em;color:var(--ink)}
+
+/* ================================================================ hero + partner logo tiles */
+.wtb-hero{position:relative;isolation:isolate;overflow:clip;padding-bottom:var(--wtb-sec)}
+.wtb-hero::before{content:"";position:absolute;z-index:-1;top:-34%;right:-14%;width:min(900px,96vw);aspect-ratio:1;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(251,220,230,.92) 0%,rgba(253,238,243,.6) 36%,rgba(253,238,243,0) 70%)}
+.wtb-hero .crumbs a{display:inline-block;padding-block:12px;margin-block:-12px}  /* 44px tap area */
+.wtb-hero-copy{max-width:760px;padding-top:clamp(.75rem,2vw,1.5rem);animation:wtb-up .8s var(--ease-out) backwards}
+.wtb-hero h1{margin:0 0 .6rem;font-size:clamp(1.85rem,1.2rem + 2vw,2.9rem);letter-spacing:-.035em}
+.wtb-hero .lead{max-width:50ch;font-size:clamp(1rem,.96rem + .2vw,1.1rem);line-height:1.5}
+.wtb-hero-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.2rem}
+.wtb-hero-acts .btn-stamp:hover .ic{transform:translateY(3px)}
+
+.wtb-logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--wtb-gap);margin-top:clamp(1.5rem,2.8vw,2rem)}
+.wtb-logos>li{animation:wtb-rise .9s var(--ease-out) backwards;animation-delay:calc(var(--i,0) * 70ms + 180ms)}
+.wtb-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;height:100%;min-height:104px;padding:16px 14px 14px;border-radius:16px;
+  background:#fff;color:var(--muted);font-size:.8125rem;text-decoration:none;box-shadow:var(--wtb-sh);transition:transform .5s var(--ease-out),box-shadow .5s var(--ease-out),color .3s}
+.wtb-tile-logo{display:grid;place-items:center;width:100%;height:42px}
+.wtb-tile-logo img,.wtb-tab-logo img{width:auto;height:auto;max-width:min(130px,100%);max-height:36px;transition:transform .6s var(--ease-out),opacity .3s,filter .3s}
+.wtb-l-nhgp img{max-width:min(140px,100%);max-height:40px}
+.wtb-tile-n b{margin-right:.15rem;font:700 1rem/1 var(--font-display);color:var(--ink);transition:color .3s}
+.wtb-tile:hover{transform:translateY(-1px);box-shadow:var(--wtb-sh-hi);color:var(--brand-ink)}
+.wtb-tile:hover b{color:var(--brand-ink)}
+.wtb-tile:hover .wtb-tile-logo img{transform:scale(1.05)}
+.wtb-tile:focus-visible,.wtb-tab:focus-visible,.wtb-dir:focus-visible,.wtb-mini:focus-visible,.wtb-clear:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+
+/* ================================================================ store finder (light tint band) */
+.wtb-finder{padding:var(--wtb-sec) 0;background:linear-gradient(180deg,#fff5f8 0%,#fdf0f5 100%);scroll-margin-top:calc(var(--wtb-top) - 2.5rem)}
+.wtb-finder-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 32px}
+.wtb-finder-copy{max-width:640px}
+.wtb-finder h2,.wtb-online h2{font-size:clamp(1.35rem,1.1rem + .8vw,1.75rem);letter-spacing:-.03em}
+.wtb-finder-copy p{margin-top:.5rem;color:var(--ink-2);font-size:1.02rem;line-height:1.55}
+
+.wtb-search{position:relative;flex:0 1 420px;min-width:min(100%,300px)}
+.wtb-search>.ic{position:absolute;left:16px;top:50%;width:18px;height:18px;translate:0 -50%;color:var(--brand);pointer-events:none}
+.wtb-search input{width:100%;min-height:46px;padding:.55rem 52px .55rem 46px;border:0;border-radius:var(--r-pill);background:#fff;color:var(--ink);font:500 1rem/1.2 var(--font);
+  box-shadow:var(--wtb-sh);transition:box-shadow .3s var(--ease-out);-webkit-appearance:none;appearance:none}
+.wtb-search input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.wtb-search input::placeholder{color:var(--muted)}
+.wtb-search input:hover{box-shadow:var(--wtb-sh-hi)}
+.wtb-search input:focus{outline:none;box-shadow:inset 0 0 0 2px var(--brand),var(--wtb-sh-hi)}
+.wtb-clear{position:absolute;right:7px;top:50%;translate:0 -50%;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--ink-2);cursor:pointer;transition:background .25s,color .25s}
+.wtb-clear .ic{width:18px;height:18px}
+.wtb-clear:hover{background:var(--brand-tint);color:var(--brand-ink)}
+
+/* retailer tabs */
+.wtb-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--wtb-gap);margin-top:20px}
+.wtb-tab{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px 12px;min-height:64px;padding:10px 18px;border:0;border-radius:16px;
+  background:rgba(255,255,255,.55);color:var(--muted);font:500 .85rem/1.3 var(--font);text-align:left;cursor:pointer;
+  transition:background .3s,color .3s,box-shadow .45s var(--ease-out),transform .45s var(--ease-out),opacity .3s}
+.wtb-tab::after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--brand);transform:scaleX(0);transition:transform .5s var(--ease-out)}
+.wtb-tab-logo{display:grid;place-items:center start;min-width:0;height:38px}
+.wtb-tab-logo img{max-width:min(120px,100%);max-height:30px;opacity:.72;filter:saturate(.55)}
+.wtb-tab .wtb-l-nhgp img{max-width:min(124px,100%);max-height:34px}
+.wtb-tab-n{flex:none;white-space:nowrap}
+.wtb-tab-n b{font:700 1.05rem/1 var(--font-display);color:var(--ink-2);transition:color .3s}
+.wtb-tab:hover{background:#fff;color:var(--ink-2);transform:translateY(-1px)}
+.wtb-tab:hover img{opacity:1;filter:none}
+.wtb-tab[aria-selected="true"]{background:#fff;color:var(--ink-2);box-shadow:var(--wtb-sh-hi)}
+.wtb-tab[aria-selected="true"]::after{transform:scaleX(1)}
+.wtb-tab[aria-selected="true"] img{opacity:1;filter:none}
+.wtb-tab[aria-selected="true"] b{color:var(--brand-ink)}
+.is-search .wtb-tab{background:rgba(255,255,255,.75);box-shadow:none}
+.is-search .wtb-tab::after{transform:scaleX(0)}
+.is-search .wtb-tab img{opacity:1;filter:none}
+.is-search .wtb-tab b{color:var(--brand-ink)}
+.wtb-tab.is-zero{opacity:.5}
+.wtb-tab.is-zero b{color:var(--muted)}
+
+/* one retailer's stores */
+.wtb-panels{margin-top:24px}
+.wtb-off{display:none}
+html:not(.js) .wtb-off{display:block}           /* no JS: every retailer listed in turn */
+html:not(.js) .wtb-tabs{display:none}
+html:not(.js) .wtb-panel+.wtb-panel{margin-top:32px}
+.wtb-panel-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 28px;margin-bottom:16px}
+.wtb-panel-copy{max-width:720px}
+.wtb-panel h3,.wtb-group-head h3{font-size:clamp(1.2rem,1.05rem + .4vw,1.4rem);letter-spacing:-.02em}
+.wtb-h-n{margin-left:.4rem;font:500 .9rem/1 var(--font);letter-spacing:0;color:var(--muted);white-space:nowrap}
+.wtb-zh{font:500 1rem/1 var(--font);letter-spacing:0;color:var(--muted)}
+.wtb-stocked{margin-top:.4rem;color:var(--ink-2);font-size:1rem;line-height:1.55;max-width:62ch}
+.wtb-facts-row{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:.6rem}
+.wtb-fact{display:flex;align-items:center;gap:10px;color:var(--ink-2);font-size:.9rem;line-height:1.5;max-width:none}
+.wtb-fact .ic{width:20px;height:20px;color:var(--brand)}
+.wtb-fact a{display:inline-block;padding-block:12px;margin-block:-12px;font-weight:600;white-space:nowrap}  /* 44px tap area, same line box */
+.wtb-award img{flex:none;width:44px;height:44px;border-radius:12px;object-fit:cover}
+.wtb-shop{flex:none}
+.wtb-shop .ic{width:16px;height:16px;transition:transform .4s var(--ease-out)}
+.wtb-shop:hover .ic{transform:translate(2px,-2px)}
+
+.wtb-stores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--wtb-gap)}
+.wtb-store{display:flex;flex-direction:column;padding:14px 16px;border-radius:16px;background:#fff;box-shadow:var(--wtb-sh);transition:transform .3s var(--ease-out),box-shadow .3s var(--ease-out)}
+.wtb-store h4{font:700 1.05rem/1.3 var(--font-display);letter-spacing:-.01em;color:var(--ink)}
+.wtb-addr{margin-top:.3rem;color:var(--muted);font:400 .8125rem/1.45 var(--font)}
+.wtb-acts{display:flex;align-items:flex-end;justify-content:space-between;gap:6px 10px;margin-top:auto;padding-top:10px}
+.wtb-tels{display:flex;flex-direction:column;min-width:0}
+.wtb-tel{display:inline-flex;align-items:center;gap:8px;min-height:36px;color:var(--ink-2);font-size:.8125rem;font-weight:500;text-decoration:none;white-space:nowrap;transition:color .25s}
+.wtb-tel .ic{width:16px;height:16px;color:var(--brand)}
+.wtb-tel:hover{color:var(--brand-ink);text-decoration:underline}
+.wtb-dir{flex:none;display:inline-flex;align-items:center;gap:6px;position:relative;min-height:36px;margin-left:auto;padding:0 14px;border-radius:10px;background:var(--brand-tint);color:var(--brand-ink);
+  font-size:.82rem;font-weight:600;text-decoration:none;transition:background .25s,color .25s,box-shadow .3s var(--ease-out)}
+.wtb-dir .ic{width:15px;height:15px;transition:transform .4s var(--ease-out)}
+.wtb-store:hover{transform:translateY(-1px);box-shadow:var(--wtb-sh-hi)}
+.wtb-store:hover .wtb-dir{background:var(--brand-tint-2)}
+.wtb-dir:hover,.wtb-store:hover .wtb-dir:hover{background:var(--brand);color:#fff;box-shadow:0 12px 22px -14px rgba(221,24,96,.9)}
+.wtb-dir:hover .ic{transform:translate(2px,-2px)}
+
+/* search results, grouped by retailer */
+.wtb-status{margin-bottom:16px;color:var(--ink-2);font-size:1rem;font-weight:500}
+.wtb-status:empty{display:none}
+.wtb-group+.wtb-group{margin-top:28px}
+.wtb-group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:12px}
+.wtb-group-head span{color:var(--muted);font-size:.95rem}
+.wtb-empty{display:flex;align-items:flex-start;gap:20px;padding:20px;border-radius:16px;background:#fff;box-shadow:var(--wtb-sh)}
+.wtb-empty>.ic{width:32px;height:32px;margin-top:2px;color:var(--brand);stroke-width:1.5}
+.wtb-empty h3{font-size:1.2rem}
+.wtb-empty p{margin-top:.5rem;color:var(--ink-2);line-height:1.6}
+.wtb-empty-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.25rem}
+
+/* ================================================================ buy online + beware of fakes */
+.wtb-online-sec{padding-top:var(--wtb-sec);scroll-margin-top:calc(var(--wtb-top) - 2.5rem)}
+.wtb-online{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center;
+  padding:clamp(1.25rem,3vw,2rem);border-radius:22px;background:linear-gradient(135deg,#fdeef3 0%,#fff6f9 55%,#fde9f0 100%)}
+.wtb-online::before{content:"";position:absolute;z-index:-1;right:-8%;top:-28%;width:58%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 66%);transition:transform 1s var(--ease-out)}
+.wtb-online:hover::before{transform:translate(-5%,6%) scale(1.08)}
+.wtb-online-lead{margin-top:.5rem;max-width:46ch;color:var(--ink-2);font-size:1.02rem;line-height:1.55}
+.wtb-perks{display:grid;gap:12px;margin-top:1.1rem}
+.wtb-perks li{display:flex;align-items:flex-start;gap:12px}
+.wtb-perks .ic{width:24px;height:24px;margin-top:1px;color:var(--brand);stroke-width:1.5}
+.wtb-perks span{display:grid;gap:2px;color:var(--ink-2);font-size:.8125rem;line-height:1.45}
+.wtb-perks b{font:700 1.05rem/1.3 var(--font-display);color:var(--ink)}
+.wtb-online-cta{margin-top:1.25rem}
+.wtb-packs{position:relative;align-self:stretch;min-height:230px}
+.wtb-packs::after{content:"";position:absolute;left:14%;right:14%;bottom:5%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(31,41,51,.2),rgba(31,41,51,0));z-index:-1;transition:transform .7s var(--ease-out)}
+.wtb-pack{position:absolute;left:50%;bottom:7%;width:min(48%,240px);height:auto;transform-origin:50% 92%;filter:drop-shadow(0 16px 16px rgba(31,41,51,.16));
+  transition:translate .8s var(--ease-out),rotate .8s var(--ease-out),scale .8s var(--ease-out)}
+.wtb-pack.k0{z-index:1;translate:-112% 0;rotate:-10deg;scale:.84}
+.wtb-pack.k1{z-index:2;translate:-50% -5%}
+.wtb-pack.k2{z-index:1;translate:12% 0;rotate:10deg;scale:.84}
+.wtb-online:hover .wtb-pack.k0{translate:-128% -3%;rotate:-15deg;scale:.88}
+.wtb-online:hover .wtb-pack.k1{translate:-50% -11%;scale:1.05}
+.wtb-online:hover .wtb-pack.k2{translate:28% -3%;rotate:15deg;scale:.88}
+.wtb-online:hover .wtb-packs::after{transform:scaleX(1.2)}
+
+.wtb-elsewhere{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:20px}
+.wtb-elsewhere>p{color:var(--muted);font-size:.85rem;font-weight:500}
+.wtb-elsewhere ul{display:flex;flex-wrap:wrap;gap:10px}
+.wtb-mini{display:grid;place-items:center;min-width:112px;min-height:46px;padding:8px 16px;border-radius:12px;background:#fff;box-shadow:var(--wtb-sh);transition:transform .45s var(--ease-out),box-shadow .45s var(--ease-out)}
+.wtb-mini img{width:auto;height:auto;max-width:100px;max-height:24px;transition:transform .5s var(--ease-out)}
+.wtb-mini:hover{transform:translateY(-1px);box-shadow:var(--wtb-sh-hi)}
+.wtb-mini:hover img{transform:scale(1.05)}
+
+.wtb-fakes{display:flex;align-items:flex-start;gap:14px;margin-top:24px;padding:16px 20px;border-radius:16px;background:linear-gradient(100deg,#fff5ea 0%,#fff9f2 60%,#fffcf8 100%)}
+.wtb-fakes>.ic{width:26px;height:26px;margin-top:2px;color:var(--brand);stroke-width:1.5}
+.wtb-fakes h2{font-size:1.15rem;letter-spacing:-.015em}
+.wtb-fakes p{margin-top:.25rem;color:var(--ink-2);font-size:.9375rem;line-height:1.5;max-width:90ch}
+
+/* ================================================================ visit HST Medical | stock HST Medical */
+.wtb-more{padding:var(--wtb-sec) 0 var(--wtb-sec)}
+.wtb-more-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--wtb-gap);align-items:stretch}
+.wtb-visit,.wtb-trade{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(1.1rem,2.2vw,1.6rem);border-radius:20px}
+.wtb-visit{background:#fff;box-shadow:var(--wtb-sh)}
+.wtb-trade{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(150deg,#fbdce6 0%,#fdeef3 50%,#fff7fa 100%)}
+.wtb-trade::after{content:"";position:absolute;z-index:-1;right:-20%;bottom:-30%;width:72%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.9) 0%,rgba(255,255,255,0) 66%);transition:transform .9s var(--ease-out)}
+.wtb-trade:hover::after{transform:translate(-8%,-8%) scale(1.1)}
+.wtb-visit>.ic,.wtb-trade>.ic{width:28px;height:28px;margin-bottom:10px;color:var(--brand);stroke-width:1.4;transition:transform .6s var(--ease-out)}
+.wtb-trade:hover>.ic{transform:rotate(-4deg)}
+.wtb-visit h2,.wtb-trade h2{font-size:clamp(1.3rem,1.1rem + .6vw,1.6rem);letter-spacing:-.025em}
+.wtb-visit address{display:grid;gap:2px;margin-top:.5rem;font-style:normal;color:var(--ink-2);line-height:1.5}
+.wtb-visit address b{font-weight:600;color:var(--ink)}
+.wtb-hq-tel{margin-top:.35rem;font-size:1rem}
+.wtb-ext-n{color:var(--muted);font-weight:400}
+.wtb-visit .map{align-self:stretch;flex:1;min-height:220px;margin-top:14px;border:0;border-radius:14px;box-shadow:none}
+.wtb-visit .map figcaption a{min-height:44px}
+.wtb-trade>p{margin:.5rem 0 1.1rem;color:var(--ink-2);font-size:1.02rem;line-height:1.55}
+.wtb-tbc{align-self:stretch;margin-top:auto;padding-top:20px}
+.wtb-tbc h3{font-size:1.05rem;letter-spacing:-.01em;color:var(--ink-2)}
+.wtb-tbc p{margin-top:.2rem;color:var(--muted);font-size:.8125rem}
+.wtb-tbc ul{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.wtb-tbc li{padding:6px 12px;border-radius:var(--r-pill);background:rgba(255,255,255,.8);color:var(--ink-2);font-size:.82rem;font-weight:500;line-height:1.3}
+
+/* ================================================================ motion */
+@keyframes wtb-up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes wtb-rise{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes wtb-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.wtb-rv.wtb-pre{opacity:0}
+.wtb-rv.wtb-go{animation:wtb-up .85s var(--ease-out) backwards}
+/* retailer swap and search results: quick fade and rise, staggered; "backwards" so hover lifts still work afterwards */
+.wtb-enter .wtb-panel-head,.wtb-enter .wtb-status,.wtb-enter .wtb-group-head,.wtb-enter .wtb-empty{animation:wtb-in .38s var(--ease-out) backwards}
+.wtb-enter .wtb-store{animation:wtb-in .48s var(--ease-out) backwards;animation-delay:calc(var(--i,0) * 32ms + 50ms)}
+
+/* ================================================================ responsive */
+@media (max-width:1100px){
+  .wtb-tab{flex-direction:column;justify-content:center;gap:8px;min-height:112px;padding:18px 16px;text-align:center}
+  .wtb-tab-logo{place-items:center;width:100%}
+  .wtb-tab::after{left:20%;right:20%}
+}
+@media (max-width:1024px){
+  .wtb-stores{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wtb-online{grid-template-columns:1fr;gap:16px}
+  .wtb-packs{order:-1;min-height:230px;margin:-.5rem 0 -.25rem}
+  .wtb-pack{width:min(32%,200px)}
+}
+@media (max-width:900px){
+  .wtb-logos{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .wtb-logos>li{grid-column:span 2}
+  .wtb-logos>li:nth-child(n+4){grid-column:span 3}
+  .wtb-more-grid{grid-template-columns:1fr}
+  .wtb-visit .map{flex:none;min-height:320px}
+}
+@media (max-width:760px){
+  .wtb-search{flex:1 1 100%}
+  .wtb-tabs{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:32px}
+  .wtb-panels{margin-top:36px}
+  .wtb-panel-head{margin-bottom:22px}
+  .wtb-fakes{padding:24px;gap:16px}
+}
+@media (max-width:640px){
+  /* phones: intros are sub-text (--sub / --meta come from style.css), sections and cards are compact */
+  .wtb-hero-copy{padding-top:1.1rem}
+  .wtb-hero h1{margin-bottom:.5rem;font-size:clamp(1.9rem,1.3rem + 2.6vw,2.2rem)}
+  .wtb-hero .lead{font-size:var(--sub,.875rem);line-height:var(--sub-lh,1.45)}
+  .wtb-hero-acts{gap:8px;margin-top:1.1rem}
+  .wtb-logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:1.6rem}
+  .wtb-logos>li,.wtb-logos>li:nth-child(n+4){grid-column:auto}
+  .wtb-logos>li:last-child:nth-child(odd){grid-column:1 / -1}
+  .wtb-tile{min-height:84px;padding:10px 8px 8px;gap:4px;border-radius:14px;font-size:.8125rem}
+  .wtb-tile-logo{height:38px}
+  .wtb-tile-logo img{max-width:min(112px,100%);max-height:32px}
+  .wtb-tile .wtb-l-nhgp img{max-width:min(122px,100%);max-height:38px}
+  .wtb-tile-n b{font-size:1rem}
+  .wtb-finder h2,.wtb-online h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,1.6rem)}
+  .wtb-finder-head{gap:14px 24px}
+  .wtb-finder-copy p{margin-top:.4rem;font-size:var(--sub,.875rem);line-height:var(--sub-lh,1.45)}
+  .wtb-search input{min-height:52px}
+  .wtb-tabs{gap:10px;margin-top:20px}
+  .wtb-tab{min-height:80px;padding:12px 10px;gap:4px;border-radius:16px}
+  .wtb-tab-logo{height:36px}
+  .wtb-tab-logo img{max-height:30px}
+  .wtb-tab .wtb-l-nhgp img{max-height:34px}
+  .wtb-tab-n b{font-size:.95rem}
+  .wtb-panels{margin-top:24px}
+  .wtb-panel-head{gap:12px;margin-bottom:14px}
+  .wtb-panel h3,.wtb-group-head h3{font-size:1.2rem}
+  .wtb-stocked{margin-top:.35rem;font-size:var(--sub,.875rem);line-height:var(--sub-lh,1.45)}
+  .wtb-facts-row{gap:4px 20px;margin-top:.5rem}
+  .wtb-fact{font-size:var(--sub,.875rem);line-height:1.4}
+  .wtb-stores{grid-template-columns:1fr;gap:10px}
+  .wtb-store{padding:12px 14px 6px;border-radius:14px}
+  .wtb-store h4{font-size:1.02rem}
+  .wtb-addr{margin-top:.25rem;font-size:var(--sub,.875rem);line-height:1.45}
+  .wtb-acts{padding-top:6px}
+  .wtb-shop{width:100%}
+  .wtb-online{padding:1.4rem 1.2rem;border-radius:22px}
+  .wtb-online-lead{margin-top:.5rem;font-size:var(--sub,.875rem);line-height:var(--sub-lh,1.45)}
+  .wtb-perks{gap:14px;margin-top:1.1rem}
+  .wtb-perks .ic{width:24px;height:24px}
+  .wtb-perks b{font-size:.98rem}
+  .wtb-perks span{font-size:var(--sub,.875rem);line-height:1.4}
+  .wtb-online-cta{margin-top:1.25rem}
+  .wtb-packs{min-height:150px;margin:-1rem 0 0}
+  .wtb-pack{width:36%}
+  .wtb-elsewhere{gap:10px 16px;margin-top:20px}
+  .wtb-elsewhere li{flex:1 1 40%}
+  .wtb-mini{min-width:0;width:100%;min-height:52px;padding:8px 14px;border-radius:14px}
+  .wtb-elsewhere ul{width:100%;gap:10px}
+  .wtb-fakes{margin-top:28px;padding:16px 18px;gap:12px;border-radius:16px}
+  .wtb-fakes>.ic{width:26px;height:26px}
+  .wtb-fakes h2{font-size:1.05rem}
+  .wtb-fakes p{margin-top:.25rem;font-size:var(--sub,.875rem);line-height:1.45}
+  .wtb-visit,.wtb-trade{padding:1.25rem;border-radius:20px}
+  .wtb-visit>.ic,.wtb-trade>.ic{width:30px;height:30px;margin-bottom:10px}
+  .wtb-visit h2,.wtb-trade h2{font-size:1.3rem}
+  .wtb-visit address{font-size:var(--sub,.875rem);line-height:1.5}
+  .wtb-trade>p{margin:.5rem 0 1.1rem;font-size:var(--sub,.875rem);line-height:var(--sub-lh,1.45)}
+  .wtb-tbc{padding-top:22px}
+  .wtb-tbc p{font-size:var(--meta,.8125rem)}
+  .wtb-tbc li{padding:6px 12px;font-size:.84rem}
+  .wtb-visit .map{min-height:220px;margin-top:14px}
+  .wtb-empty{flex-direction:column;padding:20px}
+  .wtb-empty h3{font-size:1.1rem}
+  .wtb-empty p{font-size:var(--sub,.875rem)}
+}
+@media (max-width:420px){
+  .wtb-hero-acts .btn{flex:1 1 auto}
+  .wtb-online-cta,.wtb-trade .btn{width:100%}
+  .wtb-store{padding:14px 16px 8px}
+  .wtb-dir{padding:0 14px}
+}
+
+/* landscape phones (844x390): the hero heading and intros stop filling the screen */
+@media (orientation:landscape) and (max-height:520px) and (min-width:761px) and (max-width:1100px){
+  .wtb{--wtb-sec:2.5rem}
+  .wtb-hero-copy{padding-top:1.25rem}
+  .wtb-hero h1{margin-bottom:.5rem;font-size:clamp(2rem,1.2rem + 2vw,2.6rem)}
+  .wtb-hero .lead,.wtb-finder-copy p,.wtb-online-lead{font-size:var(--sub,.875rem);line-height:var(--sub-lh,1.45)}
+  .wtb-hero-acts{margin-top:1.1rem}
+  .wtb-logos{margin-top:1.75rem}
+  .wtb-finder h2,.wtb-online h2{font-size:clamp(1.5rem,1.2rem + 1vw,1.8rem)}
+}
+
+@media (pointer:coarse){.wtb-dir::after,.wtb-tel::after{content:"";position:absolute;inset:-4px 0}.wtb-tel{position:relative}}
+
+/* ================================================================ reduced motion */
+@media (prefers-reduced-motion:reduce){
+  .wtb *,.wtb *::before,.wtb *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .wtb .wtb-pre{opacity:1!important}
+  .wtb-tile:hover,.wtb-tab:hover,.wtb-store:hover,.wtb-mini:hover,.wtb-tile:hover .wtb-tile-logo img,.wtb-mini:hover img,.wtb-trade:hover>.ic{transform:none}
+  .wtb-online:hover::before,.wtb-trade:hover::after{transform:none}
+  .wtb-online:hover .wtb-pack.k0{translate:-112% 0;rotate:-10deg;scale:.84}
+  .wtb-online:hover .wtb-pack.k1{translate:-50% -5%;scale:1}
+  .wtb-online:hover .wtb-pack.k2{translate:12% 0;rotate:10deg;scale:.84}
+}
+
+/* ================================================================ flat pass (owner, 15 Dec): no card chrome
+   Partner logos sit straight on the page (no white tiles); the store list is a flat directory with hairline
+   rows instead of chunky cards. Appended last so it wins over the earlier and the breakpoint rules. */
+.wtb-tile,.wtb-tile:hover,.wtb-mini,.wtb-mini:hover{background:transparent;box-shadow:none;border-radius:10px}
+.wtb-tile{min-height:0;padding:6px 4px}
+.wtb-mini{min-width:0;min-height:40px;padding:4px 6px}
+.wtb-tab,.wtb-tab:hover,.wtb-tab[aria-selected="true"],.is-search .wtb-tab{background:transparent;box-shadow:none;border-radius:0}
+.wtb-tab{min-height:56px;padding:8px 4px 10px;border-bottom:1px solid var(--line)}
+.wtb-tab::after{left:0;right:0;height:2px;border-radius:2px}
+.wtb-tab-logo img{opacity:.8;filter:none}
+.wtb-tabs{gap:0 clamp(12px,2vw,28px)}
+
+.wtb-stores{gap:0 clamp(16px,2.5vw,32px)}
+.wtb-store,.wtb-store:hover{padding:12px 0 10px;border-radius:0;background:transparent;box-shadow:none;transform:none;border-top:1px solid var(--line)}
+.wtb-store h4{font-size:.98rem;line-height:1.3}
+.wtb-acts{padding-top:6px}
+.wtb-dir,.wtb-store:hover .wtb-dir{min-height:30px;padding:0 4px;margin-right:-4px;background:transparent;font-size:.8rem}
+.wtb-dir:hover,.wtb-store:hover .wtb-dir:hover{background:transparent;color:var(--brand);box-shadow:none;text-decoration:underline;text-underline-offset:.2em}
+.wtb-tel{min-height:30px}
+@media (max-width:1100px){.wtb-tab{min-height:0;padding:8px 4px 10px}}
+@media (max-width:640px){
+  .wtb-tile{padding:4px 2px}
+  .wtb-tab{min-height:0;padding:6px 2px 8px;border-radius:0}
+  .wtb-stores{gap:0}
+  .wtb-store{padding:10px 0 6px;border-radius:0}
+  .wtb-mini{width:auto;min-height:40px;padding:4px 6px;border-radius:10px}
+}
+@media (pointer:coarse){.wtb-dir{position:relative}.wtb-dir::after{content:"";position:absolute;inset:-7px -4px}}
+
+/* ================================================================ end section, simplified (owner, 15 Dec): flat text + flat map */
+.wtb-end-sec{padding:clamp(1.75rem,3.5vw,2.75rem) 0}
+.wtb-end{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.25rem,3.5vw,3rem);align-items:stretch}
+.wtb-end-info{display:grid;align-content:start;gap:1.25rem}
+.wtb-end-b+.wtb-end-b{padding-top:1.25rem;border-top:1px solid var(--line)}
+.wtb-end-b h2{font-size:1.2rem;letter-spacing:-.015em;margin:0 0 .4rem}
+.wtb-end-b address{display:grid;gap:1px;font-style:normal;font-size:.92rem;line-height:1.5;color:var(--ink-2)}
+.wtb-end-b address b{font-weight:600;color:var(--ink)}
+.wtb-end-b p{margin:0 0 .8rem;font-size:.92rem;line-height:1.5;color:var(--ink-2)}
+.wtb-end-tel{display:inline-flex;align-items:center;min-height:30px;margin-top:.3rem;font-weight:600;font-size:.92rem;color:var(--brand-ink)}
+.wtb-end-tel .wtb-ext-n{font-weight:400;color:var(--muted)}
+.wtb-end-b .wtb-end-note{margin:.8rem 0 0;font-size:.78rem;color:var(--muted)}
+.wtb-end .map{position:relative;margin:0;min-height:280px;border-radius:14px;overflow:hidden;box-shadow:none;border:1px solid var(--line)}
+.wtb-end .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (max-width:900px){.wtb-end{grid-template-columns:1fr}.wtb-end .map{min-height:240px}}
+@media (pointer:coarse){.wtb-end-tel{min-height:44px}}
+.wtb-end-tel .wtb-ext-n{margin-left:.3em}
+
+/* retailer tabs (owner, 15 Dec): logo and count grouped and centred in each tab, not pushed to opposite ends */
+.wtb-tab,.wtb-tab:hover{flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:0;padding:10px 6px 12px;text-align:center;transform:none}
+.wtb-tab-logo{place-items:center;width:100%;height:34px}
+.wtb-tab-logo img{max-height:28px}
+.wtb-tab .wtb-l-nhgp img{max-height:32px}
+.wtb-tab-n{font-size:.8rem;color:var(--muted)}
+.wtb-tab-n b{font-size:.92rem}
+.wtb-tab::after{left:15%;right:15%}

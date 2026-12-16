@@ -1,0 +1,20 @@
+# Track only TechNext's work: theme, core plugin, local mu-plugin, build scripts and deliverables.
+/*
+!/.gitignore
+!/*.py
+!/*.php
+!/*.bat
+!/deliverables/
+!/_import/
+/_import/live/
+!/wordpress/
+/wordpress/*
+!/wordpress/wp-content/
+/wordpress/wp-content/*
+!/wordpress/wp-content/themes/
+/wordpress/wp-content/themes/*
+!/wordpress/wp-content/themes/hst-medical/
+!/wordpress/wp-content/plugins/
+/wordpress/wp-content/plugins/*
+!/wordpress/wp-content/plugins/hst-medical-core/
+!/wordpress/wp-content/mu-plugins/

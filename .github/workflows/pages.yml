@@ -25,6 +25,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # WordPress theme and scripts live in the repo but are not part of the published prototype
+      - run: rm -rf wordpress
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .

@@ -1,0 +1,544 @@
+{
+ "_source": "hstmedical.com, read 3 October 2026. Edit _import/build_site_data.py, not this file.",
+ "delivery": {
+  "free_above": 30.0,
+  "fee": 1.99,
+  "short": "Free Singapore delivery above S$30",
+  "detail": "S$1.99 for orders of S$30 and below",
+  "overseas": "Express shipping to most countries (3 to 7 working days); standard shipping to selected countries including Malaysia, the Philippines and Vietnam (up to 21 working days)."
+ },
+ "gst": "All prices include Singapore GST at 9%.",
+ "order_email": "order@hstmedical.com",
+ "telegram": {
+  "handle": "@hstmedical",
+  "url": "https://t.me/hstmedical",
+  "badge": "follow-telegram.webp"
+ },
+ "rating": {
+  "score": "5.0",
+  "source": "Google",
+  "label": "Top rated provider",
+  "verified_by": "Trustindex",
+  "url": "https://www.trustindex.io/?a=sys&c=wp-top-rated-badge&url=/the-trustindex-verified-badge/"
+ },
+ "promo": {
+  "active": true,
+  "headline": "Instant S$20 off storewide",
+  "detail": "When you spend S$80 and above. Limited time, while stocks last.",
+  "terms": "Terms and conditions apply.",
+  "discount": 20.0,
+  "min_spend": 80.0,
+  "banner": "promo-20-off-storewide.webp",
+  "banner_sm": "promo-20-off-storewide-640.webp"
+ },
+ "tvc": {
+  "youtube": "novxlXblkCk",
+  "title": "Rheuma-Salve® Pain Relief Balm TV commercial (English)",
+  "product": "rheuma-salve-balm"
+ },
+ "authentic": [
+  [
+   "en",
+   "Authentic! Buy direct!"
+  ],
+  [
+   "zh-Hans",
+   "正品！直购！"
+  ],
+  [
+   "fr",
+   "Authentique ! Achetez directement !"
+  ],
+  [
+   "de",
+   "Authentisch! Direkt kaufen!"
+  ],
+  [
+   "id",
+   "Otentik! Beli langsung!"
+  ],
+  [
+   "ja",
+   "本物！直接購入！"
+  ],
+  [
+   "ko",
+   "정품! 직접 구매!"
+  ],
+  [
+   "ru",
+   "Подлинность! Покупайте напрямую!"
+  ],
+  [
+   "th",
+   "ของแท้! ซื้อตรง!"
+  ],
+  [
+   "vi",
+   "Chính hãng! Mua trực tiếp!"
+  ]
+ ],
+ "stockists": [
+  {
+   "chain": "Guardian",
+   "online": "https://www.guardian.com.sg",
+   "stores": [
+    {
+     "name": "Changi Airport T1 (Departure Lounge East)",
+     "address": "80 Airport Boulevard #02-69, Changi Airport Terminal 1, Singapore 819642",
+     "tel": "+65 6449 8049"
+    },
+    {
+     "name": "Changi Airport T2 (Departure Lounge South)",
+     "address": "60 Airport Boulevard #026-115-01, Changi Airport Terminal 2, Singapore 819643",
+     "tel": "+65 6243 1050"
+    },
+    {
+     "name": "Changi Airport T2 (Departure Lounge North)",
+     "address": "60 Airport Boulevard #026-095A, Changi Airport Terminal 2, Singapore 819643",
+     "tel": "+65 6546 1787"
+    },
+    {
+     "name": "Changi Airport T2 (Check-in Hall North)",
+     "address": "60 Airport Boulevard #026-012, Changi Airport Terminal 2, Singapore 819643",
+     "tel": "+65 6214 9231"
+    },
+    {
+     "name": "Jewel Changi Airport",
+     "address": "78 Airport Boulevard #B1-291, Jewel, Singapore 819666",
+     "tel": "+65 6290 6417"
+    },
+    {
+     "name": "Causeway Point",
+     "address": "1 Woodlands Square #B1-28/29/30, Causeway Point, Singapore 738099",
+     "tel": "+65 6894 3014"
+    },
+    {
+     "name": "IMM",
+     "address": "2 Jurong East Street 21 #01-57, IMM Building, Singapore 609601",
+     "tel": "+65 6566 7660"
+    },
+    {
+     "name": "ION Orchard",
+     "address": "2 Orchard Turn #B4-02, ION Orchard, Singapore 238801",
+     "tel": "+65 6884 5956"
+    },
+    {
+     "name": "Jurong Point",
+     "address": "63 Jurong West Central 3 #B1-27/28, Jurong Point Shopping Centre, Singapore 648331",
+     "tel": "+65 6794 0501"
+    },
+    {
+     "name": "Marina Bay Sands",
+     "address": "2 Bayfront Avenue #B2-49, The Shoppes at Marina Bay Sands, Singapore 018972",
+     "tel": "+65 6834 3598"
+    },
+    {
+     "name": "Takashimaya Shopping Centre",
+     "address": "391 Orchard Road #B2-15/23, Takashimaya Shopping Centre, Singapore 238872",
+     "tel": "+65 6836 9382"
+    },
+    {
+     "name": "Northpoint",
+     "address": "930 Yishun Avenue 2 #B1-01/02, Northpoint Shopping Centre, Singapore 769098",
+     "tel": "+65 6754 6574"
+    },
+    {
+     "name": "Paragon",
+     "address": "290 Orchard Road #B1-20/24, Paragon, Singapore 238859",
+     "tel": "+65 6737 6282 / +65 6732 6762"
+    },
+    {
+     "name": "Parkway Parade",
+     "address": "80 Marine Parade Road #B1-147/149, Parkway Parade, Singapore 449269",
+     "tel": "+65 6344 2102"
+    },
+    {
+     "name": "NEX",
+     "address": "23 Serangoon Central #B1-62/63, NEX, Singapore 556083",
+     "tel": "+65 6634 2715"
+    },
+    {
+     "name": "VivoCity",
+     "address": "1 HarbourFront Walk #01-23, VivoCity, Singapore 098585",
+     "tel": "+65 6376 9947"
+    }
+   ]
+  },
+  {
+   "chain": "Watsons",
+   "online": "https://www.watsons.com.sg",
+   "stores": [
+    {
+     "name": "Changi Airport T3 (Departure Lounge North)",
+     "address": "65 Airport Boulevard #02-66, Changi Airport Terminal 3, Singapore 819633",
+     "tel": "+65 6546 5347"
+    },
+    {
+     "name": "Changi Airport T3 (Departure Lounge East)",
+     "address": "65 Airport Boulevard #B2-24, Changi Airport Terminal 3, Singapore 819663",
+     "tel": "+65 6582 1512"
+    },
+    {
+     "name": "Jewel Changi Airport",
+     "address": "78 Airport Boulevard #B1-291, Jewel, Singapore 819666",
+     "tel": "+65 6290 6417"
+    },
+    {
+     "name": "Raffles City",
+     "address": "252 North Bridge Road #B1-42, Singapore 179103",
+     "tel": "+65 6994 2834"
+    },
+    {
+     "name": "Ngee Ann City",
+     "address": "391 Orchard Road #B2-06/09, Ngee Ann City, Singapore 238872",
+     "tel": "+65 6735 4936"
+    },
+    {
+     "name": "VivoCity",
+     "address": "1 HarbourFront Walk #B2-15/16/17, VivoCity, Singapore 098585",
+     "tel": "+65 6994 2834"
+    }
+   ]
+  },
+  {
+   "chain": "NHGP pharmacies",
+   "online": "https://www.pharmacy.nhg.com.sg/",
+   "hotline": "+65 6340 2300",
+   "hotline_hours": "Monday to Friday, 8.30 am to 5.30 pm",
+   "stores": [
+    {
+     "name": "Ang Mo Kio Polyclinic",
+     "address": "21 Ang Mo Kio Central 2, Singapore 569666"
+    },
+    {
+     "name": "Hougang Polyclinic",
+     "address": "89 Hougang Avenue 4, Singapore 538829"
+    },
+    {
+     "name": "Kallang Polyclinic",
+     "address": "701 Serangoon Road, Singapore 328263"
+    },
+    {
+     "name": "Sembawang Polyclinic",
+     "address": "21 Canberra Link #01-03, Singapore 756973"
+    },
+    {
+     "name": "Toa Payoh Polyclinic",
+     "address": "2003 Lorong 8 Toa Payoh, Singapore 319260"
+    },
+    {
+     "name": "Woodlands Polyclinic",
+     "address": "10 Woodlands Street 31, Singapore 738579"
+    },
+    {
+     "name": "Yishun Polyclinic",
+     "address": "2 Yishun Avenue 9, Singapore 768898"
+    }
+   ]
+  },
+  {
+   "chain": "Essentials Pharmacy 益生药房",
+   "online": "https://shopee.sg/essentialspharmacy",
+   "stores": [
+    {
+     "name": "People's Park Centre",
+     "address": "101 Upper Cross Street #01-23, People's Park Centre, Singapore 058357",
+     "tel": "+65 6538 3801 / +65 6532 5175",
+     "hours": "Mon to Sat 10 am to 8.30 pm · Sun and public holidays 11 am to 5 pm"
+    }
+   ]
+  },
+  {
+   "chain": "FairPrice Online",
+   "online": "https://www.fairprice.com.sg",
+   "stores": []
+  }
+ ],
+ "awards": [
+  {
+   "title": "Best Hair Supplements",
+   "award": "Beauty Insiders' Choice Award",
+   "event": "Beauty Insider Health & Wellness Awards 2024",
+   "product": "shou-wu-hair-plus",
+   "product_name": "Shou Wu Hair Plus",
+   "image": "award-beauty-insider-2024-shou-wu-hair-plus.webp"
+  },
+  {
+   "title": "Best Wellness Supplement",
+   "award": "Readers' Choice Award",
+   "event": "Beauty Insider Health & Wellness Awards 2024",
+   "product": "sleep-aid-melatonin-10mg",
+   "product_name": "Sleep Aid (Melatonin 10mg)",
+   "image": "award-beauty-insider-2024-sleep-aid.webp"
+  },
+  {
+   "title": "Winner",
+   "award": "Guardian Awards 2024",
+   "event": "Guardian Awards 2024",
+   "product": "rheuma-salve-balm",
+   "product_name": "Rheuma-Salve® Pain Relief Balm",
+   "image": "award-guardian-2024.webp"
+  }
+ ],
+ "badges": {
+  "pearl-powder": "Popular",
+  "deep-sea-squalene": "Popular",
+  "shou-wu-hair-plus": "Popular",
+  "fish-oil-minigels": "Popular",
+  "deer-antler": "Popular",
+  "rheuma-salve-medi-stick": "New",
+  "algaomega": "Buy 1 get 1 free"
+ },
+ "best_sellers": [
+  "rheuma-salve-balm",
+  "rheuma-salve-creme",
+  "pearl-powder",
+  "deep-sea-squalene",
+  "shou-wu-hair-plus",
+  "fish-oil-minigels",
+  "rheuma-salve-medi-stick",
+  "deer-antler"
+ ],
+ "zh": {
+  "rheuma-salve-balm": "特强止痛膏",
+  "rheuma-salve-creme": "舒解疼痛霜",
+  "rheuma-salve-liniment": "止痛精油",
+  "crocodile-pure-skin-oil": "纯鳄鱼油",
+  "pearl-powder": "珍珠粉丸",
+  "deep-sea-squalene": "深海鲛鱼油",
+  "shou-wu-hair-plus": "首乌发之宝",
+  "arthro-gard": "骨节康先进配方",
+  "lingzhi-cracked-spores": "灵芝袍子粉",
+  "melatonin-5mg": "褪黑素",
+  "curqmax": "抗炎宝",
+  "deer-antler": "血茸",
+  "dha-600": "脑黄金600",
+  "boost-immune": "免疫康泡腾片",
+  "synbioten": "益肠宝",
+  "liver-gard-forte": "养肝宝",
+  "zoo-vite-multivitamin-gummies": "儿童综合维生素软糖",
+  "age-defying-nmn": "焕颜逆龄",
+  "zoo-vite-elderberry-gummies": "黑接骨木软糖",
+  "sleep-aid-melatonin-10mg": "舒睡宝",
+  "c-rosehips": "蔷薇果",
+  "neuro-gard": "脑血通"
+ },
+ "product_map": {
+  "rheuma-salve-pain-relief-balm-50g": "rheuma-salve-balm",
+  "rheuma-salve-pain-relief-balm-50g-six-value-pack": "rheuma-salve-balm",
+  "rheuma-salve-pain-relief-balm-travel-20g-twin-pack": "rheuma-salve-balm",
+  "rheuma-salve-pain-relief-balm-travel-20g-eight-pack": "rheuma-salve-balm",
+  "rheuma-salve-creme-twin-pack": "rheuma-salve-creme",
+  "rheuma-salve-creme-travel-pack-10-sachets": "rheuma-salve-creme",
+  "rheuma-salve-liniment-10ml-single-bottle": "rheuma-salve-liniment",
+  "rheuma-salve-liniment-box-10ml-six": "rheuma-salve-liniment",
+  "rheuma-salve-liniment-10ml-triple-pack": "rheuma-salve-liniment",
+  "rheuma-salve-on-the-go-medi-stick-value-pack": "rheuma-salve-medi-stick",
+  "crocodile-pure-skin-oil-50ml": "crocodile-pure-skin-oil",
+  "crocodile-pure-skin-oil-50ml-triple-pack": "crocodile-pure-skin-oil",
+  "pure-medicinal-pearl-powder": "pearl-powder",
+  "pure-medicinal-pearl-powder-twin-pack": "pearl-powder",
+  "korean-red-ginseng-twin-pack": "korean-red-ginseng",
+  "cough-alievaid": "cough-alievaid-herbal-lintus",
+  "deep-sea-squalene-twin-pack": "deep-sea-squalene",
+  "shou-wu-hair-plus-twin-pack": "shou-wu-hair-plus",
+  "hst-medical-arthro-gard-single-pack-joint-health-supplement-骨节康先进配方": "arthro-gard",
+  "hst-medical-arthro-gard-twin-pack-joint-health-supplement-骨节康先进配方": "arthro-gard",
+  "lingzhi-cracked-spores-plus": "lingzhi-cracked-spores",
+  "lingzhi-cracked-spores-plus-twin-pack": "lingzhi-cracked-spores",
+  "cordyceps-cs4": "cordyceps-cs-4",
+  "cordyceps-cs4-twin-pack": "cordyceps-cs-4",
+  "zoo-vite-immune-jelly-sticks": "zoo-vite-immune-jelly",
+  "zoo-vite-dha-jelly-sticks": "zoo-vite-dha-jelly",
+  "zoo-vite-lutein-jelly-sticks": "zoo-vite-lutein-jelly",
+  "zoo-vite-safari-buddies-gummies": "zoo-vite-multivitamin-gummies",
+  "zoo-vite-safari-buddies-gummies-twin-pack": "zoo-vite-multivitamin-gummies",
+  "zoo-vite-perky-penguin-gummies": "zoo-vite-elderberry-gummies",
+  "zoo-vite-perky-penguin-gummies-twin-pack": "zoo-vite-elderberry-gummies",
+  "curqmax-twin-pack": "curqmax",
+  "deer-antler-twin-pack": "deer-antler",
+  "american-ginseng-twin-pack": "american-ginseng",
+  "gold-lion-rheumatic-oil-triple-pack": "gold-lion-rheumatic-oil",
+  "qian-li-zhui-feng-oil-triple-pack": "qian-li-zhui-feng-oil",
+  "safflower-red-flower-oil-triple-pack": "safflower-red-flower-oil",
+  "boost-immune-effervescent-tablets": "boost-immune",
+  "boost-immune-48-effervescent-tablets": "boost-immune",
+  "boost-immune-96-effervescent-tablets": "boost-immune",
+  "max-omega-twin-pack": "max-omega",
+  "dha-600-twin-pack": "dha-600",
+  "synbioten-twin-pack": "synbioten",
+  "therra-m-multi-vitamins": "therra-m",
+  "liver-gard-forte-twin-pack": "liver-gard-forte",
+  "nmn-age-defying": "age-defying-nmn",
+  "vitamin-d3-1000iu": "vitamin-d3-k2",
+  "sleep-aid-melatonin-10mg-twin-pack": "sleep-aid-melatonin-10mg",
+  "vitamin-c-rosehips": "c-rosehips",
+  "vitamin-c-rosehips-twin-pack": "c-rosehips",
+  "clear-eye-plus": "clear-eyes-plus",
+  "clear-eye-plus-twin-pack": "clear-eyes-plus",
+  "neuro-gard-twin-pack": "neuro-gard",
+  "2-in-1-sinus-clear": "sinus-clear-2-in-1",
+  "algaomega-twin-pack": "algaomega",
+  "zoo-vite-dha-jelly-sticks-for-kids": "zoo-vite-dha-jelly",
+  "sleep-fast-melatonin-gummies-5mg": "sleep-fast-melatonin-gummies",
+  "alievaid-herbal-drops-bundle-5-packs": "alievaid-herbal-drops"
+ },
+ "missing_products": {
+  "shark-cartilage": "bones-joints",
+  "cardio-q-plus-e": "heart-liver-vitality"
+ },
+ "store_categories": {
+  "beauty-supplements": "beauty-wellness",
+  "energy-well-being": "immunity-energy",
+  "eye-neuro-health": "alertness-memory-vision",
+  "heritage": "immunity-energy",
+  "heritage-single-pack": "immunity-energy",
+  "immunity": "immunity-allergy",
+  "pain-relief": "pain-relief",
+  "rheuma-salve-pain-relief": "pain-relief",
+  "sleep": "stress-sleep",
+  "zoo-vite-for-kids": "kids",
+  "zoo-vite-kids": "kids",
+  "bestsellers": "",
+  "halal": "",
+  "vegan": "",
+  "hst-medical-products": "",
+  "hstall": "",
+  "hst-supplements-single-pack": "",
+  "hst-supplements-twin-pack": "",
+  "50hstsuper": "",
+  "daddy2025jelly": "",
+  "hstmc30end032025": "",
+  "pcny2025": ""
+ },
+ "page_map": {
+  "availability": "where-to-buy/",
+  "blog-results": "blog/",
+  "chat": "contact/",
+  "look-good-feel-young": "shop/beauty-wellness/",
+  "zoo-vite-vitamins-kids": "shop/kids/",
+  "pain-relief": "shop/pain-relief/",
+  "privacy-policy": "privacy/",
+  "reseller": "resellers/",
+  "joinhst": "jobs/"
+ },
+ "pack_images": {
+  "rheuma-salve-balm": {
+   "0": "packs/rheuma-salve-balm-0.webp",
+   "1": "packs/rheuma-salve-balm-1.webp",
+   "2": "packs/rheuma-salve-balm-2.webp",
+   "3": "packs/rheuma-salve-balm-3.webp"
+  },
+  "rheuma-salve-creme": {
+   "0": "packs/rheuma-salve-creme-0.webp",
+   "1": "packs/rheuma-salve-creme-1.webp",
+   "2": "packs/rheuma-salve-creme-2.webp"
+  },
+  "rheuma-salve-liniment": {
+   "0": "packs/rheuma-salve-liniment-0.webp",
+   "1": "packs/rheuma-salve-liniment-1.webp",
+   "2": "packs/rheuma-salve-liniment-2.webp"
+  },
+  "alievaid-herbal-drops": {
+   "0": "packs/alievaid-herbal-drops-0.webp",
+   "1": "packs/alievaid-herbal-drops-1.webp"
+  },
+  "gold-lion-rheumatic-oil": {
+   "0": "packs/gold-lion-rheumatic-oil-0.webp",
+   "1": "packs/gold-lion-rheumatic-oil-1.webp"
+  },
+  "safflower-red-flower-oil": {
+   "0": "packs/safflower-red-flower-oil-0.webp",
+   "1": "packs/safflower-red-flower-oil-1.webp"
+  },
+  "qian-li-zhui-feng-oil": {
+   "0": "packs/qian-li-zhui-feng-oil-0.webp",
+   "1": "packs/qian-li-zhui-feng-oil-1.webp"
+  },
+  "curqmax": {
+   "0": "packs/curqmax-0.webp",
+   "1": "packs/curqmax-1.webp"
+  },
+  "c-rosehips": {
+   "0": "packs/c-rosehips-0.webp",
+   "1": "packs/c-rosehips-1.webp"
+  },
+  "synbioten": {
+   "0": "packs/synbioten-0.webp",
+   "1": "packs/synbioten-1.webp"
+  },
+  "american-ginseng": {
+   "0": "packs/american-ginseng-0.webp",
+   "1": "packs/american-ginseng-1.webp"
+  },
+  "cordyceps-cs-4": {
+   "0": "packs/cordyceps-cs-4-0.webp",
+   "1": "packs/cordyceps-cs-4-1.webp"
+  },
+  "deer-antler": {
+   "0": "packs/deer-antler-0.webp",
+   "1": "packs/deer-antler-1.webp"
+  },
+  "korean-red-ginseng": {
+   "0": "packs/korean-red-ginseng-0.webp",
+   "1": "packs/korean-red-ginseng-1.webp"
+  },
+  "lingzhi-cracked-spores": {
+   "0": "packs/lingzhi-cracked-spores-0.webp",
+   "1": "packs/lingzhi-cracked-spores-1.webp"
+  },
+  "algaomega": {
+   "0": "packs/algaomega-0.webp",
+   "1": "packs/algaomega-1.webp"
+  },
+  "clear-eyes-plus": {
+   "0": "packs/clear-eyes-plus-0.webp",
+   "1": "packs/clear-eyes-plus-1.webp"
+  },
+  "dha-600": {
+   "0": "packs/dha-600-0.webp",
+   "1": "packs/dha-600-1.webp"
+  },
+  "max-omega": {
+   "0": "packs/max-omega-0.webp",
+   "1": "packs/max-omega-1.webp"
+  },
+  "neuro-gard": {
+   "0": "packs/neuro-gard-0.webp",
+   "1": "packs/neuro-gard-1.webp"
+  },
+  "sleep-aid-melatonin-10mg": {
+   "0": "packs/sleep-aid-melatonin-10mg-0.webp",
+   "1": "packs/sleep-aid-melatonin-10mg-1.webp"
+  },
+  "zoo-vite-elderberry-gummies": {
+   "0": "packs/zoo-vite-elderberry-gummies-0.webp",
+   "1": "packs/zoo-vite-elderberry-gummies-1.webp"
+  },
+  "zoo-vite-multivitamin-gummies": {
+   "0": "packs/zoo-vite-multivitamin-gummies-0.webp",
+   "1": "packs/zoo-vite-multivitamin-gummies-1.webp"
+  },
+  "deep-sea-squalene": {
+   "0": "packs/deep-sea-squalene-0.webp",
+   "1": "packs/deep-sea-squalene-1.webp"
+  },
+  "pearl-powder": {
+   "0": "packs/pearl-powder-0.webp",
+   "1": "packs/pearl-powder-1.webp"
+  },
+  "shou-wu-hair-plus": {
+   "0": "packs/shou-wu-hair-plus-0.webp",
+   "1": "packs/shou-wu-hair-plus-1.webp"
+  },
+  "crocodile-pure-skin-oil": {
+   "0": "packs/crocodile-pure-skin-oil-0.webp",
+   "1": "packs/crocodile-pure-skin-oil-1.webp"
+  },
+  "liver-gard-forte": {
+   "0": "packs/liver-gard-forte-0.webp",
+   "1": "packs/liver-gard-forte-1.webp"
+  }
+ }
+}

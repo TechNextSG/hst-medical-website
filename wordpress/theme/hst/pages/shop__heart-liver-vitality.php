@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heart, Liver, Urinary &amp; Vitality — HST Medical Singapore</title>
+<meta name="description" content="Men&#x27;s vitality, liver, urinary and women&#x27;s health formulas. Shop online or find a stockist in Singapore.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="<?php echo HST_H; ?>shop/heart-liver-vitality/">
+<meta property="og:title" content="Heart, Liver, Urinary &amp; Vitality — HST Medical Singapore">
+<meta property="og:description" content="Men&#x27;s vitality, liver, urinary and women&#x27;s health formulas. Shop online or find a stockist in Singapore.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="<?php echo HST_H; ?>shop/heart-liver-vitality/">
+<meta property="og:site_name" content="HST Medical">
+<meta property="og:image" content="<?php echo HST_H; ?>assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b3124c">
+<link rel="icon" type="image/svg+xml" href="<?php echo HST_T; ?>/assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="<?php echo HST_T; ?>/assets/css/hst.css?v=20261216d">
+<script>document.documentElement.classList.add('js');</script>
+<script src="<?php echo HST_T; ?>/assets/js/chat.js?v=20261216d" defer></script>
+<script src="<?php echo HST_T; ?>/assets/js/glint.js?v=20261216d" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "<?php echo HST_H; ?>"}, {"@type": "ListItem", "position": 2, "name": "All products", "item": "<?php echo HST_H; ?>shop/"}, {"@type": "ListItem", "position": 3, "name": "Heart, Liver, Urinary & Vitality"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Heart, Liver, Urinary & Vitality", "url": "<?php echo HST_H; ?>shop/heart-liver-vitality/", "description": "Men's vitality, liver, urinary and women's health formulas.", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "<?php echo HST_H; ?>products/libi-max/", "name": "Libi-Max"}, {"@type": "ListItem", "position": 2, "url": "<?php echo HST_H; ?>products/liver-gard-forte/", "name": "Liver Gard Forte"}, {"@type": "ListItem", "position": 3, "url": "<?php echo HST_H; ?>products/uri-gard/", "name": "Uri Gard Herbal Formula"}, {"@type": "ListItem", "position": 4, "url": "<?php echo HST_H; ?>products/womens-choice/", "name": "Women’s Choice"}]}}</script>
+
+<?php wp_head(); ?>
+</head>
+<body <?php body_class(); ?>>
+<script>/* entry: the HST Medical logo performs itself, then flies into the header. Once per visit (add ?intro to replay);
+   click, key, scroll, swipe or Skip ends it; never under reduced motion. Parts in assets/img/intro (cut by _src/logo_cutout.py). */
+(function(){var d=document,r=d.documentElement,force=/[?&]intro\b/.test(location.search);
+try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(!force&&sessionStorage.getItem('hst-intro'))return;sessionStorage.setItem('hst-intro','1');}catch(e){if(!force)return;}
+r.classList.add('intro');var R='<?php echo HST_T; ?>/assets/img/',P=R+'intro/ix-',im=function(n,k){return '<img class="ix-part ix-'+n+'" src="'+P+n+'.webp" alt="" draggable="false" style="--k:'+(k||0)+'">';};
+var parts=im('mark')+im('h0',0)+im('h1',1)+im('h2',2);for(var i=0;i<7;i++)parts+=im('m'+i,i);parts+=im('kowa');
+var leaves='';for(var j=0;j<6;j++)leaves+='<i class="ix-leaf" style="--j:'+j+'"><svg viewBox=\'0 0 24 24\'><path d=\'M12 21C6 17 5 9 12 3c7 6 6 14 0 18z\'/><path d=\'M12 21V9\'/></svg></i>';
+d.body.insertAdjacentHTML('afterbegin','<div class="intro-splash" aria-hidden="true"><div class="ix-curtain"><div class="ix-light"></div><button class="ix-skip" type="button" tabindex="-1">Skip</button><i class="ix-bar"></i></div><div class="ix-stage"><div class="ix-logo"><i class="ix-ring r1"></i><i class="ix-ring r2"></i><span class="ix-ripple"></span><span class="ix-aroma">'+leaves+'</span><div class="ix-white">'+parts+'<span class="ix-sheen"></span></div><img class="ix-col" src="'+R+'logo-hst.webp" alt="" draggable="false"></div><p class="ix-tag"><span>Higher</span><i></i><span>Stronger</span><i></i><span>Together</span></p></div></div>');
+var s=d.querySelector('.intro-splash'),lg=s.querySelector('.ix-logo'),wh=s.querySelector('.ix-white'),col=s.querySelector('.ix-col'),mk=s.querySelector('.ix-mark'),gone=false,t1=0,started=false;
+var finish=function(){if(gone)return;gone=true;clearTimeout(t1);removeEventListener('keydown',finish);removeEventListener('wheel',finish);removeEventListener('touchmove',finish);
+ var tg=d.querySelector('.site-header .brand'),cur=getComputedStyle(lg).transform;
+ r.classList.remove('intro');lg.style.transition='none';lg.style.transform='none';   /* measure in the layout the page will have, lock-up untilted */
+ var a=lg.getBoundingClientRect(),b=tg&&tg.getBoundingClientRect();lg.style.transform='';
+ s.classList.add('ix-exit');r.classList.add('ix-out');
+ if(b&&b.width&&a.width&&lg.animate){var sc=b.width/a.width,dx=b.left+b.width/2-a.left-a.width/2,dy=b.top+b.height/2-a.top-a.height/2,end='translate('+dx+'px,'+dy+'px) scale('+sc+')';   /* centre to centre: the transform origin is the middle of the logo */
+  lg.animate([{transform:cur},{transform:'translate('+dx*.45+'px,'+(dy*.45-40*a.width/600)+'px) scale('+(1-(1-sc)*.5)+')',offset:.45},{transform:end,offset:.88},{transform:end}],{duration:1000,easing:'cubic-bezier(.65,0,.25,1)',fill:'forwards'});
+  lg.animate([{opacity:1},{opacity:1,offset:.92},{opacity:0}],{duration:1050,easing:'linear',fill:'forwards'});   /* it stays until the curtain's edge has cleared the header (about .97s), then hands over to the real logo underneath */
+  var rv=tg.querySelector('.logo-rev');
+  if(!(rv&&parseFloat(getComputedStyle(rv).opacity)>.5)&&wh.animate){   /* white header: as the curtain's edge passes the landed logo, the white lock-up turns into the coloured one, so the hand-off is seamless */
+   var xf=function(el,on){el.animate([{opacity:on?0:1},{opacity:on?0:1,offset:.8},{opacity:on?1:0,offset:.94},{opacity:on?1:0}],{duration:1000,easing:'linear',fill:'forwards'});};xf(wh,0);xf(col,1);}}
+ else if(lg.animate)lg.animate([{opacity:1},{opacity:0}],{duration:500,fill:'forwards'});
+ setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},1050);setTimeout(function(){r.classList.remove('ix-out');},1400);};
+var start=function(){if(started)return;started=true;s.classList.add('ix-go');t1=setTimeout(finish,4100);};
+var imgs=[].slice.call(s.querySelectorAll('.ix-part')),left=imgs.length,one=function(){if(--left<=0)start();};
+imgs.forEach(function(i){var go=function(){i.decode?i.decode().then(one,one):one();};if(i.complete&&i.naturalWidth)go();else{i.addEventListener('load',go,{once:true});i.addEventListener('error',one,{once:true});}});   /* start once every part is decoded, so no decode work lands inside the animation */
+if(left<=0)start();setTimeout(start,1200);setTimeout(function(){if(!gone)finish();},7000);
+var raf=0,px=0,py=0;s.addEventListener('pointermove',function(e){if(e.pointerType&&e.pointerType!=='mouse')return;px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5;if(!raf)raf=requestAnimationFrame(function(){raf=0;s.style.setProperty('--ix',px.toFixed(3));s.style.setProperty('--iy',py.toFixed(3));});});
+mk.addEventListener('pointerenter',function(e){if(e.pointerType&&e.pointerType!=='mouse')return;s.classList.remove('ix-puff');void s.offsetWidth;s.classList.add('ix-puff');});
+s.addEventListener('click',finish);addEventListener('keydown',finish);addEventListener('wheel',finish,{passive:true});addEventListener('touchmove',finish,{passive:true});})();</script>
+<a class="sr-only" href="#main">Skip to content</a>
+<div class="live" id="live" aria-live="polite" aria-atomic="true"></div>
+<header class="site-header">
+  <div class="counter header-inner">
+    <a class="brand" href="<?php echo HST_H; ?>" aria-label="HST Medical, a Kowa subsidiary. Home"><img class="logo-std" src="<?php echo HST_T; ?>/assets/img/logo-hst.webp" alt="HST Medical, Kowa subsidiary" width="121" height="60" fetchpriority="high"><img class="logo-rev" src="<?php echo HST_T; ?>/assets/img/logo-hst-rev.webp" alt="" width="121" height="60" decoding="async"></a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg class="ic i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="<?php echo HST_H; ?>shop/pain-relief/">Pain relief</a>
+      <a href="<?php echo HST_H; ?>shop/cough-cold-flu/">Cough &amp; cold</a>
+      <a href="<?php echo HST_H; ?>shop/" class="active">All products</a>
+      <a href="<?php echo HST_H; ?>where-to-buy/">Where to buy</a>
+      <a href="<?php echo HST_H; ?>resellers/">Trade</a>
+      <a href="<?php echo HST_H; ?>about/">About</a>
+      <a href="<?php echo HST_H; ?>blog/">Health notes</a>
+    </nav>
+    <div class="hs-slot">
+      <form class="hsearch" role="search" action="<?php echo HST_H; ?>shop/" method="get"><label class="hs-ic" for="hq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><span class="sr-only">Search products</span></label><input id="hq" type="search" name="q" placeholder="Search products" autocomplete="off" enterkeyhint="search"><button type="submit" aria-label="Search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 7l5 5-5 5"/></svg></button></form>
+    </div>
+    <a class="bag" href="<?php echo HST_H; ?>cart/" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span class="bag-t">Bag</span><span class="count" hidden>0</span></a>
+  </div>
+</header>
+
+<main id="main"><div class="counter">
+<header class="page-head"><h1>Heart, Liver, Urinary &amp; Vitality</h1><p class="lead">Men&#x27;s vitality, liver, urinary and women&#x27;s health formulas.</p></header>
+
+<nav class="filters" aria-label="Filter by range"><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/" data-cat="all"><span class="cn">All products</span><span class="cc">51</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/pain-relief/" data-cat="pain-relief"><span class="cn">Premium Pain Relief</span><span class="cc">5</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/cough-cold-flu/" data-cat="cough-cold-flu"><span class="cn">Cough, Cold &amp; Flu</span><span class="cc">6</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/traditional-pain-relief/" data-cat="traditional-pain-relief"><span class="cn">Traditional Pain Relief</span><span class="cc">3</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/bones-joints/" data-cat="bones-joints"><span class="cn">Bones &amp; Joints</span><span class="cc">4</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/immunity-allergy/" data-cat="immunity-allergy"><span class="cn">Immunity &amp; Allergy</span><span class="cc">4</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/immunity-energy/" data-cat="immunity-energy"><span class="cn">Immunity &amp; Energy</span><span class="cc">5</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/alertness-memory-vision/" data-cat="alertness-memory-vision"><span class="cn">Alertness, Memory &amp; Vision</span><span class="cc">6</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/stress-sleep/" data-cat="stress-sleep"><span class="cn">Stress, Anxiety &amp; Sleep</span><span class="cc">4</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/kids/" data-cat="kids"><span class="cn">Kids Supplements</span><span class="cc">5</span></a><a class="cat" role="button" aria-pressed="false" href="<?php echo HST_H; ?>shop/beauty-wellness/" data-cat="beauty-wellness"><span class="cn">Beauty &amp; Wellness</span><span class="cc">5</span></a><a class="cat" role="button" aria-pressed="true" href="<?php echo HST_H; ?>shop/heart-liver-vitality/" data-cat="heart-liver-vitality"><span class="cn">Heart, Liver, Urinary &amp; Vitality</span><span class="cc">4</span></a></nav>
+<h2 class="result">All 4 products on this shelf</h2>
+<div class="labels"><article class="label plabel " data-cat="heart-liver-vitality" data-search="libi-max hst medical heart, liver, urinary &amp; vitality for men’s health improves circulation and delivery of blood, oxygen and nutrients to the vital organs, increases release of skeletal muscle energy">
+  <a class="img" href="<?php echo HST_H; ?>products/libi-max/" tabindex="-1" aria-hidden="true"><img src="<?php echo HST_T; ?>/assets/img/products/p50-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></a>
+  <div class="body"><span class="brand ">HST Medical® · 90 tablets</span>
+  <h3><a href="<?php echo HST_H; ?>products/libi-max/">Libi-Max</a></h3>
+  <p class="for">For: Improves circulation and delivery of blood, oxygen and nutrients to the vital organs, Increases release of skeletal muscle energy</p></div>
+  <div class="foot"><span class="price">Price on request<small>ask in store</small></span><a class="btn btn-sm btn-quiet" href="<?php echo HST_H; ?>contact/">Enquire</a></div>
+</article>
+<article class="label plabel " data-cat="heart-liver-vitality" data-search="liver gard forte hst medical heart, liver, urinary &amp; vitality liver health supports liver detoxification, protects liver cells from oxidative stress">
+  <a class="img" href="<?php echo HST_H; ?>products/liver-gard-forte/" tabindex="-1" aria-hidden="true"><img src="<?php echo HST_T; ?>/assets/img/products/p51-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></a>
+  <div class="body"><span class="brand ">HST Medical® · 60 vegicaps</span>
+  <h3><a href="<?php echo HST_H; ?>products/liver-gard-forte/">Liver Gard Forte</a></h3>
+  <p class="for">For: Supports liver detoxification, Protects liver cells from oxidative stress</p></div>
+  <div class="foot"><span class="price">S$53.00<small>incl. GST</small></span><a class="btn btn-sm btn-choose" href="<?php echo HST_H; ?>products/liver-gard-forte/" aria-label="Choose a pack size for Liver Gard Forte">Choose size</a></div>
+</article>
+<article class="label plabel " data-cat="heart-liver-vitality" data-search="uri gard herbal formula hst medical heart, liver, urinary &amp; vitality cleanses &amp; protects urinary system resolves urinary tract and bladder infection, eases discomfort of painful, difficult, frequent or urgent urination">
+  <a class="img" href="<?php echo HST_H; ?>products/uri-gard/" tabindex="-1" aria-hidden="true"><img src="<?php echo HST_T; ?>/assets/img/products/p52-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></a>
+  <div class="body"><span class="brand ">HST Medical® · 80 vegicaps</span>
+  <h3><a href="<?php echo HST_H; ?>products/uri-gard/">Uri Gard Herbal Formula</a></h3>
+  <p class="for">For: Resolves urinary tract and bladder infection, Eases discomfort of painful, difficult, frequent or urgent urination</p></div>
+  <div class="foot"><span class="price">S$49.90<small>incl. GST</small></span><button class="btn btn-sm" data-add data-id="uri-gard" data-name="Uri Gard Herbal Formula" data-price="49.9" data-variant="Single pack" data-code="111282" data-img="<?php echo HST_H; ?>shop/heart-liver-vitality/assets/img/products/p52-thumb.webp" data-url="<?php echo HST_H; ?>shop/heart-liver-vitality/products/uri-gard/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg> <span class="al">Add<span class="al2"> to bag</span></span></button></div>
+</article>
+<article class="label plabel " data-cat="heart-liver-vitality" data-search="women’s choice hst medical heart, liver, urinary &amp; vitality women’s health promotes hormonal balance, manages menstrual &amp; menopausal symptoms">
+  <a class="img" href="<?php echo HST_H; ?>products/womens-choice/" tabindex="-1" aria-hidden="true"><img src="<?php echo HST_T; ?>/assets/img/products/p53-thumb.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></a>
+  <div class="body"><span class="brand ">HST Medical® · 60 vegicaps</span>
+  <h3><a href="<?php echo HST_H; ?>products/womens-choice/">Women’s Choice</a></h3>
+  <p class="for">For: Promotes hormonal balance, Manages menstrual &amp; menopausal symptoms</p></div>
+  <div class="foot"><span class="price">S$49.00<small>incl. GST</small></span><button class="btn btn-sm" data-add data-id="womens-choice" data-name="Women’s Choice" data-price="49.0" data-variant="Single pack" data-code="114337" data-img="<?php echo HST_H; ?>shop/heart-liver-vitality/assets/img/products/p53-thumb.webp" data-url="<?php echo HST_H; ?>shop/heart-liver-vitality/products/womens-choice/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg> <span class="al">Add<span class="al2"> to bag</span></span></button></div>
+</article></div>
+</div>
+
+</main><footer class="site-footer">
+  <div class="counter">
+    <div class="ft-top-row">
+      <div class="ft-brand">
+        <a class="ft-logo" href="<?php echo HST_H; ?>" aria-label="HST Medical, a Kowa subsidiary. Home"><img src="<?php echo HST_T; ?>/assets/img/logo-hst.webp" alt="HST Medical, Kowa subsidiary" width="484" height="240" loading="lazy" decoding="async"></a>
+        <p class="ft-blurb">Remedies formulated by pharmacists and TCM physicians. Singapore since 1994.</p>
+      </div>
+      <nav class="ft-nav" aria-label="Footer">
+        <ul>
+        <li><a href="<?php echo HST_H; ?>shop/">Shop</a></li>
+        <li><a href="<?php echo HST_H; ?>where-to-buy/">Where to buy</a></li>
+        <li><a href="<?php echo HST_H; ?>about/">About</a></li>
+        <li><a href="<?php echo HST_H; ?>resellers/">Trade</a></li>
+        <li><a href="<?php echo HST_H; ?>blog/">Health notes</a></li>
+        <li><a href="<?php echo HST_H; ?>contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <ul class="ft-contact">
+      <li><a href="tel:+6565365108" aria-label="Call +65 6536 5108"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l2 5-2.5 1.5a11 11 0 0 0 5.5 5.5l1.5-2.5 5 2V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span class="ft-lg">+65 6536 5108</span><span class="ft-sh" aria-hidden="true">Call</span></a></li>
+      <li><a href="mailto:contact@hstmedical.com" aria-label="Email contact@hstmedical.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span class="ft-lg">contact@hstmedical.com</span><span class="ft-sh" aria-hidden="true">Email</span></a></li>
+      <li><a href="https://t.me/hstmedical" target="_blank" rel="noopener" aria-label="Telegram offers (opens in a new tab)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5l6.5 2.5L12 20z"/><path d="M21 3 9.5 13"/></svg><span class="ft-lg">Telegram offers</span><span class="ft-sh" aria-hidden="true">Telegram</span></a></li>
+    </ul>
+    <div class="ft-legal">
+      <p class="ft-copy"><span class="ft-id">&copy; 2026 HST Medical Pte Ltd <span aria-hidden="true">&middot;</span> UEN 199405743E</span> <span class="ft-dot" aria-hidden="true">&middot;</span> <a class="ft-priv" href="<?php echo HST_H; ?>privacy/">Privacy</a></p>
+      <p class="ft-note">Always read the label and follow directions for use. Prototype by TechNext.</p>
+      <a class="ft-top" href="#main"><span>Top</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></a>
+    </div>
+  </div>
+</footer>
+<nav class="mbar" aria-label="Quick links">
+  <a href="<?php echo HST_H; ?>" data-mb="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg><span>Home</span></a>
+  <a href="<?php echo HST_H; ?>shop/" data-mb="shop"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Shop</span></a>
+  <a href="<?php echo HST_H; ?>shop/?focus=search" data-mb="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><span>Search</span></a>
+  <a href="<?php echo HST_H; ?>where-to-buy/" data-mb="where"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Stores</span></a>
+  <a class="mbar-bag" href="<?php echo HST_H; ?>cart/" data-mb="bag" aria-label="Bag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Bag</span><span class="count" hidden>0</span></a>
+</nav>
+<div class="toast" id="toast" hidden role="status"><span></span><button type="button">Undo</button></div>
+<script src="<?php echo HST_T; ?>/assets/js/site.js?v=20261216d" defer></script>
+<?php wp_footer(); ?>
+</body>
+</html>
