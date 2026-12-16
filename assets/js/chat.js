@@ -10,9 +10,13 @@
   var MEM_KEY = 'hst-chat-mem', SESS_KEY = 'hst-chat-sess', BAG_KEY = 'hst-bag';
   var me = d.currentScript || d.querySelector('script[src*="assets/js/chat.js"]');
   var SRC = (me && me.src) || '';
-  var ROOT = SRC.replace(/assets\/js\/chat\.js[\s\S]*$/, '') || '/';
+  /* WordPress: the theme passes the site home and the knowledge-file URL with
+     wp_add_inline_script('hst-chat', 'window.HST_CHAT = {home: "<?php echo esc_url(home_url('/')) ?>", kb: "<?php echo esc_url($kb_url) ?>"}', 'before').
+     Without it (the static prototype) both are worked out from this script's own address. */
+  var CFG = w.HST_CHAT || {};
+  var ROOT = CFG.home || SRC.replace(/assets\/js\/chat\.js[\s\S]*$/, '') || '/';
   var VER = (SRC.match(/[?&]v=([^&#]+)/) || [])[1] || '';
-  var KB_URL = ROOT + 'assets/data/chat-kb.json' + (VER ? '?v=' + VER : '');
+  var KB_URL = CFG.kb || (ROOT + 'assets/data/chat-kb.json' + (VER ? '?v=' + VER : ''));
   var KB = null, IDX = null, loading = null;
   var reduce = false;
   try { reduce = w.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { reduce = false; }
@@ -259,7 +263,7 @@
   function catOf(id) { for (var i = 0; i < KB.cats.length; i++) if (KB.cats[i].id === id) return KB.cats[i]; return null; }
   function pageOf(id) { for (var i = 0; i < KB.pages.length; i++) if (KB.pages[i].id === id) return KB.pages[i]; return null; }
   function chainOf(id) { for (var i = 0; i < KB.chains.length; i++) if (KB.chains[i].id === id) return KB.chains[i]; return null; }
-  function href(rel) { return ROOT + rel; }
+  function href(rel) { return /^(https?:)?\/\//.test(rel) || rel.charAt(0) === '/' ? rel : ROOT + rel; }   /* EasyCart gives absolute image and product URLs */
 
   /* spelling repair of one word against the vocabulary (same first letter, edits scaled to length) */
   function correctToken(t) {

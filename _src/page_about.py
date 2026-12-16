@@ -67,7 +67,7 @@ MAP_DIR = "https://www.google.com/maps/dir/?api=1&amp;destination=HST+Medical+Pt
 KOWA_NEWS = "https://hstmedical.com/hst-medical-joins-kowa-pharmaceutical-asia/"
 SASSY = "https://www.sassymamasg.com/health-picky-eaters-multivitamins-zoo-vite/"
 
-HEAD_JS = "<script>(function(m){try{if(m&&'IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)m.classList.add('ab-js')}catch(e){}})(document.currentScript&&document.currentScript.parentNode)</script>"
+HEAD_JS = "<script>(function(m){try{if(m&&'IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)m.classList.add('ab-js')}catch(e){}})(document.currentScript&&document.currentScript.parentNode||document.querySelector('.ab-page'))</script>"
 
 TAIL_JS = """<script>
 (function(){

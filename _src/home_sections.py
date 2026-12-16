@@ -55,7 +55,7 @@ def marquee(ctx):
     <div class="band-head"><div><h2 id="h-range">Explore the range</h2><p>{total} remedies and supplements, from Rheuma-Salve® balm to Zoo-Vite® gummies.</p></div><div class="rg-acts"><button class="btn btn-quiet rg-toggle" type="button" hidden><span class="rg-ip">{PAUSE}</span><span class="rg-ipl">{PLAY}</span><span class="rg-tl">Pause</span></button><a class="btn btn-quiet" href="{root}shop/">Shop all {total} products {IC['arrow']}</a></div></div>
   </div>
   <div class="rg-view">{''.join(html_rows)}</div>
-  <script>(function(){{var s=document.currentScript.closest('section'),b=s.querySelector('.rg-toggle'),t=b.querySelector('.rg-tl');
+  <script>(function(){{var b=document.querySelector('.rg-toggle'),s=b&&b.closest('section');if(!b)return;var t=b.querySelector('.rg-tl');
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){{b.hidden=false;b.addEventListener('click',function(){{var p=s.classList.toggle('paused');t.textContent=p?'Play':'Pause';b.setAttribute('aria-label',p?'Play the product carousel':'Pause the product carousel');}});b.setAttribute('aria-label','Pause the product carousel');}}
 if('IntersectionObserver' in window)new IntersectionObserver(function(es){{s.classList.toggle('off',!es[0].isIntersecting);}},{{rootMargin:'60px 0px'}}).observe(s);}})();</script>
 </section>"""
@@ -127,7 +127,7 @@ def brands(ctx):
 {chr(10).join(panels)}
     </div>
   </div>
-  <script>(function(){{var g=document.currentScript.closest('section').querySelector('.bp-grid');
+  <script>(function(){{var g=document.querySelector('.bp-grid');if(!g)return;
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)||g.getBoundingClientRect().top<innerHeight*.85)return;
 g.classList.add('pre');var io=new IntersectionObserver(function(es){{if(!es[0].isIntersecting)return;io.disconnect();g.classList.add('go');requestAnimationFrame(function(){{g.classList.remove('pre');}});setTimeout(function(){{g.classList.remove('go');}},2000);}},{{threshold:.12}});io.observe(g);}})();</script>
 </section>"""
@@ -172,7 +172,7 @@ def notes(ctx):
 {chr(10).join(cards)}
     </div>
   </div>
-  <script>(function(){{var g=document.currentScript.closest('section').querySelector('.hn-grid');
+  <script>(function(){{var g=document.querySelector('.hn-grid');if(!g)return;
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)||g.getBoundingClientRect().top<innerHeight*.85)return;
 g.classList.add('pre');var io=new IntersectionObserver(function(es){{if(!es[0].isIntersecting)return;io.disconnect();g.classList.add('go');requestAnimationFrame(function(){{requestAnimationFrame(function(){{g.classList.remove('pre');}});}});setTimeout(function(){{g.classList.remove('go');}},2600);}},{{threshold:.2}});io.observe(g);}})();</script>
 </section>"""

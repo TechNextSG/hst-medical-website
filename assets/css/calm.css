@@ -177,3 +177,21 @@
 .line .name{padding-block:.75rem;margin-block:-.75rem}                                 /* 44px tap box on bag/checkout names, same look */
 .label.summary #bag-lines .line .name{padding-block:.6rem;margin-block:-.6rem}
 .rs-form .check input{width:22px;height:22px}                                          /* trade form tick boxes were 18px */
+
+/* ================================================================ 16 WordPress core classes (Classic Editor content, nav, admin bar) */
+.screen-reader-text{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.screen-reader-text:focus{position:fixed!important;top:8px;left:8px;width:auto;height:auto;clip:auto;padding:.6rem 1rem;z-index:100000;background:#fff;color:var(--ink);border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+.alignleft{float:left;margin:.3rem 1.25rem 1rem 0}
+.alignright{float:right;margin:.3rem 0 1rem 1.25rem}
+.aligncenter{display:block;margin-inline:auto}
+.alignnone{margin-block:1rem}
+.wp-caption{max-width:100%}
+.wp-caption img{display:block;max-width:100%;height:auto}
+.wp-caption-text,.gallery-caption{margin-top:.4rem;font-size:.85rem;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.75rem;margin-block:1rem}
+.gallery img{width:100%;height:auto;border-radius:var(--r-s)}
+@media (max-width:640px){.alignleft,.alignright{float:none;margin:1rem auto}}
+/* logged-in editors: keep the sticky header below the WordPress admin bar */
+.admin-bar .site-header{top:32px}
+@media (max-width:782px){.admin-bar .site-header{top:46px}}
+@media (max-width:600px){.admin-bar .site-header{top:0}}   /* WP's bar scrolls away under 600px */
