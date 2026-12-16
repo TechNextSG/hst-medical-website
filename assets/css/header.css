@@ -55,10 +55,10 @@ html{scroll-padding-top:104px}
 .hsearch input::-webkit-search-decoration,.hsearch input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}
 /* focused over the transparent home hero: a clean white field with a soft halo (no white frame, no ring on the input) */
 @media (min-width:961px){
-  .home:not(.scrolled) .hsearch:focus-within{background:#fff;border-color:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.26),0 16px 32px -18px rgba(60,0,22,.6)}
-  .home:not(.scrolled) .hsearch:focus-within input{color:var(--ink)}
-  .home:not(.scrolled) .hsearch:focus-within input::placeholder{color:var(--muted)}
-  .home:not(.scrolled) .hsearch:focus-within .hs-ic .ic{color:var(--brand-ink)}
+  html.home:not(.scrolled) .hsearch:focus-within{background:#fff;border-color:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.26),0 16px 32px -18px rgba(60,0,22,.6)}
+  html.home:not(.scrolled) .hsearch:focus-within input{color:var(--ink)}
+  html.home:not(.scrolled) .hsearch:focus-within input::placeholder{color:var(--muted)}
+  html.home:not(.scrolled) .hsearch:focus-within .hs-ic .ic{color:var(--brand-ink)}
 }
 .hsearch button{position:absolute;top:50%;right:5px;display:grid;place-items:center;width:34px;height:34px;margin-top:-17px;padding:0;border:0;border-radius:9px;background:var(--brand);color:#fff;cursor:pointer;visibility:hidden;opacity:0;transform:translateX(-4px);transition:opacity .2s,transform .3s var(--ease-out),background-color .2s,visibility 0s .2s}
 .hsearch button .ic{width:18px;height:18px}
@@ -149,32 +149,32 @@ html{scroll-padding-top:104px}
 html.home{--top-h:85px}
 .home .util{position:relative;z-index:51}
 .home .util,.home .site-header{transition:background-color .35s var(--ease-out),border-color .35s,box-shadow .35s,color .35s}
-.home:not(.scrolled) .util{background:transparent;border-bottom-color:rgba(255,255,255,.16);color:rgba(255,255,255,.88)}
-.home:not(.scrolled) .util .ic,.home:not(.scrolled) .util-link{color:#fff}
-.home:not(.scrolled) .site-header{background:transparent;border-bottom-color:transparent;box-shadow:none}
-.home:not(.scrolled) .brand .logo-std{opacity:0}
-.home:not(.scrolled) .brand .logo-rev{opacity:1}
-.home:not(.scrolled) .nav a:not(.active){color:#fff}
-@media (min-width:961px){.home:not(.scrolled) .nav a{text-shadow:0 1px 12px rgba(80,0,30,.45)}}
-.home:not(.scrolled) .nav a:hover{color:#fff}
-@media (min-width:961px){.home:not(.scrolled) .nav a::after{background:#fff}}
-@media (min-width:961px){.home:not(.scrolled) .hsearch{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.22);color:#fff}}
-@media (min-width:961px){.home:not(.scrolled) .hsearch input{color:#fff}}
-@media (min-width:961px){.home:not(.scrolled) .hsearch input::placeholder{color:rgba(255,255,255,.75)}}
-@media (min-width:961px){.home:not(.scrolled) .hsearch .ic,.home:not(.scrolled) .hsearch button{color:#fff}}
-.home:not(.scrolled) .bag{background:#fff;color:var(--brand-ink);box-shadow:0 10px 24px -14px rgba(40,0,14,.6)}
-.home:not(.scrolled) .bag .count{background:var(--brand);color:#fff}
-.home:not(.scrolled) .nav-toggle{color:#fff;border-color:rgba(255,255,255,.4);background:transparent}
+html.home:not(.scrolled) .util{background:transparent;border-bottom-color:rgba(255,255,255,.16);color:rgba(255,255,255,.88)}
+html.home:not(.scrolled) .util .ic,html.home:not(.scrolled) .util-link{color:#fff}
+html.home:not(.scrolled) .site-header{background:transparent;border-bottom-color:transparent;box-shadow:none}
+html.home:not(.scrolled) .brand .logo-std{opacity:0}
+html.home:not(.scrolled) .brand .logo-rev{opacity:1}
+html.home:not(.scrolled) .nav a:not(.active){color:#fff}
+@media (min-width:961px){html.home:not(.scrolled) .nav a{text-shadow:0 1px 12px rgba(80,0,30,.45)}}
+html.home:not(.scrolled) .nav a:hover{color:#fff}
+@media (min-width:961px){html.home:not(.scrolled) .nav a::after{background:#fff}}
+@media (min-width:961px){html.home:not(.scrolled) .hsearch{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.22);color:#fff}}
+@media (min-width:961px){html.home:not(.scrolled) .hsearch input{color:#fff}}
+@media (min-width:961px){html.home:not(.scrolled) .hsearch input::placeholder{color:rgba(255,255,255,.75)}}
+@media (min-width:961px){html.home:not(.scrolled) .hsearch .ic,html.home:not(.scrolled) .hsearch button{color:#fff}}
+html.home:not(.scrolled) .bag{background:#fff;color:var(--brand-ink);box-shadow:0 10px 24px -14px rgba(40,0,14,.6)}
+html.home:not(.scrolled) .bag .count{background:var(--brand);color:#fff}
+html.home:not(.scrolled) .nav-toggle{color:#fff;border-color:rgba(255,255,255,.4);background:transparent}
 .home .hero{margin-top:calc(-1*var(--top-h))}
 .home .hero-block{padding-top:var(--top-h)}
-@media (max-width:960px){html.home{--top-h:73px}.home:not(.scrolled) .nav.open a{color:var(--ink-2)}.home:not(.scrolled) .nav.open a.active{color:var(--brand-ink)}}
+@media (max-width:960px){html.home{--top-h:73px}html.home:not(.scrolled) .nav.open a{color:var(--ink-2)}html.home:not(.scrolled) .nav.open a.active{color:var(--brand-ink)}}
 @media (max-width:560px){html.home{--top-h:65px}}
 
 
 @media (max-width:960px){.nav a::after{opacity:1}}
 
 /* menu open over the home hero: the header goes solid so the panel and search read normally */
-.home:not(.scrolled) .site-header:has(.nav.open){background:#fff;box-shadow:0 12px 28px -18px rgba(31,41,51,.35)}
-.home:not(.scrolled) .site-header:has(.nav.open) .brand .logo-std{opacity:1}
-.home:not(.scrolled) .site-header:has(.nav.open) .brand .logo-rev{opacity:0}
-.home:not(.scrolled) .site-header:has(.nav.open) .nav-toggle{color:var(--ink);border-color:var(--line-2)}
+html.home:not(.scrolled) .site-header:has(.nav.open){background:#fff;box-shadow:0 12px 28px -18px rgba(31,41,51,.35)}
+html.home:not(.scrolled) .site-header:has(.nav.open) .brand .logo-std{opacity:1}
+html.home:not(.scrolled) .site-header:has(.nav.open) .brand .logo-rev{opacity:0}
+html.home:not(.scrolled) .site-header:has(.nav.open) .nav-toggle{color:var(--ink);border-color:var(--line-2)}

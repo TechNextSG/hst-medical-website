@@ -106,7 +106,7 @@ dl.fields{margin:0}
 .btn:active{transform:translateY(0) scale(.98)}
 .btn:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
 /* two-tone ring wherever the surface is magenta or the button is filled magenta: white inner, ink outer */
-.btn-stamp:focus-visible,.hx :focus-visible,.home:not(.scrolled) .site-header a:focus-visible,.home:not(.scrolled) .site-header button:focus-visible,.ab-hst :focus-visible,.ab-cta-card :focus-visible{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px var(--ink)}
+.btn-stamp:focus-visible,.hx :focus-visible,html.home:not(.scrolled) .site-header a:focus-visible,html.home:not(.scrolled) .site-header button:focus-visible,.ab-hst :focus-visible,.ab-cta-card :focus-visible{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px var(--ink)}
 .btn-stamp{background:linear-gradient(180deg,#e62b6e,#cc1356);border-color:transparent;color:#fff;box-shadow:0 8px 18px -12px rgba(204,19,86,.75),inset 0 1px 0 rgba(255,255,255,.22)}
 .btn-stamp:hover{background:linear-gradient(180deg,#d81c60,#b3124c);border-color:transparent;color:#fff;box-shadow:0 12px 22px -12px rgba(179,18,76,.8),inset 0 1px 0 rgba(255,255,255,.2)}
 .btn-dark{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
